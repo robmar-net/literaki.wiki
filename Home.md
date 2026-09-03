@@ -35,6 +35,10 @@ on decyduje o literach, ich wartościach i słowniku.
 Załóż zgłoszenie: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
 Pisz po polsku, angielsku, hiszpańsku lub ukraińsku — obojętnie w którym.
 
+## Kontakt
+
+[Robert Maron — dane kontaktowe](Kontakt)
+
 ---
 
 *Kod źródłowy jest w prywatnym repozytorium. To repo istnieje dla tej wiki i dla zgłoszeń.*

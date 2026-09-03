@@ -37,6 +37,10 @@ it — it decides the tiles, their values and the dictionary.
 Open a ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
 Write in Polish, English, Spanish or Ukrainian — whichever you like.
 
+## Contact
+
+[Robert Maron — how to reach me](Contact)
+
 ---
 
 *The source code lives in a private repository. This one exists for the wiki and for tickets.*

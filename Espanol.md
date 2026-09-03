@@ -37,6 +37,10 @@ determina las fichas, sus valores y el diccionario.
 Abre un ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
 Escribe en polaco, inglés, español o ucraniano — como prefieras.
 
+## Contacto
+
+[Robert Maron — cómo contactar](Contacto)
+
 ---
 
 *El código fuente está en un repositorio privado. Este existe para la wiki y para los tickets.*
