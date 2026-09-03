@@ -28,6 +28,8 @@ Język interfejsu wybierasz dla siebie i pamięta go przeglądarka. Język gry u
 się przy zakładaniu stolika i obowiązuje wszystkich, którzy przy nim siedzą — to
 on decyduje o literach, ich wartościach i słowniku.
 
+<a id="report"></a>
+
 ## Coś nie działa?
 
 Załóż zgłoszenie: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.

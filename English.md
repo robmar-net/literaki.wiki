@@ -30,6 +30,8 @@ You choose the interface language for yourself and your browser remembers it. Th
 game language is set when the table is created and applies to everyone seated at
 it — it decides the tiles, their values and the dictionary.
 
+<a id="report"></a>
+
 ## Something broken?
 
 Open a ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.

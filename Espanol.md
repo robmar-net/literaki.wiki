@@ -30,6 +30,8 @@ El idioma de la interfaz lo eliges tú y tu navegador lo recuerda. El idioma de 
 partida se fija al crear la mesa y vale para todos los que se sientan a ella:
 determina las fichas, sus valores y el diccionario.
 
+<a id="report"></a>
+
 ## ¿Algo no funciona?
 
 Abre un ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
