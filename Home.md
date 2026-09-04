@@ -17,7 +17,7 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
 1. Wejdź na **[literaki.fly.dev](https://literaki.fly.dev)** i kliknij **Nowy stolik**.
 2. Ustaw stolik — pięć rzeczy, wszystkie na jednym ekranie:
    - **Język** gry: polski, english, español albo українська;
-   - **Sprawdzanie słów**: *Autowalidacja* albo *Kwestionowanie słów* — [co to znaczy](Zasady#sprawdzanie-słów);
+   - **Sprawdzanie słów**: *Autowalidacja* albo *Kwestionowanie słów* — [co to znaczy](Zasady#checking);
    - **Liczba miejsc**: 2, 3 albo 4;
    - **Zegar**: *Bez zegara*, *Szybka* (5 min + 10 s), *Godzinna* (1 h), *Korespondencyjna* (24 h)
      albo *Własna*. To budżet na **całą partię** dla każdego gracza, a nie na ruch;

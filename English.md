@@ -17,7 +17,7 @@ clock, four playable languages. **No account needed.**
 1. Open **[literaki.fly.dev](https://literaki.fly.dev)** and click **New table**.
 2. Set the table up — five things, all on one screen:
    - **Language** of the game: polski, english, español or українська;
-   - **Word checking**: *Auto-validation* or *Challenge* — [what these mean](Rules#word-checking);
+   - **Word checking**: *Auto-validation* or *Challenge* — [what these mean](Rules#checking);
    - **Seats**: 2, 3 or 4;
    - **Clock**: *No clock*, *Fast* (5 min + 10 s), *One hour* (1 h), *Correspondence* (24 h) or
      *Custom*. It is a budget for the **whole game**, per player — not per move;

@@ -43,6 +43,8 @@ położenie słowa. Ma dwa ograniczenia:
 - najwyżej **3 wymiany na całą partię**, dla każdego gracza;
 - w worku musi być **co najmniej 7 płytek** — inaczej wymiana jest niedostępna.
 
+<a id="checking"></a>
+
 ## Sprawdzanie słów
 
 Zakładając stolik wybierasz jeden z dwóch trybów, i obowiązuje on wszystkich przy stole.

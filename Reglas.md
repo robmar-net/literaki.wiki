@@ -44,6 +44,8 @@ palabra. Tiene dos límites:
 - como máximo **3 cambios por partida** y por jugador;
 - la bolsa debe tener **al menos 7 fichas**, o el cambio no está disponible.
 
+<a id="checking"></a>
+
 ## Comprobación de palabras
 
 Al crear una mesa elija uno de los dos modos; rige para todos los que se sienten a ella.

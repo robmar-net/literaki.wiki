@@ -18,7 +18,7 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 2. Configure la mesa: cinco cosas, todas en la misma pantalla:
    - **Idioma** de la partida: polski, english, español o українська;
    - **Comprobación de palabras**: *Validación automática* o *Impugnación* —
-     [qué significan](Reglas#comprobación-de-palabras);
+     [qué significan](Reglas#checking);
    - **Sitios**: 2, 3 o 4;
    - **Reloj**: *Sin reloj*, *Rápido* (5 min + 10 s), *Una hora* (1 h), *Por correspondencia* (24 h)
      o *Personalizado*. Es un presupuesto para **toda la partida** y por jugador, no por jugada;

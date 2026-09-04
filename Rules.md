@@ -44,6 +44,8 @@ has two limits:
 - at most **3 exchanges per game**, per player;
 - the bag must hold **at least 7 tiles**, or the exchange is unavailable.
 
+<a id="checking"></a>
+
 ## Word checking
 
 When you create a table you pick one of two modes, and it applies to everybody at that table.
