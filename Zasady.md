@@ -10,15 +10,16 @@ z kolorem pola**. Płytka w innym kolorze liczy się normalnie: **nie ma za to �
 
 Kolor płytki nie jest przypadkowy — wynika wprost z jej wartości:
 
-| Wartość | Kolor |
-|---|---|
-| 1 | 🟡 żółty |
-| 2 | 🟢 zielony |
-| 3 | 🔵 niebieski |
-| 5 | 🔴 czerwony |
-| 0 (blank) | ⬜ biały |
+| Wartość | Kolor | Płytki |
+|---|---|---|
+| **1** | żółty | ![A E I N O R S W Z](images/tiles-pl-yellow.png) |
+| **2** | zielony | ![C D K L M P T Y](images/tiles-pl-green.png) |
+| **3** | niebieski | ![B G H J Ł U](images/tiles-pl-blue.png) |
+| **5** | czerwony | ![Ą Ć Ę F Ń Ó Ś Ź Ż](images/tiles-pl-red.png) |
+| **0** | biały | ![blank](images/tiles-pl-white.png) Blank — bez koloru, nie łapie premii literowej. |
 
-Blank nie ma koloru, więc nigdy nie łapie premii literowej — i tak jest wart 0.
+To są **wszystkie** płytki, jakie polski worek zawiera. Liter **q**, **v** i **x** nie ma w nim
+wcale — polski słownik ich nie potrzebuje, więc nie mają płytki i nie da się ich położyć.
 
 ## Pola słowne
 

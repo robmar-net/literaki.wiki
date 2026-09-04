@@ -11,15 +11,16 @@ casilla**. Una ficha de otro color puntúa normal: **no hay ninguna penalizació
 
 El color de una ficha no es arbitrario: se deriva de su valor.
 
-| Valor | Color |
-|---|---|
-| 1 | 🟡 amarillo |
-| 2 | 🟢 verde |
-| 3 | 🔵 azul |
-| 5 | 🔴 rojo |
-| 0 (comodín) | ⬜ blanco |
+| Valor | Color | Fichas |
+|---|---|---|
+| **1** | amarillo | ![A E I L N O R S T U](images/tiles-es-yellow.png) |
+| **2** | verde | ![B C D G M P](images/tiles-es-green.png) |
+| **3** | azul | ![F H Q V Y](images/tiles-es-blue.png) |
+| **5** | rojo | ![J Ñ X Z](images/tiles-es-red.png) |
+| **0** | blanco | ![blank](images/tiles-es-white.png) El comodín: sin color, así que nunca recibe la bonificación de letra. |
 
-El comodín no tiene color, así que nunca recibe la bonificación de letra — y de todos modos vale 0.
+Estas son **todas** las fichas que contiene la bolsa española. Las letras **k** y **w** no están
+en ella: el diccionario español no las necesita, así que no tienen ficha y no se pueden jugar.
 
 ## Casillas de palabra
 

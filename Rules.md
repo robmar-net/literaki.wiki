@@ -11,15 +11,17 @@ the square's**. A tile of any other colour scores plainly: **there is no penalty
 
 A tile's colour is not arbitrary — it follows directly from its value:
 
-| Value | Colour |
-|---|---|
-| 1 | 🟡 yellow |
-| 2 | 🟢 green |
-| 3 | 🔵 blue |
-| 5 | 🔴 red |
-| 0 (blank) | ⬜ white |
+| Value | Colour | Tiles |
+|---|---|---|
+| **1** | yellow | ![A E I L N O R S T U](images/tiles-en-yellow.png) |
+| **2** | green | ![B C D G M P](images/tiles-en-green.png) |
+| **3** | blue | ![F H K V W Y](images/tiles-en-blue.png) |
+| **5** | red | ![J Q X Z](images/tiles-en-red.png) |
+| **0** | white | ![blank](images/tiles-en-white.png) The blank — no colour, so it never takes a letter bonus. |
 
-A blank has no colour, so it never takes a letter bonus — and it is worth 0 anyway.
+These are **every** tile the English bag holds. Each language has its own set: the Spanish bag
+has no **k** or **w** at all, and the Polish one no **q**, **v** or **x** — a letter its
+dictionary does not need has no tile, and cannot be played.
 
 ## Word squares
 
