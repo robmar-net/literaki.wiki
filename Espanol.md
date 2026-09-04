@@ -1,5 +1,9 @@
 # Literaki
 
+> [!WARNING]
+> **Proyecto en construcción.** Literaki todavía se está haciendo: algo puede fallar y
+> el aspecto cambiará. Disculpa las molestias — y gracias por la paciencia.
+
 Un juego de palabras cruzadas en el que la bonificación la lleva el **color** de
 la casilla, no la letra. De dos a cuatro jugadores, reloj de ajedrez y cuatro
 idiomas jugables. **Sin registro.**
@@ -36,6 +40,10 @@ determina las fichas, sus valores y el diccionario.
 
 Abre un ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
 Escribe en polaco, inglés, español o ucraniano — como prefieras.
+
+## Licencias
+
+[El juego, los diccionarios y el nombre](Licenses) — en inglés.
 
 ## Contacto
 

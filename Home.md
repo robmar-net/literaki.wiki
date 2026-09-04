@@ -1,5 +1,9 @@
 # Literaki
 
+> [!WARNING]
+> **Projekt w budowie.** Literaki dopiero powstają: coś może nie działać, a wygląd
+> jeszcze się zmieni. Przepraszamy — i dziękujemy za cierpliwość.
+
 Krzyżówkowa gra w słowa z premiami za kolor pól. Dwóch do czterech graczy, zegar
 szachowy, cztery języki gry. **Bez zakładania konta.**
 
@@ -34,6 +38,10 @@ on decyduje o literach, ich wartościach i słowniku.
 
 Załóż zgłoszenie: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
 Pisz po polsku, angielsku, hiszpańsku lub ukraińsku — obojętnie w którym.
+
+## Licencje
+
+[Gra, słowniki i nazwa](Licenses) — po angielsku.
 
 ## Kontakt
 

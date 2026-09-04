@@ -1,5 +1,9 @@
 # Literaki
 
+> [!WARNING]
+> **Work in progress.** Literaki is still being built: things may break and the look
+> will still change. Sorry about that — and thank you for your patience.
+
 A crossword word game where the colour of a square, not the letter, carries the
 bonus. Two to four players, a chess clock, four playable languages.
 **No account needed.**
@@ -36,6 +40,10 @@ it — it decides the tiles, their values and the dictionary.
 
 Open a ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
 Write in Polish, English, Spanish or Ukrainian — whichever you like.
+
+## Licences
+
+[The game, the word lists and the name](Licenses).
 
 ## Contact
 
