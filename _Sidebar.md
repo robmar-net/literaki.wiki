@@ -1,12 +1,22 @@
-### [▶ Zagraj / Play](https://literaki.fly.dev)
-
-**Język / Language**
-
-* [Polski](Home)
-* [English](English)
-* [Español](Espanol)
-* [Українська](Ukrainska)
+▶ **[literaki.fly.dev](https://literaki.fly.dev)**
 
 ---
 
-[🐛 Zgłoś problem / Report a problem](https://github.com/robmar-net/literaki/issues/new/choose)
+**Polski**
+[Start](Home) · [Zasady](Zasady) · [Kontakt](Kontakt)
+
+**English**
+[Start](English) · [Rules](Rules) · [Contact](Contact)
+
+**Español**
+[Inicio](Espanol) · [Reglas](Reglas) · [Contacto](Contacto)
+
+**Українська**
+[Початок](Ukrainska) · [Правила](Pravyla) · [Контакти](Kontakty)
+
+*Français · Deutsch → English*
+
+---
+
+📄 [Licences](Licenses)
+🐛 [Issues](https://github.com/robmar-net/literaki/issues/new/choose)

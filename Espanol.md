@@ -14,7 +14,7 @@ idiomas jugables. **Sin registro.**
 
 ## Cómo empezar
 
-1. Abre **[literaki.fly.dev](https://literaki.fly.dev)** y pulsa **Nueva mesa**.
+1. Abre **[literaki.fly.dev](https://literaki.fly.dev)** y pulsa **Mesa nueva**.
 2. Elige el idioma de la partida, el número de plazas (2–4) y un reloj — o juega sin él.
 3. Envía el enlace a tus amigos. Quien lo abra, se sienta.
 
