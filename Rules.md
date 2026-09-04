@@ -1,0 +1,76 @@
+# Rules
+
+Literaki is a crossword tile game on a 15×15 board. One thing sets it apart from Scrabble: **the
+bonus is carried by the colour of the square, and what counts is the match** — not the square alone
+and not the letter.
+
+## Colours — this is the game
+
+A tile played on a coloured square is worth **three times its value** if **its own colour matches
+the square's**. A tile of any other colour scores plainly: **there is no penalty for a mismatch**.
+
+A tile's colour is not arbitrary — it follows directly from its value:
+
+| Value | Colour |
+|---|---|
+| 1 | 🟡 yellow |
+| 2 | 🟢 green |
+| 3 | 🔵 blue |
+| 5 | 🔴 red |
+| 0 (blank) | ⬜ white |
+
+A blank has no colour, so it never takes a letter bonus — and it is worth 0 anyway.
+
+## Word squares
+
+Squares marked **2×** and **3×** multiply the **whole word**, whatever the colours. If one word
+covers two 2× squares, the multipliers **compound**: the word is ×4, not ×2.
+
+A square's bonus counts **once** — only in the move that covered it. Later words running through an
+occupied square score without it.
+
+## Rack, bag and bingo
+
+- Rack: **7 tiles**, refilled to seven after every move while the bag lasts.
+- In the bag at the start: **100 tiles**.
+- Using your **whole rack** in one move is a **bingo**: **+50 points**, added **after** the word
+  multipliers. With a full rack that is seven tiles.
+
+## Exchanging
+
+An exchange is a **move**, not a free skip — it costs your turn exactly as playing a word does. It
+has two limits:
+
+- at most **3 exchanges per game**, per player;
+- the bag must hold **at least 7 tiles**, or the exchange is unavailable.
+
+## Word checking
+
+When you create a table you pick one of two modes, and it applies to everybody at that table.
+
+**Auto-validation** — *a word outside the dictionary cannot be played*. Legality hints are on, so
+you can see whether a word will pass before you commit it.
+
+**Challenge** — *the next player may challenge the word*. A wrong challenge costs a turn. Legality
+hints are off: the risk runs both ways, as at a table with real tiles.
+
+## How a game ends, and the final score
+
+A game ends in one of two ways:
+
+1. **somebody goes out** — plays away every tile on their rack once the bag is empty;
+2. **silence** — every player still in the game has passed twice in a row.
+
+Then the final score is settled:
+
+- everybody **subtracts** the value of the tiles left on their own rack;
+- whoever went out **adds** the total of everybody else's remaining tiles.
+
+Running out of time is not a pass and does not count towards the silence rule. A player whose
+**flag has fallen** cannot win the game, and neither can one who **resigned** — even if they were
+ahead.
+
+---
+
+New here? [Start page](English). Something here disagrees with what the game does?
+[Tell us](https://github.com/robmar-net/literaki/issues/new/choose) — a rules page can be wrong too.

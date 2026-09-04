@@ -2,11 +2,11 @@
 
 > [!WARNING]
 > **Proyecto en construcción.** Literaki todavía se está haciendo: algo puede fallar y
-> el aspecto cambiará. Disculpa las molestias — y gracias por la paciencia.
+> el aspecto cambiará. Disculpe las molestias — y gracias por la paciencia.
 
-Un juego de palabras cruzadas en el que la bonificación la lleva el **color** de
-la casilla, no la letra. De dos a cuatro jugadores, reloj de ajedrez y cuatro
-idiomas jugables. **Sin registro.**
+Un juego de palabras cruzadas en el que la bonificación la lleva el **color de la casilla, no la
+letra** — y lo que cuenta es que el color de su ficha **coincida** con el de la casilla. De dos a
+cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 
 ### ▶ [Jugar](https://literaki.fly.dev)
 
@@ -14,12 +14,22 @@ idiomas jugables. **Sin registro.**
 
 ## Cómo empezar
 
-1. Abre **[literaki.fly.dev](https://literaki.fly.dev)** y pulsa **Mesa nueva**.
-2. Elige el idioma de la partida, el número de plazas (2–4) y un reloj — o juega sin él.
-3. Envía el enlace a tus amigos. Quien lo abra, se sienta.
+1. Abra **[literaki.fly.dev](https://literaki.fly.dev)** y pulse **Mesa nueva**.
+2. Configure la mesa: cinco cosas, todas en la misma pantalla:
+   - **Idioma** de la partida: polski, english, español o українська;
+   - **Comprobación de palabras**: *Validación automática* o *Impugnación* —
+     [qué significan](Reglas#comprobación-de-palabras);
+   - **Sitios**: 2, 3 o 4;
+   - **Reloj**: *Sin reloj*, *Rápido* (5 min + 10 s), *Una hora* (1 h), *Por correspondencia* (24 h)
+     o *Personalizado*. Es un presupuesto para **toda la partida** y por jugador, no por jugada;
+   - **Su nombre** — con eso basta, no hay cuenta.
+3. Pulse **Crear la mesa** y envíe el enlace a sus amigos. Quien lo abra, se sienta.
 
-Las partidas en curso aparecen en la página de inicio y puedes **mirarlas** sin
-sentarte a la mesa.
+Las partidas en curso aparecen en la página de inicio y puede **verlas** sin sentarse a la mesa.
+También hay un interruptor de **Notificaciones**: el navegador le avisará cuando sea su turno,
+cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
+
+📖 **[Reglas](Reglas)** — colores, multiplicadores, bingo, cambios y final de la partida.
 
 ![Una partida en curso](images/game-es.png)
 
@@ -28,18 +38,28 @@ sentarte a la mesa.
 | | |
 |---|---|
 | **Interfaz** — 6 | polski · english · українська · français · deutsch · español |
-| **Partida** — fichas y diccionario — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (SpellUK) |
+| **Partida** — fichas y diccionario — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
-El idioma de la interfaz lo eliges tú y tu navegador lo recuerda. El idioma de la
-partida se fija al crear la mesa y vale para todos los que se sientan a ella:
-determina las fichas, sus valores y el diccionario.
+El idioma de la interfaz lo elige usted y su navegador lo recuerda. El idioma de la partida se fija
+al crear la mesa y vale para todos los que se sienten a ella: determina las fichas, sus valores y el
+diccionario.
 
-<a id="report"></a>
+## Sus datos
+
+No hay cuenta, y no hay nada que borrar. Lo que sí existe:
+
+- **el nombre que escriba** y un identificador de jugador, guardados en su propio navegador
+  (`localStorage`);
+- **el estado de la mesa y el chat**, en el servidor, que **desaparecen con la mesa**;
+- su **derecho a volver** a una mesa caduca a las **24 horas**; las mesas abandonadas se limpian a
+  las **48**;
+- **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
+  mantiene consultables durante **7 días** y no declara una retención mayor.
 
 ## ¿Algo no funciona?
 
-Abre un ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
-Escribe en polaco, inglés, español o ucraniano — como prefieras.
+Abra una incidencia: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
+Escriba en polaco, inglés, español o ucraniano — como prefiera.
 
 ## Licencias
 
@@ -51,4 +71,4 @@ Escribe en polaco, inglés, español o ucraniano — como prefieras.
 
 ---
 
-*El código fuente está en un repositorio privado. Este existe para la wiki y para los tickets.*
+*El código fuente está en un repositorio privado. Este existe para la wiki y para las incidencias.*

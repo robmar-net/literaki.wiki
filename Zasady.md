@@ -1,0 +1,75 @@
+# Zasady
+
+Literaki to gra w układanie słów na planszy 15×15. Od Scrabble odróżnia ją jedno: **premię niesie
+kolor pola, a liczy się dopasowanie** — nie samo pole i nie sama litera.
+
+## Kolory — o to w tej grze chodzi
+
+Płytka położona na kolorowym polu jest warta **trzy razy tyle**, jeśli **jej kolor zgadza się
+z kolorem pola**. Płytka w innym kolorze liczy się normalnie: **nie ma za to żadnej kary**.
+
+Kolor płytki nie jest przypadkowy — wynika wprost z jej wartości:
+
+| Wartość | Kolor |
+|---|---|
+| 1 | 🟡 żółty |
+| 2 | 🟢 zielony |
+| 3 | 🔵 niebieski |
+| 5 | 🔴 czerwony |
+| 0 (blank) | ⬜ biały |
+
+Blank nie ma koloru, więc nigdy nie łapie premii literowej — i tak jest wart 0.
+
+## Pola słowne
+
+Pola oznaczone **2×** i **3×** mnożą **całe słowo**, niezależnie od koloru. Jeśli jedno słowo
+zahacza o dwa pola 2×, mnożniki się **składają**: wynik jest ×4, nie ×2.
+
+Premia z pola działa **raz** — tylko w ruchu, który to pole zakrył. Kolejne słowa przechodzące przez
+zajęte pole liczą się już bez niej.
+
+## Stojak, worek i bingo
+
+- Stojak: **7 płytek**, uzupełniany do siedmiu po każdym ruchu, póki są w worku.
+- W worku na start: **100 płytek**.
+- Zużycie w jednym ruchu **całego stojaka** to **bingo**: **+50 punktów**, doliczane
+  **po** mnożnikach słownych. Przy pełnym stojaku to siedem płytek.
+
+## Wymiana
+
+Wymiana płytek to **ruch**, a nie darmowe pominięcie kolejki — kosztuje kolejkę tak samo jak
+położenie słowa. Ma dwa ograniczenia:
+
+- najwyżej **3 wymiany na całą partię**, dla każdego gracza;
+- w worku musi być **co najmniej 7 płytek** — inaczej wymiana jest niedostępna.
+
+## Sprawdzanie słów
+
+Zakładając stolik wybierasz jeden z dwóch trybów, i obowiązuje on wszystkich przy stole.
+
+**Autowalidacja** — *nie da się położyć słowa spoza słownika*. Podpowiedź legalności jest włączona,
+więc widzisz, czy słowo przejdzie, zanim je zatwierdzisz.
+
+**Kwestionowanie słów** — *następny gracz może zakwestionować słowo*. Błędne zakwestionowanie
+kosztuje kolejkę. Podpowiedź legalności jest wyłączona: ryzyko jest po obu stronach, jak przy stole
+z prawdziwymi płytkami.
+
+## Koniec partii i punktacja końcowa
+
+Partia kończy się na jeden z dwóch sposobów:
+
+1. **ktoś wychodzi** — pozbywa się wszystkich płytek ze stojaka, gdy worek jest już pusty;
+2. **cisza** — każdy grający pod rząd dwa razy spasował.
+
+Potem liczy się końcowe punkty:
+
+- każdy **odejmuje** od swojego wyniku sumę płytek, które zostały mu na stojaku;
+- kto wyszedł, **dodaje** sobie sumę płytek pozostałych u wszystkich innych.
+
+Przegrany czas to nie jest spasowanie i nie liczy się do ciszy. Komu **opadła chorągiewka**, ten
+partii nie wygra, tak samo jak ten, kto się **poddał** — nawet prowadząc.
+
+---
+
+Nie wiesz, jak zacząć? [Strona startowa](Home). Coś się nie zgadza z tym, co widzisz w grze?
+[Zgłoś to](https://github.com/robmar-net/literaki/issues/new/choose) — opis zasad też bywa błędny.

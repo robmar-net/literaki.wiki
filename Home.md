@@ -4,8 +4,9 @@
 > **Projekt w budowie.** Literaki dopiero powstają: coś może nie działać, a wygląd
 > jeszcze się zmieni. Przepraszamy — i dziękujemy za cierpliwość.
 
-Krzyżówkowa gra w słowa z premiami za kolor pól. Dwóch do czterech graczy, zegar
-szachowy, cztery języki gry. **Bez zakładania konta.**
+Krzyżówkowa gra w słowa, w której premię niesie **kolor pola, a nie litera** — i liczy się to, czy
+kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szachowy, cztery języki gry.
+**Bez zakładania konta.**
 
 ### ▶ [Zagraj](https://literaki.fly.dev)
 
@@ -14,10 +15,20 @@ szachowy, cztery języki gry. **Bez zakładania konta.**
 ## Jak zacząć
 
 1. Wejdź na **[literaki.fly.dev](https://literaki.fly.dev)** i kliknij **Nowy stolik**.
-2. Wybierz język gry, liczbę miejsc (2–4) i zegar — albo graj bez zegara.
-3. Wyślij link znajomym. Kto wejdzie, ten siada.
+2. Ustaw stolik — pięć rzeczy, wszystkie na jednym ekranie:
+   - **Język** gry: polski, english, español albo українська;
+   - **Sprawdzanie słów**: *Autowalidacja* albo *Kwestionowanie słów* — [co to znaczy](Zasady#sprawdzanie-słów);
+   - **Liczba miejsc**: 2, 3 albo 4;
+   - **Zegar**: *Bez zegara*, *Szybka* (5 min + 10 s), *Godzinna* (1 h), *Korespondencyjna* (24 h)
+     albo *Własna*. To budżet na **całą partię** dla każdego gracza, a nie na ruch;
+   - **Twoje imię** — tyle wystarczy, konta nie ma.
+3. Kliknij **Utwórz stolik** i wyślij link znajomym. Kto wejdzie, ten siada.
 
-Partie w toku widać na stronie głównej i można je **oglądać**, nie siadając do stolika.
+Partie w toku widać na stronie głównej i można je **oglądać**, nie siadając do stolika. Jest też
+przełącznik **Powiadomienia**: przeglądarka odezwie się, gdy przyjdzie Twoja kolej, ktoś usiądzie,
+partia ruszy albo opadnie chorągiewka.
+
+📖 **[Zasady gry](Zasady)** — kolory, mnożniki, bingo, wymiana i koniec partii.
 
 ![Stolik w trakcie gry](images/game-pl.png)
 
@@ -26,13 +37,21 @@ Partie w toku widać na stronie głównej i można je **oglądać**, nie siadaj�
 | | |
 |---|---|
 | **Interfejs** — 6 | polski · english · українська · français · deutsch · español |
-| **Gra** — litery i słownik — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (SpellUK) |
+| **Gra** — litery i słownik — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
-Język interfejsu wybierasz dla siebie i pamięta go przeglądarka. Język gry ustala
-się przy zakładaniu stolika i obowiązuje wszystkich, którzy przy nim siedzą — to
-on decyduje o literach, ich wartościach i słowniku.
+Język interfejsu wybierasz dla siebie i pamięta go przeglądarka. Język gry ustala się przy
+zakładaniu stolika i obowiązuje wszystkich, którzy przy nim siedzą — to on decyduje o literach, ich
+wartościach i słowniku.
 
-<a id="report"></a>
+## Twoje dane
+
+Konta nie ma i nie ma czego kasować. Co jest:
+
+- **imię, które podasz**, i identyfikator gracza — trzymane w Twojej przeglądarce (`localStorage`);
+- **stan stolika i czat** — na serwerze, i **giną razem ze stolikiem**;
+- **prawo powrotu** do stolika wygasa po **24 godzinach**, porzucone stoliki są sprzątane po **48**;
+- **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez
+  **7 dni** i żadnej dłuższej retencji nie deklaruje.
 
 ## Coś nie działa?
 
