@@ -53,6 +53,8 @@ There is no account, and nothing to delete. What exists:
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and
   states no longer retention.
 
+<a id="report"></a>
+
 ## Something broken?
 
 Open a ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.

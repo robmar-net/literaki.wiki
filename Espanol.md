@@ -56,6 +56,8 @@ No hay cuenta, y no hay nada que borrar. Lo que sí existe:
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
   mantiene consultables durante **7 días** y no declara una retención mayor.
 
+<a id="report"></a>
+
 ## ¿Algo no funciona?
 
 Abra una incidencia: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.

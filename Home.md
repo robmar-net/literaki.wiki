@@ -53,6 +53,8 @@ Konta nie ma i nie ma czego kasować. Co jest:
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez
   **7 dni** i żadnej dłuższej retencji nie deklaruje.
 
+<a id="report"></a>
+
 ## Coś nie działa?
 
 Załóż zgłoszenie: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
