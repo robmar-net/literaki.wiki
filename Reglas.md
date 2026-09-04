@@ -11,13 +11,16 @@ casilla**. Una ficha de otro color puntúa normal: **no hay ninguna penalizació
 
 El color de una ficha no es arbitrario: se deriva de su valor.
 
-| Valor | Color | Fichas |
-|---|---|---|
-| **1** | amarillo | ![A E I L N O R S T U](images/tiles-es-yellow.png) |
-| **2** | verde | ![B C D G M P](images/tiles-es-green.png) |
-| **3** | azul | ![F H Q V Y](images/tiles-es-blue.png) |
-| **5** | rojo | ![J Ñ X Z](images/tiles-es-red.png) |
-| **0** | blanco | ![blank](images/tiles-es-white.png) El comodín: sin color, así que nunca recibe la bonificación de letra. |
+| Valor | Color | Cuántas | Fichas |
+|---|---|---|---|
+| **1** | amarillo | **70** | ![A E I L N O R S T U](images/tiles-es-yellow.png) |
+| **2** | verde | **18** | ![B C D G M P](images/tiles-es-green.png) |
+| **3** | azul | **6** | ![F H Q V Y](images/tiles-es-blue.png) |
+| **5** | rojo | **4** | ![J Ñ X Z](images/tiles-es-red.png) |
+| **0** | blanco | **2** | ![blank](images/tiles-es-white.png) El comodín: sin color, así que nunca recibe la bonificación de letra. |
+
+**100 en total.** No hace falta llevar la cuenta de memoria: el botón **Restantes** muestra todas
+las fichas, menos el tablero y su atril.
 
 Estas son **todas** las fichas que contiene la bolsa española. Las letras **k** y **w** no están
 en ella: el diccionario español no las necesita, así que no tienen ficha y no se pueden jugar.
@@ -33,7 +36,7 @@ posteriores que pasen por una casilla ocupada puntúan sin ella.
 ## Atril, bolsa y bingo
 
 - Atril: **7 fichas**, repuesto hasta siete tras cada jugada mientras quede bolsa.
-- En la bolsa al empezar: **100 fichas**.
+- En la bolsa al empezar: las **100 fichas** de la tabla anterior.
 - Usar **todo el atril** en una jugada es un **bingo**: **+50 puntos**, sumados **después** de los
   multiplicadores de palabra. Con el atril lleno son siete fichas.
 

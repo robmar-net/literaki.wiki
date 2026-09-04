@@ -11,13 +11,16 @@ the square's**. A tile of any other colour scores plainly: **there is no penalty
 
 A tile's colour is not arbitrary — it follows directly from its value:
 
-| Value | Colour | Tiles |
-|---|---|---|
-| **1** | yellow | ![A E I L N O R S T U](images/tiles-en-yellow.png) |
-| **2** | green | ![B C D G M P](images/tiles-en-green.png) |
-| **3** | blue | ![F H K V W Y](images/tiles-en-blue.png) |
-| **5** | red | ![J Q X Z](images/tiles-en-red.png) |
-| **0** | white | ![blank](images/tiles-en-white.png) The blank — no colour, so it never takes a letter bonus. |
+| Value | Colour | How many | Tiles |
+|---|---|---|---|
+| **1** | yellow | **68** | ![A E I L N O R S T U](images/tiles-en-yellow.png) |
+| **2** | green | **15** | ![B C D G M P](images/tiles-en-green.png) |
+| **3** | blue | **11** | ![F H K V W Y](images/tiles-en-blue.png) |
+| **5** | red | **4** | ![J Q X Z](images/tiles-en-red.png) |
+| **0** | white | **2** | ![blank](images/tiles-en-white.png) The blank — no colour, so it never takes a letter bonus. |
+
+**100 in all.** You do not have to keep count in your head: the **Remaining** button shows the
+full pool, less what is on the board and on your own rack.
 
 These are **every** tile the English bag holds. Each language has its own set: the Spanish bag
 has no **k** or **w** at all, and the Polish one no **q**, **v** or **x** — a letter its
@@ -34,7 +37,7 @@ occupied square score without it.
 ## Rack, bag and bingo
 
 - Rack: **7 tiles**, refilled to seven after every move while the bag lasts.
-- In the bag at the start: **100 tiles**.
+- In the bag at the start: all **100 tiles** from the table above.
 - Using your **whole rack** in one move is a **bingo**: **+50 points**, added **after** the word
   multipliers. With a full rack that is seven tiles.
 

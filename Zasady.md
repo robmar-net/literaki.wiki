@@ -10,13 +10,16 @@ z kolorem pola**. Płytka w innym kolorze liczy się normalnie: **nie ma za to �
 
 Kolor płytki nie jest przypadkowy — wynika wprost z jej wartości:
 
-| Wartość | Kolor | Płytki |
-|---|---|---|
-| **1** | żółty | ![A E I N O R S W Z](images/tiles-pl-yellow.png) |
-| **2** | zielony | ![C D K L M P T Y](images/tiles-pl-green.png) |
-| **3** | niebieski | ![B G H J Ł U](images/tiles-pl-blue.png) |
-| **5** | czerwony | ![Ą Ć Ę F Ń Ó Ś Ź Ż](images/tiles-pl-red.png) |
-| **0** | biały | ![blank](images/tiles-pl-white.png) Blank — bez koloru, nie łapie premii literowej. |
+| Wartość | Kolor | Ile | Płytki |
+|---|---|---|---|
+| **1** | żółty | **52** | ![A E I N O R S W Z](images/tiles-pl-yellow.png) |
+| **2** | zielony | **25** | ![C D K L M P T Y](images/tiles-pl-green.png) |
+| **3** | niebieski | **12** | ![B G H J Ł U](images/tiles-pl-blue.png) |
+| **5** | czerwony | **9** | ![Ą Ć Ę F Ń Ó Ś Ź Ż](images/tiles-pl-red.png) |
+| **0** | biały | **2** | ![blank](images/tiles-pl-white.png) Blank — bez koloru, nie łapie premii literowej. |
+
+**Razem 100.** W trakcie partii nie musisz liczyć w pamięci: przycisk **Pozostało** pokazuje
+pełną pulę bez tego, co leży na planszy i co masz na stojaku.
 
 To są **wszystkie** płytki, jakie polski worek zawiera. Liter **q**, **v** i **x** nie ma w nim
 wcale — polski słownik ich nie potrzebuje, więc nie mają płytki i nie da się ich położyć.
@@ -32,7 +35,7 @@ zajęte pole liczą się już bez niej.
 ## Stojak, worek i bingo
 
 - Stojak: **7 płytek**, uzupełniany do siedmiu po każdym ruchu, póki są w worku.
-- W worku na start: **100 płytek**.
+- W worku na start: wszystkie **100 płytek** z tabeli wyżej.
 - Zużycie w jednym ruchu **całego stojaka** to **bingo**: **+50 punktów**, doliczane
   **po** mnożnikach słownych. Przy pełnym stojaku to siedem płytek.
 
