@@ -32,6 +32,30 @@ somebody sits down, when a game starts, and when a flag falls.
 
 ![A game in progress](images/game-en.png)
 
+## Bots
+
+Short of players? **The host can put a machine on a free seat** — the **Add a bot** button is in the
+waiting room, and only the host sees it. Right now there are two:
+
+- **Brynhildr** — *"Plays common words and misses something now and then."*
+- **Grażyna** — *"Knows the whole word list and plays the best move."*
+
+A few things worth knowing:
+
+- **A bot only plays with auto-validation.** It does not play the challenge window and cannot be
+  seated at a challenge table — the waiting room says so where the button would be.
+- **Somebody at the table has to be a person.** A table of nothing but bots will not start.
+- **It plays the same game you do** — the same connection, the same rules, the same clock. It sees
+  nothing a player cannot.
+- **If a bot goes quiet, its turn passes rather than its seat.** After a minute without a move the
+  server passes for it; the bot stays in the game and keeps its score.
+
+> [!NOTE]
+> Bots are new and **the details will still move** — the levels are not calibrated yet, and a third
+> one, gentler than Brynhildr, is planned. Over 300 bot-against-bot games (2026-09-05) Grażyna beat
+> Brynhildr **89 times in 100**, finishing about **111 points** ahead. That is one run on one
+> machine, not a promise.
+
 ## Languages
 
 | | |

@@ -32,6 +32,30 @@ partia ruszy albo opadnie chorągiewka.
 
 ![Stolik w trakcie gry](images/game-pl.png)
 
+## Boty
+
+Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu bota** — przycisk
+**Dodaj bota** jest w poczekalni i widzi go tylko gospodarz. Na razie są dwa:
+
+- **Brynhildr** — *„Gra pospolitymi słowami, czasem coś przegapi."*
+- **Grażyna** — *„Zna cały słownik i gra najlepszy ruch."*
+
+Kilka rzeczy, które warto wiedzieć:
+
+- **Bot gra tylko przy autowalidacji.** Nie kwestionuje słów i nie da się go posadzić przy stoliku
+  z kwestionowaniem — poczekalnia mówi o tym w miejscu przycisku.
+- **Ktoś przy stoliku musi być człowiekiem.** Stolik z samych botów się nie zacznie.
+- **Bot gra w tę samą grę co Ty** — tym samym łączem, na tych samych zasadach i z tym samym
+  zegarem. Nie widzi niczego, czego nie widzi gracz.
+- **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
+  pasuje za niego; bot zostaje w grze i zachowuje punkty.
+
+> [!NOTE]
+> Boty są nowe i **szczegóły jeszcze się zmienią** — poziomy nie są wykalibrowane, a trzeci,
+> słabszy od Brynhildr, jest w planach. W 300 partiach bota przeciw botowi (2026-09-05) Grażyna
+> wygrywała z Brynhildr **89 razy na 100** i kończyła średnio **111 punktów** przed nią. To jedna
+> seria na jednej maszynie, a nie obietnica.
+
 ## Języki
 
 | | |

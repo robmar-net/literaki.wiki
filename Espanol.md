@@ -33,6 +33,30 @@ cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
 
 ![Una partida en curso](images/game-es.png)
 
+## Bots
+
+¿Faltan jugadores? **El anfitrión puede sentar una máquina en un asiento libre**: el botón
+**Añadir un bot** está en la sala de espera y solo lo ve el anfitrión. Por ahora hay dos:
+
+- **Brynhildr** — *«Juega palabras comunes y de vez en cuando se le escapa alguna.»*
+- **Grażyna** — *«Conoce todo el diccionario y juega la mejor jugada.»*
+
+Algunas cosas que conviene saber:
+
+- **Un bot solo juega con validación automática.** No impugna palabras y no se le puede sentar en
+  una mesa con impugnación: la sala de espera lo dice donde estaría el botón.
+- **Alguien en la mesa tiene que ser una persona.** Una mesa de solo bots no arranca.
+- **Juega la misma partida que usted**: la misma conexión, las mismas reglas, el mismo reloj. No ve
+  nada que no vea un jugador.
+- **Si un bot se queda callado, se pierde su turno y no su asiento.** Tras un minuto sin jugada el
+  servidor pasa por él; el bot sigue en la partida y conserva sus puntos.
+
+> [!NOTE]
+> Los bots son nuevos y **los detalles aún se moverán**: los niveles todavía no están calibrados y
+> está previsto un tercero, más flojo que Brynhildr. En 300 partidas de bot contra bot (2026-09-05)
+> Grażyna ganó a Brynhildr **89 veces de cada 100** y terminó unos **111 puntos** por delante. Es
+> una sola serie en una sola máquina, no una promesa.
+
 ## Idiomas
 
 | | |
