@@ -35,8 +35,9 @@ partia ruszy albo opadnie chorągiewka.
 ## Boty
 
 Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu bota** — przycisk
-**Dodaj bota** jest w poczekalni i widzi go tylko gospodarz. Na razie są dwa:
+**Dodaj bota** jest w poczekalni i widzi go tylko gospodarz. Są trzy:
 
+- **Jagienka** — *„Dopiero się uczy — często przegapia okazje i gra krótko."*
 - **Brynhildr** — *„Gra pospolitymi słowami, czasem coś przegapi."*
 - **Grażyna** — *„Zna cały słownik i gra najlepszy ruch."*
 
@@ -50,11 +51,24 @@ Kilka rzeczy, które warto wiedzieć:
 - **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
   pasuje za niego; bot zostaje w grze i zachowuje punkty.
 
+### Ile zdobywają punktów
+
+Średni wynik przy stoliku dwuosobowym, po polsku, 200 partii na wiersz (2026-09-05). Wiersz mówi,
+kto zdobywa; kolumna — przeciw komu:
+
+| | z Jagienką | z Brynhildr | z Grażyną |
+|---|---|---|---|
+| **Jagienka** | 288 | 256 | 240 |
+| **Brynhildr** | 393 | 359 | 342 |
+| **Grażyna** | 480 | 442 | 433 |
+
+**Poziom nie ma jednej średniej** — Jagienka zdobywa 288 przeciw sobie i 240 przeciw Grażynie, bo
+silniejszy przeciwnik zabiera planszę i płytki, których jej brakowało. Kto wygrywa: Brynhildr bije
+Jagienkę **98 razy na 100**, Grażyna bije Jagienkę **100 na 100**, a Brynhildr — **86 na 100**.
+
 > [!NOTE]
-> Boty są nowe i **szczegóły jeszcze się zmienią** — poziomy nie są wykalibrowane, a trzeci,
-> słabszy od Brynhildr, jest w planach. W 300 partiach bota przeciw botowi (2026-09-05) Grażyna
-> wygrywała z Brynhildr **89 razy na 100** i kończyła średnio **111 punktów** przed nią. To jedna
-> seria na jednej maszynie, a nie obietnica.
+> To boty przeciw botom — **nikt nie zmierzył bota przeciw człowiekowi.** Wynik gracza leży gdzieś
+> między tymi wierszami. Boty są nowe i szczegóły jeszcze się zmienią.
 
 ## Języki
 

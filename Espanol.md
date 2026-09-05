@@ -36,8 +36,9 @@ cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
 ## Bots
 
 ¿Faltan jugadores? **El anfitrión puede sentar una máquina en un asiento libre**: el botón
-**Añadir un bot** está en la sala de espera y solo lo ve el anfitrión. Por ahora hay dos:
+**Añadir un bot** está en la sala de espera y solo lo ve el anfitrión. Hay tres:
 
+- **Jagienka** — *«Todavía aprende — se le escapa mucho y juega palabras cortas.»*
 - **Brynhildr** — *«Juega palabras comunes y de vez en cuando se le escapa alguna.»*
 - **Grażyna** — *«Conoce todo el diccionario y juega la mejor jugada.»*
 
@@ -51,11 +52,25 @@ Algunas cosas que conviene saber:
 - **Si un bot se queda callado, se pierde su turno y no su asiento.** Tras un minuto sin jugada el
   servidor pasa por él; el bot sigue en la partida y conserva sus puntos.
 
+### Cuántos puntos hacen
+
+Puntuación media en una mesa de dos jugadores en polaco, 200 partidas por fila (2026-09-05). La fila
+dice quién puntúa; la columna, contra quién:
+
+| | contra Jagienka | contra Brynhildr | contra Grażyna |
+|---|---|---|---|
+| **Jagienka** | 288 | 256 | 240 |
+| **Brynhildr** | 393 | 359 | 342 |
+| **Grażyna** | 480 | 442 | 433 |
+
+**Un nivel no tiene una media única**: Jagienka hace 288 contra sí misma y 240 contra Grażyna,
+porque un rival más fuerte se lleva el tablero y las fichas que ella necesitaba. Quién gana:
+Brynhildr vence a Jagienka **98 veces de cada 100**, Grażyna vence a Jagienka **100 de 100** y a
+Brynhildr **86 de 100**.
+
 > [!NOTE]
-> Los bots son nuevos y **los detalles aún se moverán**: los niveles todavía no están calibrados y
-> está previsto un tercero, más flojo que Brynhildr. En 300 partidas de bot contra bot (2026-09-05)
-> Grażyna ganó a Brynhildr **89 veces de cada 100** y terminó unos **111 puntos** por delante. Es
-> una sola serie en una sola máquina, no una promesa.
+> Son bots contra bots: **nadie ha medido un bot contra una persona.** La puntuación de un jugador
+> queda en algún punto entre estas filas. Los bots son nuevos y los detalles aún se moverán.
 
 ## Idiomas
 

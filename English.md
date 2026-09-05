@@ -35,8 +35,9 @@ somebody sits down, when a game starts, and when a flag falls.
 ## Bots
 
 Short of players? **The host can put a machine on a free seat** — the **Add a bot** button is in the
-waiting room, and only the host sees it. Right now there are two:
+waiting room, and only the host sees it. There are three:
 
+- **Jagienka** — *"Still learning — misses a lot and keeps its words short."*
 - **Brynhildr** — *"Plays common words and misses something now and then."*
 - **Grażyna** — *"Knows the whole word list and plays the best move."*
 
@@ -50,11 +51,24 @@ A few things worth knowing:
 - **If a bot goes quiet, its turn passes rather than its seat.** After a minute without a move the
   server passes for it; the bot stays in the game and keeps its score.
 
+### How many points they score
+
+Mean score at a two-player Polish table, 200 games per row (2026-09-05). The row is who scores, the
+column is who they are up against:
+
+| | vs Jagienka | vs Brynhildr | vs Grażyna |
+|---|---|---|---|
+| **Jagienka** | 288 | 256 | 240 |
+| **Brynhildr** | 393 | 359 | 342 |
+| **Grażyna** | 480 | 442 | 433 |
+
+**A level has no single average** — Jagienka scores 288 against herself and 240 against Grażyna,
+because a stronger opponent takes the board and the tiles she needed. Who wins: Brynhildr beats
+Jagienka **98 times in 100**, Grażyna beats Jagienka **100 in 100** and Brynhildr **86 in 100**.
+
 > [!NOTE]
-> Bots are new and **the details will still move** — the levels are not calibrated yet, and a third
-> one, gentler than Brynhildr, is planned. Over 300 bot-against-bot games (2026-09-05) Grażyna beat
-> Brynhildr **89 times in 100**, finishing about **111 points** ahead. That is one run on one
-> machine, not a promise.
+> These are bots against bots — **nobody has measured a bot against a person.** A player's score
+> sits somewhere between these rows. Bots are new and the details will still move.
 
 ## Languages
 
