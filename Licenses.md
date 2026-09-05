@@ -106,6 +106,3 @@ For a player, in practice:
 **"Literaki"** is a word game created in 2002 by **Marek Futrega** for kurnik.pl, where its
 originator describes it as belonging to the public domain. This project makes **no trademark claim**
 to the name and is **not affiliated** with kurnik.pl or with any other operator of a game by that name.
-
-**"Scrabble"** is a registered trademark of its respective owners. This project is not affiliated
-with, endorsed by or connected to them.

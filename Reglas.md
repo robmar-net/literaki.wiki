@@ -1,7 +1,7 @@
 # Reglas
 
-Literaki es un juego de palabras cruzadas en un tablero de 15×15. Una cosa lo distingue del
-Scrabble: **la bonificación la lleva el color de la casilla, y lo que cuenta es la coincidencia** —
+Literaki es un juego de palabras cruzadas en un tablero de 15×15. Una cosa lo distingue: **la
+bonificación la lleva el color de la casilla, y lo que cuenta es la coincidencia** —
 no la casilla sola ni la letra.
 
 ## Los colores: de esto va el juego

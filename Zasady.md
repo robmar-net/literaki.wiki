@@ -1,6 +1,6 @@
 # Zasady
 
-Literaki to gra w układanie słów na planszy 15×15. Od Scrabble odróżnia ją jedno: **premię niesie
+Literaki to gra w układanie słów na planszy 15×15. Wyróżnia ją jedno: **premię niesie
 kolor pola, a liczy się dopasowanie** — nie samo pole i nie sama litera.
 
 ## Kolory — o to w tej grze chodzi

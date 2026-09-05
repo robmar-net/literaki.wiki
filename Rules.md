@@ -1,6 +1,6 @@
 # Rules
 
-Literaki is a crossword tile game on a 15×15 board. One thing sets it apart from Scrabble: **the
+Literaki is a crossword tile game on a 15×15 board. One thing sets it apart: **the
 bonus is carried by the colour of the square, and what counts is the match** — not the square alone
 and not the letter.
 
