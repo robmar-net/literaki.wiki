@@ -47,17 +47,17 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 
 ### Sześć poziomów
 
-Od najsłabszego. Wszystkie liczby są z partii **przeciw Brynhildr**, po polsku — bo liczba bez
-podanego przeciwnika nic nie znaczy:
+Od najsłabszego. To są **te same liczby, które aplikacja pokazuje przy nazwie bota** — z partii
+przeciw Brynhildr, po polsku, bo wynik bez podanego przeciwnika nic nie znaczy:
 
-| poziom | punktów na partię | wygrywa z Brynhildr | ruchów w partii |
-|---|---|---|---|
-| **Janko** | ≈ 100 | 0% | 38 |
-| **Gniewko** | ≈ 140 | 0% | 34 |
-| **Jagienka** | ≈ 250 | 2% | 30 |
-| **Brynhildr** | ≈ 360 | 51% | 27 |
-| **Thalia** | ≈ 440 | 81% | 25 |
-| **Grażyna** | ≈ 440 | 88% | 26 |
+| poziom | punktów na partię z Brynhildr |
+|---|---|
+| **Janko** | ≈ 100 |
+| **Gniewko** | ≈ 140 |
+| **Jagienka** | ≈ 250 |
+| **Brynhildr** | ≈ 360 |
+| **Thalia** | ≈ 440 |
+| **Grażyna** | ≈ 440 |
 
 > [!WARNING]
 > **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
@@ -69,14 +69,16 @@ planszę i płytki.
 
 Trzy rzeczy, których tabela nie powie:
 
-- **Janko i Gniewko są do nauki, a partia z nimi trwa dłużej** — jakieś 38 ruchów wobec 26. Kładą
-  mniej płytek na turę, więc worek pustoszeje wolniej.
+- **Janko i Gniewko są do nauki, a partia z nimi trwa wyraźnie dłużej.** Kładą mniej płytek na
+  turę, więc worek pustoszeje wolniej i ruchów jest sporo więcej. To jedyna zmiana, którą czuć od
+  razu.
 - **Słabszy bot to nie jest bot, który gorzej widzi.** Widzi wszystkie ruchy, które widzi Grażyna —
   po prostu nie zagra tego najwyżej punktowanego. Bot naprawdę „przegapiający" kończy grając
   najgorszy możliwy ruch, co wygląda na zepsute, a nie na początkującego.
-- **Thalia i Grażyna mają tę samą liczbę i to nie pomyłka.** Różni je zamiar, a nie siła: Thalia
-  **celowo** zostawia otwarte pola premii słownej — w mniej więcej 20% swoich tur, wobec 7%
-  u Grażyny — i płaci za to jakieś trzy punkty na partię. W aplikacji ma to dopisane przy nazwie.
+- **Thalia i Grażyna mają tę samą liczbę i to nie pomyłka.** Grażyna jest odrobinę silniejsza, ale
+  różnica, która naprawdę je dzieli, to zamiar: Thalia **celowo** zostawia otwarte pola premii
+  słownej — mniej więcej trzy razy częściej niż Grażyna — i płaci za to kilka punktów na partię.
+  W aplikacji ma to dopisane przy nazwie.
 
 > [!NOTE]
 > To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**, a wynik gracza leży gdzieś

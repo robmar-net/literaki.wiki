@@ -48,17 +48,18 @@ cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
 
 ### Seis niveles
 
-De más flojo a más fuerte. Todas las cifras son de partidas **contra Brynhildr**, en una mesa en
-polaco, porque una puntuación sin rival nombrado no dice nada:
+De más flojo a más fuerte. Son **las mismas cifras que la aplicación muestra junto al nombre del
+bot**: de partidas contra Brynhildr, en una mesa en polaco, porque una puntuación sin rival nombrado
+no dice nada:
 
-| nivel | puntos por partida | gana a Brynhildr | jugadas por partida |
-|---|---|---|---|
-| **Janko** | ≈ 100 | 0% | 38 |
-| **Gniewko** | ≈ 140 | 0% | 34 |
-| **Jagienka** | ≈ 250 | 2% | 30 |
-| **Brynhildr** | ≈ 360 | 51% | 27 |
-| **Thalia** | ≈ 440 | 81% | 25 |
-| **Grażyna** | ≈ 440 | 88% | 26 |
+| nivel | puntos por partida contra Brynhildr |
+|---|---|
+| **Janko** | ≈ 100 |
+| **Gniewko** | ≈ 140 |
+| **Jagienka** | ≈ 250 |
+| **Brynhildr** | ≈ 360 |
+| **Thalia** | ≈ 440 |
+| **Grażyna** | ≈ 440 |
 
 > [!WARNING]
 > **Estas cifras cambian de un día para otro**: en el juego se mueve mucho todavía y la tabla de
@@ -71,15 +72,16 @@ y las fichas.
 
 Tres cosas que la tabla no dice:
 
-- **Janko y Gniewko son para aprender, y una partida con ellos dura más**: unas 38 jugadas frente a
-  26. Colocan menos fichas por turno, así que la bolsa se vacía despacio.
+- **Janko y Gniewko son para aprender, y una partida con ellos dura bastante más.** Colocan menos
+  fichas por turno, así que la bolsa se vacía despacio y hay muchas más jugadas. Es el cambio que se
+  nota de inmediato.
 - **Un bot más flojo no es un bot que vea menos.** Ve todas las jugadas que ve Grażyna; lo que no
   hará es jugar la de más puntos. Un bot ajustado para «fallar de verdad» acaba jugando la *peor*
   jugada legal que encuentra, y eso parece estropeado, no principiante.
-- **Thalia y Grażyna llevan la misma cifra, y no es un error.** Lo que las separa es la intención,
-  no la fuerza: Thalia deja libres casillas de premio de palabra **a propósito** —en torno al 20%
-  de sus turnos, frente al 7% de Grażyna— y paga unos tres puntos por partida por ello. Su ficha en
-  la aplicación lo dice junto al nombre.
+- **Thalia y Grażyna llevan la misma cifra, y no es un error.** Grażyna es un poco más fuerte, pero
+  lo que de verdad las separa es la intención: Thalia deja libres casillas de premio de palabra **a
+  propósito**, unas tres veces más a menudo que Grażyna, y paga unos pocos puntos por partida por
+  ello. Su ficha en la aplicación lo dice junto al nombre.
 
 > [!NOTE]
 > Son bots contra bots: **nadie ha medido un bot contra una persona** y la puntuación de un jugador

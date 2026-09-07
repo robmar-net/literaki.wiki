@@ -47,17 +47,17 @@ waiting room, and only the host sees it.
 
 ### Six levels
 
-Weakest first. Every figure is from games **against Brynhildr**, at a Polish table — because a score
-with no opponent named means nothing:
+Weakest first. These are **the same figures the app shows beside a bot's name** — from games against
+Brynhildr, at a Polish table, because a score with no opponent named means nothing:
 
-| level | points a game | beats Brynhildr | moves a game |
-|---|---|---|---|
-| **Janko** | ≈ 100 | 0% | 38 |
-| **Gniewko** | ≈ 140 | 0% | 34 |
-| **Jagienka** | ≈ 250 | 2% | 30 |
-| **Brynhildr** | ≈ 360 | 51% | 27 |
-| **Thalia** | ≈ 440 | 81% | 25 |
-| **Grażyna** | ≈ 440 | 88% | 26 |
+| level | points a game against Brynhildr |
+|---|---|
+| **Janko** | ≈ 100 |
+| **Gniewko** | ≈ 140 |
+| **Jagienka** | ≈ 250 |
+| **Brynhildr** | ≈ 360 |
+| **Thalia** | ≈ 440 |
+| **Grażyna** | ≈ 440 |
 
 > [!WARNING]
 > **These numbers change from one day to the next** — a lot about the game is still moving, and the
@@ -70,15 +70,16 @@ the tiles.
 
 Three things the table cannot say:
 
-- **Janko and Gniewko are for learning, and a game against them runs longer** — around 38 moves
-  against 26. They place fewer tiles a turn, so the bag empties slowly.
+- **Janko and Gniewko are for learning, and a game against them runs noticeably longer.** They
+  place fewer tiles a turn, so the bag empties slowly and there are a good many more moves. It is
+  the one change you feel immediately.
 - **A weaker bot is not a bot that sees less.** It sees every move Grażyna sees; what it will not do
   is play the highest-scoring one. A bot tuned to genuinely "miss more" ends up playing the *worst*
   legal move it can find, which reads as broken rather than as a beginner.
-- **Thalia and Grażyna carry the same figure, and that is not a mistake.** What separates them is
-  intent, not strength: Thalia leaves word-bonus squares open **on purpose** — on roughly 20% of her
-  turns against Grażyna's 7% — and pays about three points a game for it. Her card in the app says
-  so beside her name.
+- **Thalia and Grażyna carry the same figure, and that is not a mistake.** Grażyna is a shade
+  stronger, but what really separates them is intent: Thalia leaves word-bonus squares open **on
+  purpose**, about three times as often as Grażyna does, and pays a few points a game for it. Her
+  card in the app says so beside her name.
 
 > [!NOTE]
 > These are bots against bots: **nobody has measured a bot against a person**, and a player's score
