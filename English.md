@@ -109,9 +109,19 @@ There is no account, and nothing to delete. What exists:
 
 <a id="report"></a>
 
-## Something broken?
+## Tell me what to improve
 
-Open a ticket: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
+**The app is still being built and I would like to hear from you** — not only when something
+breaks. What gets in the way, what is missing, what is unclear: all of it helps.
+
+Whichever suits you:
+
+- ✉️ **[robmar@architectureofvibes.com](mailto:robmar@architectureofvibes.com)** — the simplest
+  one, nothing to sign up for.
+- 🐘 **[@robmar on techhub.social](https://techhub.social/@robmar)**
+- 🐙 **[An issue on GitHub](https://github.com/robmar-net/literaki/issues/new/choose)** — needs an
+  account, but it does not get lost and other players can see it.
+
 Write in Polish, English, Spanish or Ukrainian — whichever you like.
 
 ## Licences

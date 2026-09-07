@@ -113,9 +113,19 @@ No hay cuenta, y no hay nada que borrar. Lo que sí existe:
 
 <a id="report"></a>
 
-## ¿Algo no funciona?
+## Dígame qué mejorar
 
-Abra una incidencia: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
+**La aplicación aún está en construcción y sus comentarios son bienvenidos**, no solo cuando algo
+se rompe. Qué estorba, qué falta, qué no se entiende: todo sirve.
+
+Elija lo que le resulte más cómodo:
+
+- ✉️ **[robmar@architectureofvibes.com](mailto:robmar@architectureofvibes.com)** — lo más sencillo,
+  no hay que registrarse en nada.
+- 🐘 **[@robmar en techhub.social](https://techhub.social/@robmar)**
+- 🐙 **[Una incidencia en GitHub](https://github.com/robmar-net/literaki/issues/new/choose)** —
+  necesita cuenta, pero no se pierde y los demás jugadores pueden verla.
+
 Escriba en polaco, inglés, español o ucraniano — como prefiera.
 
 ## Licencias

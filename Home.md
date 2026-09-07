@@ -108,9 +108,19 @@ Konta nie ma i nie ma czego kasować. Co jest:
 
 <a id="report"></a>
 
-## Coś nie działa?
+## Napisz, co poprawić
 
-Załóż zgłoszenie: **[Issues](https://github.com/robmar-net/literaki/issues/new/choose)**.
+**Aplikacja jest w budowie i uwagi są mile widziane** — nie tylko wtedy, gdy coś się zepsuje.
+Co przeszkadza, czego brakuje, co jest niejasne: wszystko się przyda.
+
+Wybierz, co Ci wygodniej:
+
+- ✉️ **[robmar@architectureofvibes.com](mailto:robmar@architectureofvibes.com)** — najprościej,
+  nic nie trzeba zakładać.
+- 🐘 **[@robmar na techhub.social](https://techhub.social/@robmar)**
+- 🐙 **[Zgłoszenie na GitHubie](https://github.com/robmar-net/literaki/issues/new/choose)** —
+  wymaga konta, ale nie zginie i widzą je inni gracze.
+
 Pisz po polsku, angielsku, hiszpańsku lub ukraińsku — obojętnie w którym.
 
 ## Licencje
