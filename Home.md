@@ -47,40 +47,41 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 
 ### Sześć poziomów
 
-Od najsłabszego. Pomiar z 2026-09-07 przy stoliku dwuosobowym, po polsku:
+Od najsłabszego. Wszystkie liczby są z partii **przeciw Brynhildr**, po polsku — bo liczba bez
+podanego przeciwnika nic nie znaczy:
 
-| poziom | punktów na partię | ruchów w partii | z Grażyną |
+| poziom | punktów na partię | wygrywa z Brynhildr | ruchów w partii |
 |---|---|---|---|
-| **Janko** | 149 | 64 | 86 |
-| **Gniewko** | 197 | 48 | 129 |
-| **Jagienka** | 281 | 35 | 234 |
-| **Brynhildr** | 364 | 27 | 337 |
-| **Thalia** | 431 | 23 | 406 |
-| **Grażyna** | 433 | 23 | 433 |
+| **Janko** | ≈ 100 | 0% | 38 |
+| **Gniewko** | ≈ 140 | 0% | 34 |
+| **Jagienka** | ≈ 250 | 2% | 30 |
+| **Brynhildr** | ≈ 360 | 51% | 27 |
+| **Thalia** | ≈ 440 | 81% | 25 |
+| **Grażyna** | ≈ 440 | 88% | 26 |
 
-**Poziom nie ma jednej średniej**, i o tym mówi ostatnia kolumna: „punktów na partię" to wynik
-przeciw sobie samemu, a „z Grażyną" — ten sam bot przy stoliku z najsilniejszym. W drugą stronę
-działa tak samo: Grażyna sama ze sobą zdobywa 433, a przeciw Jankowi **583**, bo słabszy przeciwnik
-oddaje jej planszę i płytki. Kto wygrywa: Grażyna bije Thalię **60 razy na 100**, Brynhildr
-**87 na 100**, a Jagienkę i słabszych praktycznie zawsze.
+> [!WARNING]
+> **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
+> nieaktualna. **Aktualną liczbę każdy bot ma przy swojej nazwie w poczekalni**, i to jest źródło.
+
+Ta sama Brynhildr przeciw Jankowi zdobywa **506**, a przeciw Grażynie **333**: ten sam bot, sto
+siedemdziesiąt punktów różnicy. **Poziom nie ma jednej średniej** — silniejszy przeciwnik zabiera
+planszę i płytki.
 
 Trzy rzeczy, których tabela nie powie:
 
-- **Janko i Gniewko są do nauki, a partia z nimi trwa dwa-trzy razy dłużej** — 64 i 48 ruchów wobec
-  23. Kładą mniej płytek na turę, więc worek pustoszeje wolniej. To jedyna zmiana, którą czuć od
-  razu.
+- **Janko i Gniewko są do nauki, a partia z nimi trwa dłużej** — jakieś 38 ruchów wobec 26. Kładą
+  mniej płytek na turę, więc worek pustoszeje wolniej.
 - **Słabszy bot to nie jest bot, który gorzej widzi.** Widzi wszystkie ruchy, które widzi Grażyna —
   po prostu nie zagra tego najwyżej punktowanego. Bot naprawdę „przegapiający" kończy grając
   najgorszy możliwy ruch, co wygląda na zepsute, a nie na początkującego.
-- **Thalia to nie słabsza Grażyna.** Ma pod spodem dokładnie to samo i oddaje jakieś dwa punkty na
-  partię **celowo**, żeby otwierać pola premiowane dla pozostałych graczy: robi to w **20%** swoich
-  tur, wobec 7% u Grażyny. Jest po to, żeby na planszy działo się więcej.
+- **Thalia i Grażyna mają tę samą liczbę i to nie pomyłka.** Różni je zamiar, a nie siła: Thalia
+  **celowo** zostawia otwarte pola premii słownej — w mniej więcej 20% swoich tur, wobec 7%
+  u Grażyny — i płaci za to jakieś trzy punkty na partię. W aplikacji ma to dopisane przy nazwie.
 
 > [!NOTE]
-> **Aktualną liczbę punktów każdy bot ma przy nazwie w poczekalni** — tam jest źródło, tabela wyżej
-> to kopia z konkretnego dnia. To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**,
-> a wynik gracza leży gdzieś między tymi wierszami. Pomiar jest z polskiego stolika i przy innym
-> języku — zwłaszcza dla Janka i Gniewka — liczby będą inne.
+> To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**, a wynik gracza leży gdzieś
+> między tymi wierszami. Pomiar jest z polskiego stolika i przy innym języku — zwłaszcza dla Janka
+> i Gniewka — liczby będą inne.
 
 ## Języki
 

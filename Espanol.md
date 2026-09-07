@@ -48,41 +48,43 @@ cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
 
 ### Seis niveles
 
-De más flojo a más fuerte. Medido el 2026-09-07 en una mesa de dos jugadores en polaco:
+De más flojo a más fuerte. Todas las cifras son de partidas **contra Brynhildr**, en una mesa en
+polaco, porque una puntuación sin rival nombrado no dice nada:
 
-| nivel | puntos por partida | jugadas por partida | contra Grażyna |
+| nivel | puntos por partida | gana a Brynhildr | jugadas por partida |
 |---|---|---|---|
-| **Janko** | 149 | 64 | 86 |
-| **Gniewko** | 197 | 48 | 129 |
-| **Jagienka** | 281 | 35 | 234 |
-| **Brynhildr** | 364 | 27 | 337 |
-| **Thalia** | 431 | 23 | 406 |
-| **Grażyna** | 433 | 23 | 433 |
+| **Janko** | ≈ 100 | 0% | 38 |
+| **Gniewko** | ≈ 140 | 0% | 34 |
+| **Jagienka** | ≈ 250 | 2% | 30 |
+| **Brynhildr** | ≈ 360 | 51% | 27 |
+| **Thalia** | ≈ 440 | 81% | 25 |
+| **Grażyna** | ≈ 440 | 88% | 26 |
 
-**Un nivel no tiene una media única**, y para eso está la última columna: «puntos por partida» es el
-nivel contra sí mismo y «contra Grażyna» es el mismo bot sentado frente al más fuerte. Funciona
-igual en el otro sentido: Grażyna hace 433 contra sí misma y **583** contra Janko, porque un rival
-más flojo le deja el tablero y las fichas. Quién gana: Grażyna vence a Thalia **60 veces de cada
-100**, a Brynhildr **87 de 100**, y a Jagienka y las de abajo prácticamente siempre.
+> [!WARNING]
+> **Estas cifras cambian de un día para otro**: en el juego se mueve mucho todavía y la tabla de
+> arriba puede estar ya desfasada. **Cada bot lleva su cifra actual junto al nombre en la sala de
+> espera**, y esa es la fuente.
+
+Esa misma Brynhildr hace **506** contra Janko y **333** contra Grażyna: el mismo bot, ciento setenta
+puntos de diferencia. **Un nivel no tiene una media única**: un rival más fuerte se lleva el tablero
+y las fichas.
 
 Tres cosas que la tabla no dice:
 
-- **Janko y Gniewko son para aprender, y una partida con ellos dura dos o tres veces más**: 48 y 64
-  jugadas frente a 23. Colocan menos fichas por turno, así que la bolsa se vacía despacio. Es el
-  cambio que se nota de inmediato.
+- **Janko y Gniewko son para aprender, y una partida con ellos dura más**: unas 38 jugadas frente a
+  26. Colocan menos fichas por turno, así que la bolsa se vacía despacio.
 - **Un bot más flojo no es un bot que vea menos.** Ve todas las jugadas que ve Grażyna; lo que no
   hará es jugar la de más puntos. Un bot ajustado para «fallar de verdad» acaba jugando la *peor*
   jugada legal que encuentra, y eso parece estropeado, no principiante.
-- **Thalia no es una Grażyna más floja.** Lleva exactamente la misma maquinaria debajo y cede unos
-  dos puntos por partida **a propósito**, para abrir casillas de premio que los demás puedan
-  alcanzar: lo hace en el **20%** de sus turnos, frente al 7% de Grażyna. Está para que el tablero
-  tenga más juego.
+- **Thalia y Grażyna llevan la misma cifra, y no es un error.** Lo que las separa es la intención,
+  no la fuerza: Thalia deja libres casillas de premio de palabra **a propósito** —en torno al 20%
+  de sus turnos, frente al 7% de Grażyna— y paga unos tres puntos por partida por ello. Su ficha en
+  la aplicación lo dice junto al nombre.
 
 > [!NOTE]
-> **Cada bot lleva su cifra actual junto al nombre en la sala de espera**: esa es la fuente, y la
-> tabla de arriba es una copia de un día concreto. Son bots contra bots: **nadie ha medido un bot
-> contra una persona** y la puntuación de un jugador queda en algún punto entre estas filas. La
-> medición es de una mesa en polaco; en otro idioma —sobre todo Janko y Gniewko— las cifras cambian.
+> Son bots contra bots: **nadie ha medido un bot contra una persona** y la puntuación de un jugador
+> queda en algún punto entre estas filas. La medición es de una mesa en polaco; en otro idioma
+> —sobre todo Janko y Gniewko— las cifras cambian.
 
 ## Idiomas
 

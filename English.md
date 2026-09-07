@@ -47,40 +47,43 @@ waiting room, and only the host sees it.
 
 ### Six levels
 
-Weakest first. Measured 2026-09-07 at a two-player Polish table:
+Weakest first. Every figure is from games **against Brynhildr**, at a Polish table — because a score
+with no opponent named means nothing:
 
-| level | points a game | moves a game | against Grażyna |
+| level | points a game | beats Brynhildr | moves a game |
 |---|---|---|---|
-| **Janko** | 149 | 64 | 86 |
-| **Gniewko** | 197 | 48 | 129 |
-| **Jagienka** | 281 | 35 | 234 |
-| **Brynhildr** | 364 | 27 | 337 |
-| **Thalia** | 431 | 23 | 406 |
-| **Grażyna** | 433 | 23 | 433 |
+| **Janko** | ≈ 100 | 0% | 38 |
+| **Gniewko** | ≈ 140 | 0% | 34 |
+| **Jagienka** | ≈ 250 | 2% | 30 |
+| **Brynhildr** | ≈ 360 | 51% | 27 |
+| **Thalia** | ≈ 440 | 81% | 25 |
+| **Grażyna** | ≈ 440 | 88% | 26 |
 
-**A level has no single average**, which is what the last column is for: "points a game" is the
-level against itself, "against Grażyna" is the same bot sitting opposite the strongest one. It works
-the other way too — Grażyna scores 433 against herself and **583** against Janko, because a weaker
-opponent leaves her the board and the tiles. Who wins: Grażyna beats Thalia **60 times in 100**,
-Brynhildr **87 in 100**, and Jagienka and below practically always.
+> [!WARNING]
+> **These numbers change from one day to the next** — a lot about the game is still moving, and the
+> table above may already be out of date. **Every bot carries its current figure beside its name in
+> the waiting room**, and that is the source.
+
+The same Brynhildr scores **506** against Janko and **333** against Grażyna: one bot, a hundred and
+seventy points apart. **A level has no single average** — a stronger opponent takes the board and
+the tiles.
 
 Three things the table cannot say:
 
-- **Janko and Gniewko are for learning, and a game against them lasts two to three times longer** —
-  64 and 48 moves against 23. They place fewer tiles a turn, so the bag empties slowly. It is the
-  one change you feel immediately.
+- **Janko and Gniewko are for learning, and a game against them runs longer** — around 38 moves
+  against 26. They place fewer tiles a turn, so the bag empties slowly.
 - **A weaker bot is not a bot that sees less.** It sees every move Grażyna sees; what it will not do
   is play the highest-scoring one. A bot tuned to genuinely "miss more" ends up playing the *worst*
   legal move it can find, which reads as broken rather than as a beginner.
-- **Thalia is not a weaker Grażyna.** She has exactly the same machinery underneath and gives up
-  about two points a game **on purpose**, to open premium squares the other players can reach: she
-  does it on **20%** of her turns against Grażyna's 7%. She is there to make the board interesting.
+- **Thalia and Grażyna carry the same figure, and that is not a mistake.** What separates them is
+  intent, not strength: Thalia leaves word-bonus squares open **on purpose** — on roughly 20% of her
+  turns against Grażyna's 7% — and pays about three points a game for it. Her card in the app says
+  so beside her name.
 
 > [!NOTE]
-> **Every bot carries its current figure beside its name in the waiting room** — that is the source,
-> and the table above is a copy taken on one day. These are bots against bots: **nobody has measured
-> a bot against a person**, and a player's score sits somewhere between these rows. The measurement
-> is a Polish table, and on another language — Janko and Gniewko especially — the numbers differ.
+> These are bots against bots: **nobody has measured a bot against a person**, and a player's score
+> sits somewhere between these rows. The measurement is a Polish table, and on another language —
+> Janko and Gniewko especially — the numbers differ.
 
 ## Languages
 
