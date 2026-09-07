@@ -35,13 +35,7 @@ partia ruszy albo opadnie chorągiewka.
 ## Boty
 
 Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu bota** — przycisk
-**Dodaj bota** jest w poczekalni i widzi go tylko gospodarz. Są trzy:
-
-- **Jagienka** — *„Dopiero się uczy — często przegapia okazje i gra krótko."*
-- **Brynhildr** — *„Gra pospolitymi słowami, czasem coś przegapi."*
-- **Grażyna** — *„Zna cały słownik i gra najlepszy ruch."*
-
-Kilka rzeczy, które warto wiedzieć:
+**Dodaj bota** jest w poczekalni i widzi go tylko gospodarz.
 
 - **Bot gra tylko przy autowalidacji.** Nie kwestionuje słów i nie da się go posadzić przy stoliku
   z kwestionowaniem — poczekalnia mówi o tym w miejscu przycisku.
@@ -51,24 +45,42 @@ Kilka rzeczy, które warto wiedzieć:
 - **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
   pasuje za niego; bot zostaje w grze i zachowuje punkty.
 
-### Ile zdobywają punktów
+### Sześć poziomów
 
-Średni wynik przy stoliku dwuosobowym, po polsku, 200 partii na wiersz (2026-09-05). Wiersz mówi,
-kto zdobywa; kolumna — przeciw komu:
+Od najsłabszego. Pomiar z 2026-09-07 przy stoliku dwuosobowym, po polsku:
 
-| | z Jagienką | z Brynhildr | z Grażyną |
+| poziom | punktów na partię | ruchów w partii | z Grażyną |
 |---|---|---|---|
-| **Jagienka** | 288 | 256 | 240 |
-| **Brynhildr** | 393 | 359 | 342 |
-| **Grażyna** | 480 | 442 | 433 |
+| **Janko** | 149 | 64 | 86 |
+| **Gniewko** | 197 | 48 | 129 |
+| **Jagienka** | 281 | 35 | 234 |
+| **Brynhildr** | 364 | 27 | 337 |
+| **Thalia** | 431 | 23 | 406 |
+| **Grażyna** | 433 | 23 | 433 |
 
-**Poziom nie ma jednej średniej** — Jagienka zdobywa 288 przeciw sobie i 240 przeciw Grażynie, bo
-silniejszy przeciwnik zabiera planszę i płytki, których jej brakowało. Kto wygrywa: Brynhildr bije
-Jagienkę **98 razy na 100**, Grażyna bije Jagienkę **100 na 100**, a Brynhildr — **86 na 100**.
+**Poziom nie ma jednej średniej**, i o tym mówi ostatnia kolumna: „punktów na partię" to wynik
+przeciw sobie samemu, a „z Grażyną" — ten sam bot przy stoliku z najsilniejszym. W drugą stronę
+działa tak samo: Grażyna sama ze sobą zdobywa 433, a przeciw Jankowi **583**, bo słabszy przeciwnik
+oddaje jej planszę i płytki. Kto wygrywa: Grażyna bije Thalię **60 razy na 100**, Brynhildr
+**87 na 100**, a Jagienkę i słabszych praktycznie zawsze.
+
+Trzy rzeczy, których tabela nie powie:
+
+- **Janko i Gniewko są do nauki, a partia z nimi trwa dwa-trzy razy dłużej** — 64 i 48 ruchów wobec
+  23. Kładą mniej płytek na turę, więc worek pustoszeje wolniej. To jedyna zmiana, którą czuć od
+  razu.
+- **Słabszy bot to nie jest bot, który gorzej widzi.** Widzi wszystkie ruchy, które widzi Grażyna —
+  po prostu nie zagra tego najwyżej punktowanego. Bot naprawdę „przegapiający" kończy grając
+  najgorszy możliwy ruch, co wygląda na zepsute, a nie na początkującego.
+- **Thalia to nie słabsza Grażyna.** Ma pod spodem dokładnie to samo i oddaje jakieś dwa punkty na
+  partię **celowo**, żeby otwierać pola premiowane dla pozostałych graczy: robi to w **20%** swoich
+  tur, wobec 7% u Grażyny. Jest po to, żeby na planszy działo się więcej.
 
 > [!NOTE]
-> To boty przeciw botom — **nikt nie zmierzył bota przeciw człowiekowi.** Wynik gracza leży gdzieś
-> między tymi wierszami. Boty są nowe i szczegóły jeszcze się zmienią.
+> **Aktualną liczbę punktów każdy bot ma przy nazwie w poczekalni** — tam jest źródło, tabela wyżej
+> to kopia z konkretnego dnia. To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**,
+> a wynik gracza leży gdzieś między tymi wierszami. Pomiar jest z polskiego stolika i przy innym
+> języku — zwłaszcza dla Janka i Gniewka — liczby będą inne.
 
 ## Języki
 

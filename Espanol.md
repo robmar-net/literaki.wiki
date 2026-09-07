@@ -36,13 +36,7 @@ cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
 ## Bots
 
 ¿Faltan jugadores? **El anfitrión puede sentar una máquina en un asiento libre**: el botón
-**Añadir un bot** está en la sala de espera y solo lo ve el anfitrión. Hay tres:
-
-- **Jagienka** — *«Todavía aprende — se le escapa mucho y juega palabras cortas.»*
-- **Brynhildr** — *«Juega palabras comunes y de vez en cuando se le escapa alguna.»*
-- **Grażyna** — *«Conoce todo el diccionario y juega la mejor jugada.»*
-
-Algunas cosas que conviene saber:
+**Añadir un bot** está en la sala de espera y solo lo ve el anfitrión.
 
 - **Un bot solo juega con validación automática.** No impugna palabras y no se le puede sentar en
   una mesa con impugnación: la sala de espera lo dice donde estaría el botón.
@@ -52,25 +46,43 @@ Algunas cosas que conviene saber:
 - **Si un bot se queda callado, se pierde su turno y no su asiento.** Tras un minuto sin jugada el
   servidor pasa por él; el bot sigue en la partida y conserva sus puntos.
 
-### Cuántos puntos hacen
+### Seis niveles
 
-Puntuación media en una mesa de dos jugadores en polaco, 200 partidas por fila (2026-09-05). La fila
-dice quién puntúa; la columna, contra quién:
+De más flojo a más fuerte. Medido el 2026-09-07 en una mesa de dos jugadores en polaco:
 
-| | contra Jagienka | contra Brynhildr | contra Grażyna |
+| nivel | puntos por partida | jugadas por partida | contra Grażyna |
 |---|---|---|---|
-| **Jagienka** | 288 | 256 | 240 |
-| **Brynhildr** | 393 | 359 | 342 |
-| **Grażyna** | 480 | 442 | 433 |
+| **Janko** | 149 | 64 | 86 |
+| **Gniewko** | 197 | 48 | 129 |
+| **Jagienka** | 281 | 35 | 234 |
+| **Brynhildr** | 364 | 27 | 337 |
+| **Thalia** | 431 | 23 | 406 |
+| **Grażyna** | 433 | 23 | 433 |
 
-**Un nivel no tiene una media única**: Jagienka hace 288 contra sí misma y 240 contra Grażyna,
-porque un rival más fuerte se lleva el tablero y las fichas que ella necesitaba. Quién gana:
-Brynhildr vence a Jagienka **98 veces de cada 100**, Grażyna vence a Jagienka **100 de 100** y a
-Brynhildr **86 de 100**.
+**Un nivel no tiene una media única**, y para eso está la última columna: «puntos por partida» es el
+nivel contra sí mismo y «contra Grażyna» es el mismo bot sentado frente al más fuerte. Funciona
+igual en el otro sentido: Grażyna hace 433 contra sí misma y **583** contra Janko, porque un rival
+más flojo le deja el tablero y las fichas. Quién gana: Grażyna vence a Thalia **60 veces de cada
+100**, a Brynhildr **87 de 100**, y a Jagienka y las de abajo prácticamente siempre.
+
+Tres cosas que la tabla no dice:
+
+- **Janko y Gniewko son para aprender, y una partida con ellos dura dos o tres veces más**: 48 y 64
+  jugadas frente a 23. Colocan menos fichas por turno, así que la bolsa se vacía despacio. Es el
+  cambio que se nota de inmediato.
+- **Un bot más flojo no es un bot que vea menos.** Ve todas las jugadas que ve Grażyna; lo que no
+  hará es jugar la de más puntos. Un bot ajustado para «fallar de verdad» acaba jugando la *peor*
+  jugada legal que encuentra, y eso parece estropeado, no principiante.
+- **Thalia no es una Grażyna más floja.** Lleva exactamente la misma maquinaria debajo y cede unos
+  dos puntos por partida **a propósito**, para abrir casillas de premio que los demás puedan
+  alcanzar: lo hace en el **20%** de sus turnos, frente al 7% de Grażyna. Está para que el tablero
+  tenga más juego.
 
 > [!NOTE]
-> Son bots contra bots: **nadie ha medido un bot contra una persona.** La puntuación de un jugador
-> queda en algún punto entre estas filas. Los bots son nuevos y los detalles aún se moverán.
+> **Cada bot lleva su cifra actual junto al nombre en la sala de espera**: esa es la fuente, y la
+> tabla de arriba es una copia de un día concreto. Son bots contra bots: **nadie ha medido un bot
+> contra una persona** y la puntuación de un jugador queda en algún punto entre estas filas. La
+> medición es de una mesa en polaco; en otro idioma —sobre todo Janko y Gniewko— las cifras cambian.
 
 ## Idiomas
 
