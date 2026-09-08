@@ -73,7 +73,7 @@ Trzy rzeczy, których tabela nie powie:
   turę, więc worek pustoszeje wolniej i ruchów jest sporo więcej. To jedyna zmiana, którą czuć od
   razu.
 - **Słabszy bot to nie jest bot, który gorzej widzi.** Widzi wszystkie ruchy, które widzi Grażyna —
-  po prostu nie zagra tego najwyżej punktowanego. Bot naprawdę „przegapiający" kończy grając
+  po prostu nie zagra tego najwyżej punktowanego. Bot naprawdę „przegapiający” kończy grając
   najgorszy możliwy ruch, co wygląda na zepsute, a nie na początkującego.
 - **Thalia i Grażyna mają tę samą liczbę i to nie pomyłka.** Grażyna jest odrobinę silniejsza, ale
   różnica, która naprawdę je dzieli, to zamiar: Thalia **celowo** zostawia otwarte pola premii

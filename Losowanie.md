@@ -1,36 +1,44 @@
 # Jak losujemy płytki
 
-Płytki nie są dobierane „w trakcie". **Całe rozdanie jest przesądzone, zanim padnie pierwsza
-płytka**, a serwer ogłasza to publicznie, zanim zobaczy jakikolwiek ruch. Po partii pokazuje liczby,
-z których je policzył — i wtedy każdy może sprawdzić, że po drodze niczego nie podmienił.
+**Cały strumień losowy używany w partii jest ustalony, zanim zostanie dobrana pierwsza płytka**, a
+serwer ogłasza to publicznie, zanim zobaczy jakikolwiek ruch. Nie może więc później zmienić wyników
+losowania w reakcji na to, jak idzie gra.
 
-Ta strona mówi dokładnie, skąd bierze się losowość, jakim wzorem liczone jest rozdanie i jak
-sprawdzić partię samemu.
+Konkretne płytki wynikają z dwóch rzeczy: z tego strumienia i z aktualnego stanu worka — a stan
+worka zależy również od graczy, bo wymienione płytki wracają do worka. **Przesądzony jest strumień,
+a nie z góry cała kolejność płytek.**
+
+Ta strona mówi, skąd bierze się losowość, jakim wzorem liczone jest rozdanie, jak sprawdzić partię
+samemu — i czego to sprawdzenie **nie** obejmuje.
 
 ## Co widać w grze
 
-**W trakcie partii**, na karcie stolika, jest **„Zobowiązanie do tego rozdania"** — 64 znaki.
-To skrót [SHA-256](https://pl.wikipedia.org/wiki/SHA-2) liczb, z których wyszło rozdanie. Serwer
-opublikował go, **zanim rozdał choć jedną płytkę**. Skopiuj go, jeśli chcesz sprawdzać: to jedyna
-kopia, która jest naprawdę Twoja.
+**W trakcie partii**, na karcie stolika, jest **„Zobowiązanie do tego rozdania”** — 64 znaki.
+To skrót [SHA-256](https://pl.wikipedia.org/wiki/SHA-2) liczb, z których liczone jest rozdanie.
+Serwer opublikował go, **zanim rozdał choć jedną płytkę**. Skopiuj go, jeśli chcesz sprawdzać: to
+jedyna kopia, która jest naprawdę Twoja.
 
-**Po partii**, na ekranie wyniku, jest **„Dowód, że rozdanie ustalono, zanim je rozdano"**. Serwer
+**Po partii**, na ekranie wyniku, jest **„Dowód, że rozdanie ustalono, zanim je rozdano”**. Serwer
 ujawnia tam **materiał** — wyjściowe liczby — a **Twoja przeglądarka sama** liczy z niego SHA-256 i
-porównuje z zobowiązaniem. Napis „Zgadza się" jest odpowiedzią przeglądarki, a nie naszą
-deklaracją.
+porównuje z zobowiązaniem. Napis „Zgadza się” jest odpowiedzią przeglądarki, a nie naszą deklaracją.
 
 To jest [zobowiązanie bitowe](https://pl.wikipedia.org/wiki/Zobowi%C4%85zanie_bitowe): zamknięta
-koperta, ogłoszona przed rozdaniem i otwarta po nim.
+koperta, ogłoszona przed rozdaniem i otwarta po nim. ⚠️ **Koperta mówi, co było w środku — nie mówi,
+co serwer z tą zawartością zrobił.** Do tej różnicy wracamy na końcu strony i jest ona ważna.
 
 ## Skąd bierze się losowość
 
-Trzy składniki, i **żaden z nich nie należy do jednej strony**:
+Materiał powstaje z trzech rodzajów danych i **żadna ze stron nie kontroluje ich wszystkich**:
 
 | składnik | ile | skąd |
 |---|---|---|
 | sekret serwera | 32 bajty | systemowy generator kryptograficzny, losowany **przy zakładaniu stolika** — zanim dotrze pierwsze ziarno gracza |
 | ziarno gracza | po 16 bajtów **z każdego miejsca** | Twoja przeglądarka, [`crypto.getRandomValues`](https://developer.mozilla.org/pl/docs/Web/API/Crypto/getRandomValues), świeże za każdym razem, gdy siadasz |
 | identyfikator stolika | 16 bajtów | UUID stolika |
+
+**Nieprzewidywalność bierze się z pierwszych dwóch.** Identyfikator stolika nie jest tu źródłem
+losowości — jest przewidywalny i publiczny. Pełni rolę soli: oddziela od siebie partie, więc dwa
+stoliki, które jakimś cudem zgodziłyby się co do całej reszty, i tak rozdałyby inaczej.
 
 ## Wzór
 
@@ -61,31 +69,53 @@ dobierając kolejną płytkę z m pozostałych w worku:
 Jedno 64-bitowe słowo generatora na jedną płytkę, górne 32 bity, zwykłe modulo. Kolejne dobrania
 przez całą partię idą z tego samego generatora, jedno po drugim.
 
-Przy wymianie **najpierw dobierasz, a dopiero potem oddane płytki wracają na koniec worka** — więc
-nie da się dobrać z powrotem tej, którą się właśnie oddało.
+> [!NOTE]
+> **To nie jest uproszczony pseudokod.** Powyższy zapis to dokładnie ta arytmetyka, którą wykonuje
+> serwer — po to jest opublikowany, żeby dało się go odtworzyć bajt w bajt w innym języku. Dlatego
+> opisujemy poniżej także jego znaną słabość, zamiast ją zaokrąglić.
 
-**Nic poza materiałem do tego nie wchodzi.** Ani zegar, ani adres, ani kolejność kliknięć — te same
-bajty dają dokładnie tę samą sekwencję płytek, płytka w płytkę.
+**Zwykłe modulo jest odrobinę nierównomierne i jest to świadoma decyzja.** Skoro 2³² nie dzieli się
+równo przez `m`, kilka indeksów wypada minimalnie częściej niż pozostałe. Przewaga jest ograniczona
+przez **2,2 · 10⁻⁸** — mniej niż jeden na czterdzieści milionów, przy około stu dobraniach w całej
+partii.
+
+Metoda bez tego obciążenia istnieje (rejection sampling) i **świadomie jej nie użyliśmy**: jest
+wyraźnie trudniejsza do odtworzenia bajt w bajt w innym języku, a odtwarzalność jest dokładnie tą
+własnością, dla której ten wzór w ogóle publikujemy. Reguła jest **zamrożona** — jej zmiana
+zmieniłaby każdą partię rozegraną do tej pory.
+
+Przy wymianie **najpierw dobierasz, a dopiero potem oddane płytki wracają na koniec worka** — więc
+nie da się dobrać z powrotem tej, którą się właśnie oddało. To także powód, dla którego kolejność
+płytek nie jest przesądzona z góry: wymiany zmieniają zawartość worka w trakcie gry.
+
+**Poza materiałem nic tu nie wchodzi.** Ani zegar, ani adres, ani kolejność kliknięć: ten sam
+materiał i te same ruchy dają dokładnie tę samą sekwencję płytek.
 
 ## Jak sprawdzić partię samemu
 
 Przeglądarka liczy to za Ciebie, ale nie musisz jej wierzyć:
 
 1. **W trakcie partii** skopiuj zobowiązanie z karty stolika (64 znaki).
-2. **Po partii** skopiuj „Materiał, ujawniony na koniec".
+2. **Po partii** skopiuj „Materiał, ujawniony na koniec”.
 3. Policz skrót u siebie — w terminalu (macOS albo Linux):
 
 ```
 echo -n MATERIAŁ | xxd -r -p | shasum -a 256
 ```
 
-Wynik musi być identyczny z zobowiązaniem z punktu 1. Jeśli jest — rozdania nie dało się dobrać pod
-wynik, bo było przesądzone, zanim ktokolwiek zobaczył choćby jedną płytkę.
+Wynik musi być identyczny z zobowiązaniem z punktu 1. To sprawdza jedną, konkretną rzecz:
+**materiał ujawniony po partii jest tym samym, do którego serwer zobowiązał się przed rozdaniem.**
 
 ## Czego to **nie** dowodzi
 
-Lepiej wiedzieć, gdzie ten dowód się kończy:
+Lepiej wiedzieć, gdzie ten dowód się kończy. Cztery rzeczy, pierwsza najważniejsza:
 
+- 🔴 **Że serwer rzeczywiście rozdawał płytki z tego materiału i tym algorytmem.** Zobowiązanie
+  potwierdza niezmienność materiału; **nie odtwarza przebiegu rozdawania**. Serwer, który ogłosiłby
+  zobowiązanie, a potem dobierał płytki skądinąd, przeszedłby to sprawdzenie tak samo.
+  Materiał **wystarcza**, żeby razem z listą ruchów odtworzyć całą partię od zera i porównać ją z
+  tym, co faktycznie padło — ale **nic w aplikacji dziś tego nie robi**. Narzędzie do tego jest
+  zaplanowane i nie istnieje, i dopóki nie istnieje, ten punkt zostaje tutaj.
 - **Że zobowiązanie z końca partii to to samo, które było na jej początku.** Nie sprawdza tego
   nic poza Twoją własną kopią — i dlatego aplikacja prosi, żeby ją zrobić.
 - **Że serwer nie próbował wielu sekretów, zanim ogłosił zobowiązanie.** Chroni przed tym kolejność:
