@@ -96,6 +96,13 @@ Język interfejsu wybierasz dla siebie i pamięta go przeglądarka. Język gry u
 zakładaniu stolika i obowiązuje wszystkich, którzy przy nim siedzą — to on decyduje o literach, ich
 wartościach i słowniku.
 
+## Skąd się biorą płytki
+
+Rozdanie jest przesądzone, **zanim padnie pierwsza płytka**, i serwer ogłasza to, zanim zobaczy
+jakikolwiek ruch. Po partii przeglądarka sama sprawdza, że się zgadza.
+
+🎲 **[Jak losujemy płytki](Losowanie)** — wzór, algorytmy i jak sprawdzić partię samemu.
+
 ## Twoje dane
 
 Konta nie ma i nie ma czego kasować. Co jest:

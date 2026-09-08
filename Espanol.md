@@ -99,6 +99,14 @@ El idioma de la interfaz lo elige usted y su navegador lo recuerda. El idioma de
 al crear la mesa y vale para todos los que se sienten a ella: determina las fichas, sus valores y el
 diccionario.
 
+## De dónde salen las fichas
+
+El reparto queda fijado **antes de que caiga la primera ficha**, y el servidor lo anuncia antes de
+haber visto una sola jugada. Al terminar, su navegador lo comprueba por su cuenta.
+
+🎲 **[Cómo se sortean las fichas](Sorteo)** — la fórmula, los algoritmos y cómo comprobar una
+partida usted mismo.
+
 ## Sus datos
 
 No hay cuenta, y no hay nada que borrar. Lo que sí existe:

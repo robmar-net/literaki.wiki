@@ -3,16 +3,16 @@
 ---
 
 **Polski**
-[Start](Home) · [Zasady](Zasady) · [Kontakt](Kontakt)
+[Start](Home) · [Zasady](Zasady) · [Losowanie](Losowanie) · [Kontakt](Kontakt)
 
 **English**
-[Start](English) · [Rules](Rules) · [Contact](Contact)
+[Start](English) · [Rules](Rules) · [Randomness](Randomness) · [Contact](Contact)
 
 **Español**
-[Inicio](Espanol) · [Reglas](Reglas) · [Contacto](Contacto)
+[Inicio](Espanol) · [Reglas](Reglas) · [Sorteo](Sorteo) · [Contacto](Contacto)
 
 **Українська**
-[Початок](Ukrainska) · [Правила](Pravyla) · [Контакти](Kontakty)
+[Початок](Ukrainska) · [Правила](Pravyla) · [Випадковість](Vypadkovist) · [Контакти](Kontakty)
 
 *Français · Deutsch → English*
 

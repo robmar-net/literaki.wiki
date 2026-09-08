@@ -97,6 +97,14 @@ You choose the interface language for yourself and your browser remembers it. Th
 set when the table is created and applies to everyone seated at it — it decides the tiles, their
 values and the dictionary.
 
+## Where the tiles come from
+
+The deal is settled **before the first tile falls**, and the server announces that before it has
+seen a single move. After the game your browser checks it for itself.
+
+🎲 **[How the tiles are drawn](Randomness)** — the formula, the algorithms, and how to check a game
+yourself.
+
 ## Your data
 
 There is no account, and nothing to delete. What exists:
