@@ -60,6 +60,51 @@ więc widzisz, czy słowo przejdzie, zanim je zatwierdzisz.
 kosztuje kolejkę. Podpowiedź legalności jest wyłączona: ryzyko jest po obu stronach, jak przy stole
 z prawdziwymi płytkami.
 
+## Przyciski pod planszą
+
+Na wąskim ekranie **pięć z sześciu przycisków to same znaki, bez podpisów** — słowa pojawiają się
+obok znaków dopiero na szerokim oknie. Wyjątkiem jest zielony **Zatwierdź**, który podpis nosi
+zawsze. Dlatego ten spis jest tutaj.
+
+![Przyciski pod planszą](images/actions-pl.png)
+
+W tej kolejności, od lewej:
+
+| | co robi |
+|---|---|
+| **Zatwierdź** | zagrywa ułożone słowo. ⚠️ **Napis nie zawsze jest tym czasownikiem**: gdy układ nie jest poprawnym ruchem, przycisk pisze *Ruch nieprawidłowy*, a gdy któregoś ze słów nie ma w słowniku — *Nie ma takiego słowa:* i wypisuje które. Gdy wszystko gra, pokazuje liczbę punktów. |
+| **↺ Cofnij** | zdejmuje z planszy **cały ułożony układ naraz** — patrz niżej |
+| **⇄ Wymień** | wymienia płytki. Te do oddania wskazujesz **na stojaku**, a nie kładąc je na planszy. W trakcie wysyłania przycisk pokazuje **…** |
+| **⇥ Pas** | oddajesz kolejkę, nic nie zagrywając |
+| **⚑ Zakwestionuj** | kwestionuje słowo poprzednika. Jako jedyny ma obwódkę zamiast wypełnienia, i działa tylko przy [kwestionowaniu słów](#checking) |
+| **⚄ Tasuj** | przestawia płytki na stojaku w losowej kolejności. **To nie jest ruch** — nie kosztuje kolejki i działa także wtedy, gdy nie jest Twoja kolej |
+
+> [!NOTE]
+> **Cztery z nich pytają, zanim zużyją kolejkę** — Zatwierdź, Wymień, Pas i Zakwestionuj.
+> **Cofnij, Przywróć i Tasuj nie pytają o nic**, bo niczego nie wysyłają: zmieniają tylko to, co masz
+> przed sobą, i zawsze możesz to odkręcić.
+
+### Zdejmowanie liter z planszy: Cofnij i Przywróć
+
+Płytkę odłożoną na planszę — dopóki nie zatwierdzisz ruchu — możesz zdjąć na trzy sposoby:
+
+- **dotknij jej** (albo kliknij) — wraca na stojak. ⚠️ Jeden wyjątek: dotknięcie **blanku** pyta o
+  literę jeszcze raz, zamiast go zdejmować, bo zmiana zadeklarowanej litery jest częstsza niż
+  rezygnacja z niej. Blank zdejmiesz, przeciągając go na stojak;
+- **przeciągnij ją** z powrotem na stojak — albo na inne pole, jeśli chcesz ją tylko przesunąć;
+- **naciśnij ↺ Cofnij** — i to zdejmuje **wszystko naraz**, cały ułożony układ.
+
+**Po cofnięciu ten sam przycisk zamienia się w ↻ Przywróć** i jednym naciśnięciem kładzie z powrotem
+dokładnie to, co przed chwilą zdjął:
+
+![Przycisk po cofnięciu](images/restore-pl.png)
+
+Oferta przywrócenia znika, gdy **położysz kolejną płytkę** albo gdy **ktokolwiek przy stole wykona
+ruch** — bo wtedy plansza nie jest już ta sama, na którą te płytki były kładzione.
+
+⚠️ **Nic z tego nie dotyczy płytek już zagranych.** Cofnąć można wyłącznie własny, jeszcze
+niezatwierdzony układ; zatwierdzonego ruchu nie cofa nikt.
+
 ## Koniec partii i punktacja końcowa
 
 Partia kończy się na jeden z dwóch sposobów:
