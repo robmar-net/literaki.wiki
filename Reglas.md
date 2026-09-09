@@ -61,51 +61,6 @@ validez están activos, así que verá si la palabra pasa antes de confirmarla.
 un turno. Los avisos de validez están desactivados: el riesgo corre en ambos sentidos, como en una
 mesa con fichas de verdad.
 
-## Los botones debajo del tablero
-
-En una pantalla estrecha **cinco de los seis botones son solo signos, sin rótulo**: las palabras
-aparecen junto a ellos únicamente en una ventana ancha. La excepción es el botón verde
-**Confirmar**, que siempre lleva su texto. De ahí esta lista.
-
-![Los botones debajo del tablero](images/actions-es.png)
-
-En este orden, de izquierda a derecha:
-
-| | qué hace |
-|---|---|
-| **Confirmar** | juega la palabra que ha compuesto. ⚠️ **El rótulo no siempre es ese verbo**: cuando la disposición no es una jugada válida, el botón dice *Jugada no válida*, y cuando alguna de las palabras no está en el diccionario — *No es una palabra:*, y la nombra. Cuando todo está bien, muestra los puntos. |
-| **↺ Retirar** | quita del tablero **toda la disposición de una vez** — véase abajo |
-| **⇄ Cambiar** | cambia fichas. Las que va a entregar se señalan **en el atril**, no colocándolas en el tablero. Mientras se envía, el botón muestra **…** |
-| **⇥ Pasar** | cede el turno sin jugar |
-| **⚑ Impugnar** | impugna la palabra del jugador anterior. Es el único dibujado con contorno en vez de relleno, y solo funciona con [comprobación de palabras](#checking) |
-| **⚄ Barajar** | reordena su atril al azar. **No es una jugada**: no cuesta turno y funciona también cuando no es su turno |
-
-> [!NOTE]
-> **Cuatro de ellos preguntan antes de gastar el turno**: Confirmar, Cambiar, Pasar e Impugnar.
-> **Retirar, Devolver y Barajar no preguntan nada**, porque no envían nada: solo cambian lo que
-> usted tiene delante, y siempre puede deshacerlo.
-
-### Quitar letras del tablero: Retirar y Devolver
-
-Una ficha puesta en el tablero —mientras no confirme la jugada— se quita de tres maneras:
-
-- **tóquela** (o haga clic) y vuelve al atril. ⚠️ Una excepción: tocar un **comodín** vuelve a
-  preguntar por su letra en lugar de retirarlo, porque cambiar la letra declarada es más frecuente
-  que renunciar a ella. Para retirar un comodín, arrástrelo al atril;
-- **arrástrela** de vuelta al atril, o a otra casilla si solo quiere moverla;
-- **pulse ↺ Retirar**, y eso quita **todo de una vez**, la disposición entera.
-
-**Tras retirar, ese mismo botón se convierte en ↻ Devolver**, y con una pulsación repone exactamente
-lo que acaba de quitar:
-
-![El botón después de retirar](images/restore-es.png)
-
-La oferta de devolver desaparece cuando **coloca otra ficha** o cuando **alguien en la mesa hace una
-jugada**, porque entonces el tablero ya no es aquel sobre el que se pusieron esas fichas.
-
-⚠️ **Nada de esto alcanza a las fichas ya jugadas.** Solo se puede retirar la disposición propia sin
-confirmar; una jugada confirmada no la retira nadie.
-
 ## Cómo termina la partida y el recuento final
 
 La partida termina de dos maneras:

@@ -32,6 +32,51 @@ is your turn, when somebody sits down, when a game starts, and when a flag falls
 
 ![A game in progress](images/game-en.png)
 
+## The controls under the board
+
+On a narrow screen **five of the six controls are marks with no label** — the words appear beside
+them only in a wide window. The green **Commit** is the exception and always carries its text. Hence
+this list.
+
+![The controls under the board](images/actions-en.png)
+
+In this order, from the left:
+
+| | what it does |
+|---|---|
+| **Commit** | plays the word you have laid out. ⚠️ **The label is not always that verb**: when the arrangement is not a legal move the button reads *Not a legal move*, and when one of the words is not in the list — *No such word:*, naming it. When all is well it shows the score. |
+| **↺ Take back** | lifts **the whole arrangement at once** — see below |
+| **⇄ Exchange** | exchanges tiles. You pick the ones to hand in **on the rack**, not by laying them on the board. While the answer is in flight the button shows **…** |
+| **⇥ Pass** | gives up the turn without playing |
+| **⚑ Challenge** | challenges the previous player's word. It is the only one drawn as an outline rather than filled, and it works only under [word checking](Rules#checking) |
+| **⚄ Shuffle** | rearranges your rack at random. **It is not a move** — it costs no turn and works when it is not your turn either |
+
+> [!NOTE]
+> **Four of them ask before they spend the turn** — Commit, Exchange, Pass and Challenge.
+> **Take back, Put back and Shuffle ask nothing**, because they send nothing: they change only what
+> is in front of you, and you can always undo them.
+
+### Taking letters off the board: Take back and Put back
+
+A tile you have put on the board — until you commit the move — comes off in three ways:
+
+- **tap it** (or click it) and it goes back to the rack. ⚠️ One exception: tapping a **blank** asks
+  for its letter again instead of lifting it, because changing a declared letter is commoner than
+  giving up on it. To lift a blank, drag it to the rack;
+- **drag it** back to the rack — or onto another square, if you only mean to move it;
+- **press ↺ Take back** — and that lifts **everything at once**, the whole arrangement.
+
+**After a take-back the same control becomes ↻ Put back**, and one press returns exactly what was
+just lifted:
+
+![The control after a take-back](images/restore-en.png)
+
+The offer to put it back disappears when you **lay another tile** or when **anybody at the table
+makes a move** — because the board is then no longer the one those tiles were laid against.
+
+⚠️ **None of this reaches tiles already played.** Only your own uncommitted arrangement can be taken
+back; a committed move is taken back by nobody.
+
 ## Bots
 
 Short of players? **The host can put a machine on a free seat** — the **Add a bot** button is in the
