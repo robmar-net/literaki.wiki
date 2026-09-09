@@ -15,18 +15,18 @@ clock, four playable languages. **No account needed.**
 ## Getting started
 
 1. Open **[literaki.fly.dev](https://literaki.fly.dev)** and click **New table**.
-2. Set the table up — five things, all on one screen:
-   - **Language** of the game: polski, english, español or українська;
-   - **Word checking**: *Auto-validation* or *Challenge* — [what these mean](Rules#checking);
-   - **Seats**: 2, 3 or 4;
-   - **Clock**: *No clock*, *Fast* (5 min + 10 s), *One hour* (1 h), *Correspondence* (24 h) or
-     *Custom*. It is a budget for the **whole game**, per player — not per move;
-   - **Your name** — that is all, there is no account.
-3. Click **Create the table** and send the link to your friends. Whoever opens it takes a seat.
+2. Set the language, the seats, the clock and [word checking](Rules#checking) — every option
+   explains itself on the screen, and the settings come back from your last table.
+3. Choose **who may join**. *By invitation only*: the table is on no list, you send the link or a
+   six-character code, and you start the game yourself. *Open to anybody*: the table goes on the
+   home page and the game starts by itself once every seat is taken.
+4. **Create the table** — you land straight in the waiting room, with the link and the code to send.
 
-Games in progress are listed on the home page, and you can **watch** one without sitting down at it.
-There is also a **Notifications** switch: the browser will tell you when it is your turn, when
-somebody sits down, when a game starts, and when a flag falls.
+**You do not need an account**; with one, your games come back to you on another device.
+
+The home page lists games in progress — you can **watch** one without sitting down — and tables
+waiting for players. There is also a **Notifications** switch: the browser will tell you when it
+is your turn, when somebody sits down, when a game starts, and when a flag falls.
 
 📖 **[Rules](Rules)** — colours, multipliers, bingo, exchanging and how a game ends.
 

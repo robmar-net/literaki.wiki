@@ -15,19 +15,18 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 ## Cómo empezar
 
 1. Abra **[literaki.fly.dev](https://literaki.fly.dev)** y pulse **Mesa nueva**.
-2. Configure la mesa: cinco cosas, todas en la misma pantalla:
-   - **Idioma** de la partida: polski, english, español o українська;
-   - **Comprobación de palabras**: *Validación automática* o *Impugnación* —
-     [qué significan](Reglas#checking);
-   - **Sitios**: 2, 3 o 4;
-   - **Reloj**: *Sin reloj*, *Rápido* (5 min + 10 s), *Una hora* (1 h), *Por correspondencia* (24 h)
-     o *Personalizado*. Es un presupuesto para **toda la partida** y por jugador, no por jugada;
-   - **Su nombre** — con eso basta, no hay cuenta.
-3. Pulse **Crear la mesa** y envíe el enlace a sus amigos. Quien lo abra, se sienta.
+2. Elija idioma, sitios, reloj y [comprobación de palabras](Reglas#checking): cada opción se explica
+   sola en la pantalla, y los ajustes vuelven de su mesa anterior.
+3. Elija **quién puede unirse**. *Solo por invitación*: la mesa no está en ninguna lista, usted
+   envía el enlace o un código de seis caracteres y empieza la partida usted mismo. *Abierta a
+   cualquiera*: la mesa aparece en la página de inicio y la partida empieza sola al llenarse.
+4. **Crear la mesa** y aterriza directamente en la sala de espera, con el enlace y el código.
 
-Las partidas en curso aparecen en la página de inicio y puede **verlas** sin sentarse a la mesa.
-También hay un interruptor de **Notificaciones**: el navegador le avisará cuando sea su turno,
-cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
+**No necesita una cuenta**; con una, sus partidas le acompañan en otro dispositivo.
+
+La página de inicio muestra las partidas en curso —puede **verlas** sin sentarse— y las mesas que
+esperan jugadores. También hay un interruptor de **Notificaciones**: el navegador le avisará
+cuando sea su turno, cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
 
 📖 **[Reglas](Reglas)** — colores, multiplicadores, bingo, cambios y final de la partida.
 

@@ -15,18 +15,18 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
 ## Jak zacząć
 
 1. Wejdź na **[literaki.fly.dev](https://literaki.fly.dev)** i kliknij **Nowy stolik**.
-2. Ustaw stolik — pięć rzeczy, wszystkie na jednym ekranie:
-   - **Język** gry: polski, english, español albo українська;
-   - **Sprawdzanie słów**: *Autowalidacja* albo *Kwestionowanie słów* — [co to znaczy](Zasady#checking);
-   - **Liczba miejsc**: 2, 3 albo 4;
-   - **Zegar**: *Bez zegara*, *Szybka* (5 min + 10 s), *Godzinna* (1 h), *Korespondencyjna* (24 h)
-     albo *Własna*. To budżet na **całą partię** dla każdego gracza, a nie na ruch;
-   - **Twoje imię** — tyle wystarczy, konta nie ma.
-3. Kliknij **Utwórz stolik** i wyślij link znajomym. Kto wejdzie, ten siada.
+2. Ustaw język, liczbę miejsc, zegar i [sprawdzanie słów](Zasady#checking) — każda opcja opisuje się
+   na ekranie sama, a ustawienia pamiętają się z poprzedniego stolika.
+3. Wybierz **kto może dołączyć**. *Tylko z zaproszeniem*: stolika nie ma na żadnej liście, wysyłasz
+   link albo sześcioznakowy kod i sam zaczynasz partię. *Otwarty dla wszystkich*: stolik trafia na
+   stronę główną, a partia rusza sama, gdy zbierze się komplet.
+4. **Utwórz stolik** — trafiasz prosto do poczekalni, z linkiem i kodem do wysłania.
 
-Partie w toku widać na stronie głównej i można je **oglądać**, nie siadając do stolika. Jest też
-przełącznik **Powiadomienia**: przeglądarka odezwie się, gdy przyjdzie Twoja kolej, ktoś usiądzie,
-partia ruszy albo opadnie chorągiewka.
+**Konta nie musisz zakładać**; z kontem wracasz do swoich partii na innym urządzeniu.
+
+Na stronie głównej widać partie w toku — można je **oglądać**, nie siadając — oraz stoliki, które
+czekają na graczy. Jest też przełącznik **Powiadomienia**: przeglądarka odezwie się, gdy
+przyjdzie Twoja kolej, ktoś usiądzie, partia ruszy albo opadnie chorągiewka.
 
 📖 **[Zasady gry](Zasady)** — kolory, mnożniki, bingo, wymiana i koniec partii.
 
