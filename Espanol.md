@@ -162,6 +162,8 @@ paso siguiente dibuja el círculo recortado al tamaño al que se verá de verdad
 hasta que usted lo apruebe. **Cambiar la foto** y **Quitar la foto** están en el mismo sitio, cuando
 quiera.
 
+![Recortando la foto](images/photo-es.png)
+
 🔴 **La ven todos los de la mesa**: aquellos con quienes juega, quienes miran, y quienes no tienen
 ninguna cuenta. La aplicación dice lo mismo junto al botón: *Los demás jugadores ven esta foto en la
 mesa y en tu ficha.* Conviene leerlo antes de subir una cara.
@@ -175,6 +177,8 @@ Dónde aparece:
   teléfono, solo el jugador a quien le toca, y con cuatro sitios ni siquiera él, porque en la casilla
   no caben a la vez una cara y un nombre legible;
 - en la **sala de espera** y en la **pantalla de final de partida**.
+
+![Una foto en la tira de sitios](images/seats-es.png)
 
 Dos cosas sobre el archivo en sí:
 

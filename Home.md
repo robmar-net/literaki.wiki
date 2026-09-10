@@ -158,6 +158,8 @@ pokazuje wycięte koło w rozmiarze, w jakim naprawdę będzie widoczne, i nic n
 zanim tego nie zatwierdzisz. **Zmień zdjęcie** i **Usuń zdjęcie** są w tym samym miejscu, kiedy
 tylko zechcesz.
 
+![Wycinanie zdjęcia](images/photo-pl.png)
+
 🔴 **Widzą je wszyscy przy stoliku** — ci, z którymi grasz, ci, którzy oglądają, i ci, którzy nie
 mają żadnego konta. Aplikacja mówi to samo przy przycisku: *Zdjęcie widzą inni gracze przy stoliku i
 na Twojej karcie.* Warto to przeczytać, zanim wgrasz twarz.
@@ -170,6 +172,8 @@ Gdzie się pojawia:
   gracza, który ma ruch, a przy czterech miejscach nawet u niego nie, bo w kafelku nie mieści się
   naraz twarz i czytelne imię;
 - w **poczekalni** i na **ekranie końca partii**.
+
+![Zdjęcie na pasku miejsc](images/seats-pl.png)
 
 Dwie rzeczy o samym pliku:
 

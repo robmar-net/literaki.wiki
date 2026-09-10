@@ -161,6 +161,8 @@ slider. The next step draws the cut circle at the size it will really be seen at
 sent until you approve it. **Change the photo** and **Remove the photo** sit in the same place,
 whenever you want them.
 
+![Cutting the photograph](images/photo-en.png)
+
 🔴 **Everybody at the table sees it** — the people you are playing with, the people watching, and people
 with no account of their own. The app says the same thing beside the button: *Other players see this
 photo at the table and on your card.* It is worth reading before you upload a face.
@@ -173,6 +175,8 @@ Where it turns up:
   player whose turn it is, and at four seats not even that, because the chip is too narrow to hold a
   face and a readable name at once;
 - the **waiting room** and the **end-of-game screen**.
+
+![A photograph on the seat strip](images/seats-en.png)
 
 Two things about the file itself:
 
