@@ -15,12 +15,34 @@ clock, four playable languages. **No account needed.**
 ## Getting started
 
 1. Open **[literaki.fly.dev](https://literaki.fly.dev)** and click **New table**.
-2. Set the language, the seats, the clock and [word checking](Rules#checking) — every option
-   explains itself on the screen, and the settings come back from your last table.
-3. Choose **who may join**. *By invitation only*: the table is on no list, you send the link or a
+2. Set it up. Every option explains itself on the screen, and the form opens where your last table
+   left it — except the two questions about strangers, which always start from their careful answer.
+
+   - **Language** — what *this server* plays, which it asks the server rather than deciding itself:
+     polski, english, español and українська today.
+   - **Dictionary** — not a choice. *Chosen with the language — each has exactly one.*
+   - **Seats** — two, three or four.
+   - **Clock** — *Fast*, *One hour*, *Correspondence*, *No clock* or *Custom*, in that order, and
+     each with its budget written beside it. *A budget for the whole game, per player, and the
+     increment each move adds.*
+     *Custom* is whole minutes, from one minute to twenty-four hours.
+   - **Word checking** — *Auto-validation* or *Challenge*. What each one does to a game is on the
+     [rules page](Rules#checking).
+   - **Your name** — and it is not there if you are signed in: you play under your login.
+
+3. **Who may join.** *By invitation only*: the table is on no list, you send the link or a
    six-character code, and you start the game yourself. *Open to anybody*: the table goes on the
-   home page and the game starts by itself once every seat is taken.
-4. **Create the table** — you land straight in the waiting room, with the link and the code to send.
+   start page and the game starts by itself once every seat is taken.
+4. **Who can watch** — a different question from the one above, and about the *game* rather than the
+   room. *Anyone can watch*: once play starts the game is on the start page and anybody may open it.
+   *Only the players at the table* makes it a **hidden game** — it is on no list, the server turns
+   away anybody who holds no seat at it, and the start page says only **how many** such games are
+   being played. The waiting room repeats it before the first tile: *Nobody outside this table will
+   be able to watch the game.*
+5. **Create the table** — you land straight in the waiting room, with the link, the code and
+   **Copy the link** ready to send.
+
+![Setting up a table](images/create-en.png)
 
 **You do not need an account**; with one, your games come back to you on another device.
 

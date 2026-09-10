@@ -15,12 +15,34 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 ## Cómo empezar
 
 1. Abra **[literaki.fly.dev](https://literaki.fly.dev)** y pulse **Mesa nueva**.
-2. Elija idioma, sitios, reloj y [comprobación de palabras](Reglas#checking): cada opción se explica
-   sola en la pantalla, y los ajustes vuelven de su mesa anterior.
-3. Elija **quién puede unirse**. *Solo por invitación*: la mesa no está en ninguna lista, usted
-   envía el enlace o un código de seis caracteres y empieza la partida usted mismo. *Abierta a
-   cualquiera*: la mesa aparece en la página de inicio y la partida empieza sola al llenarse.
-4. **Crear la mesa** y aterriza directamente en la sala de espera, con el enlace y el código.
+2. Prepárela. Cada opción se explica sola en la pantalla, y el formulario se abre donde lo dejó su
+   mesa anterior, salvo las dos preguntas sobre desconocidos, que siempre vuelven a su respuesta
+   prudente.
+
+   - **Idioma**: a lo que juega *este servidor*, que el cliente le pregunta en vez de decidirlo por
+     su cuenta: hoy polski, english, español y українська.
+   - **Diccionario**: no es una elección. *Se elige con el idioma: cada uno tiene exactamente uno.*
+   - **Sitios**: dos, tres o cuatro.
+   - **Reloj**: *Rápido*, *Una hora*, *Por correspondencia*, *Sin reloj* o *Personalizado*, en ese
+     orden, con su presupuesto escrito al lado. *Un presupuesto para toda la partida, por jugador, y el incremento
+     que añade cada jugada.* *Personalizado* son minutos enteros, de un minuto a veinticuatro horas.
+   - **Comprobación de palabras**: *Validación automática* o *Impugnación*. Lo que cada una le hace a
+     la partida está en la [página de reglas](Reglas#checking).
+   - **Su nombre**, que no aparece si ha iniciado sesión: juega con su nombre de acceso.
+
+3. **Quién puede unirse.** *Solo por invitación*: la mesa no está en ninguna lista, usted envía el
+   enlace o un código de seis caracteres y empieza la partida usted mismo. *Abierta a cualquiera*:
+   la mesa aparece en la página de inicio y la partida empieza sola al llenarse.
+4. **Quién puede mirar**, que es una pregunta distinta de la anterior y va sobre la *partida*, no
+   sobre la sala. *Cualquiera puede mirar*: al empezar, la partida está en la página de inicio y
+   cualquiera puede abrirla. *Solo los jugadores de la mesa* la convierte en una **partida oculta**:
+   no está en ninguna lista, el servidor rechaza a quien no tenga un asiento en ella, y la página de
+   inicio solo indica **cuántas** partidas así están en curso. La sala de espera lo repite antes de
+   la primera ficha: *Nadie de fuera podrá ver esta partida.*
+5. **Crear la mesa** y aterriza directamente en la sala de espera, con el enlace, el código y
+   **Copiar el enlace** a mano.
+
+![Preparando una mesa](images/create-es.png)
 
 **No necesita una cuenta**; con una, sus partidas le acompañan en otro dispositivo.
 

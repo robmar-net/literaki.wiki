@@ -15,12 +15,34 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
 ## Jak zacząć
 
 1. Wejdź na **[literaki.fly.dev](https://literaki.fly.dev)** i kliknij **Nowy stolik**.
-2. Ustaw język, liczbę miejsc, zegar i [sprawdzanie słów](Zasady#checking) — każda opcja opisuje się
-   na ekranie sama, a ustawienia pamiętają się z poprzedniego stolika.
-3. Wybierz **kto może dołączyć**. *Tylko z zaproszeniem*: stolika nie ma na żadnej liście, wysyłasz
-   link albo sześcioznakowy kod i sam zaczynasz partię. *Otwarty dla wszystkich*: stolik trafia na
+2. Ustaw stolik. Każda opcja opisuje się na ekranie sama, a formularz otwiera się tam, gdzie
+   zostawił go poprzedni stolik — poza dwoma pytaniami o obcych, które zawsze wracają do
+   ostrożnej odpowiedzi.
+
+   - **Język** — to, w co gra *ten serwer*; klient pyta o to serwer, zamiast decydować sam:
+     dziś polski, english, español i українська.
+   - **Słownik** — to nie jest wybór. *Wybierany razem z językiem — każdy ma jeden.*
+   - **Liczba miejsc** — dwa, trzy albo cztery.
+   - **Zegar** — *Szybka*, *Godzinna*, *Korespondencyjna*, *Bez zegara* albo *Własna*, w tej
+     kolejności, a przy każdej wypisany jest jej budżet. *Budżet na całą partię dla każdego gracza, a po nim dodatek za ruch.*
+     *Własna* to pełne minuty, od jednej minuty do dwudziestu czterech godzin.
+   - **Sprawdzanie słów** — *Autowalidacja* albo *Kwestionowanie słów*. Co każde z nich robi partii,
+     jest na [stronie zasad](Zasady#checking).
+   - **Twoje imię** — a jeśli jesteś zalogowany, tego pola nie ma: grasz pod swoim loginem.
+
+3. **Kto może dołączyć.** *Tylko z zaproszeniem*: stolika nie ma na żadnej liście, wysyłasz link
+   albo sześcioznakowy kod i sam zaczynasz partię. *Otwarty dla wszystkich*: stolik trafia na
    stronę główną, a partia rusza sama, gdy zbierze się komplet.
-4. **Utwórz stolik** — trafiasz prosto do poczekalni, z linkiem i kodem do wysłania.
+4. **Kto może oglądać** — to inne pytanie niż poprzednie i dotyczy *partii*, a nie pokoju.
+   *Każdy może oglądać*: po rozpoczęciu partia jest na stronie głównej i każdy może ją otworzyć.
+   *Tylko gracze przy stole* robi z niej **partię ukrytą** — nie ma jej na żadnej liście, serwer nie
+   wpuści nikogo bez miejsca przy stole, a strona główna pokazuje tylko, **ile** takich partii trwa.
+   Poczekalnia powtarza to przed pierwszą płytką: *Tej partii nikt z zewnątrz nie będzie mógł
+   oglądać.*
+5. **Utwórz stolik** — trafiasz prosto do poczekalni, z linkiem, kodem i przyciskiem
+   **Kopiuj link**.
+
+![Zakładanie stolika](images/create-pl.png)
 
 **Konta nie musisz zakładać**; z kontem wracasz do swoich partii na innym urządzeniu.
 
