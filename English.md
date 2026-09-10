@@ -167,6 +167,7 @@ photo at the table and on your card.* It is worth reading before you upload a fa
 
 Where it turns up:
 
+- the **start page**, in the corner beside your login — and that is the way into your own card;
 - your **player card**, where it takes the place of the letter tile;
 - the **seat strip** beside the board — on a wide screen everybody who has one; on a phone only the
   player whose turn it is, and at four seats not even that, because the chip is too narrow to hold a

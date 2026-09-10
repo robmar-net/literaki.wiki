@@ -164,6 +164,7 @@ na Twojej karcie.* Warto to przeczytać, zanim wgrasz twarz.
 
 Gdzie się pojawia:
 
+- na **stronie startowej**, w rogu obok Twojego loginu — i to jest wejście do Twojej karty;
 - na **Twojej karcie gracza**, gdzie zastępuje kafelek z literą;
 - na **pasku miejsc** obok planszy — na szerokim ekranie u każdego, kto je ma; na telefonie tylko u
   gracza, który ma ruch, a przy czterech miejscach nawet u niego nie, bo w kafelku nie mieści się

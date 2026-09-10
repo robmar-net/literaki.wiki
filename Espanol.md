@@ -168,6 +168,8 @@ mesa y en tu ficha.* Conviene leerlo antes de subir una cara.
 
 Dónde aparece:
 
+- en la **página de inicio**, en la esquina junto a su nombre de acceso, que es por donde se entra
+  a su propia ficha;
 - en su **ficha de jugador**, donde ocupa el lugar de la ficha con letra;
 - en la **tira de sitios** junto al tablero: en una pantalla ancha, todo el que la tenga; en un
   teléfono, solo el jugador a quien le toca, y con cuatro sitios ni siquiera él, porque en la casilla
