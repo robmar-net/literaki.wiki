@@ -52,9 +52,72 @@ cuando sea su turno, cuando alguien se siente, cuando empiece una partida y cuan
 
 📖 **[Reglas](Reglas)** — colores, multiplicadores, bingo, cambios y final de la partida.
 
+## La pantalla de juego
+
 ![Una partida en curso](images/game-es.png)
 
-## Los botones debajo del tablero
+Tres zonas: la **fila sobre el tablero**, el **tablero con su atril y los botones debajo**, y la
+**columna junto al tablero**. En el teléfono no hay segunda columna: las mismas tarjetas van en una
+sola tira con el tablero.
+
+### La fila sobre el tablero
+
+**Le acompaña al bajar por la página**, y solo en esta pantalla: la página es más alta que la ventana
+de un teléfono, así que una fila fijada arriba desaparecería justo cuando usted llega al atril.
+
+- **← Página de inicio** — la salida, y no cuesta nada: la mesa se queda y la página de inicio la
+  lista.
+- **‹** y **›** — *Partida anterior* y *Partida siguiente*: un paso a otra de sus partidas sin volver
+  a la página de inicio. Solo se dibujan cuando hay otra a la que pasar; con una cuenta son las que
+  el servidor sigue considerando suyas, así que una partida dejada en otro dispositivo también está
+  en el círculo.
+- **el marcador**, en el otro extremo de la fila — la sección de abajo.
+
+### Marcadores: las jugadas que consideró
+
+El análisis siempre supo decir cuál era la mejor jugada. Lo que no sabía decir es **qué vio usted y
+descartó**, y para eso está un marcador.
+
+Ponga una jugada en el tablero y pulse la marca: **la jugada se recuerda sin jugarse**. Su turno
+queda intacto, a la mesa no se le dice nada y a los demás jugadores no les llega nada de ella. La
+marca es una **cinta hueca** mientras la jugada que tiene delante no es una de las guardadas, y **azul
+marino llena** cuando lo es — el mismo azul con el que el análisis dice *esta es la que usted eligió*.
+Debajo pone *Recordar esta jugada*.
+
+- Las jugadas están junto al tablero bajo **Marcadores de este turno**, con cuántas hay; el
+  encabezado es además la manera de plegarlas.
+- Cada fila lleva **la palabra más larga que forma la jugada**, **la casilla donde empieza esa
+  palabra** y **cuánto sumaría** — contado sobre el tablero tal como está ahora, no la cifra que
+  mostraba el botón al pulsar.
+- Las filas van **de mejor a peor**, y no en el orden en que las guardó.
+- **Pulse una fila y esa jugada vuelve al tablero.** Cuando no puede, la fila lo dice antes de que
+  usted pulse: *Las casillas de esta jugada ya no están libres.* o *Ya no tienes en el atril las
+  fichas de esta jugada.*
+- **Diez por turno** es el techo: *Diez marcadores por turno es el máximo.*
+- La lista **se va con el turno**, igual que las fichas que había puesto. Los marcadores en sí se
+  quedan con la partida: en este navegador y en el servidor, para que otro dispositivo los encuentre.
+  Si esa segunda parte falla: *El marcador está en este navegador, pero no llegó al servidor.*
+- 🔴 **Un marcador es solo suyo.** Es una jugada sobre su propio atril, así que diría lo que tiene;
+  nadie más en la mesa puede leerlo.
+
+**El rendimiento llega después de la partida.** En **Análisis de la partida** cada turno suyo se abre
+a las mejores jugadas que el motor encontró en esa posición — por *Puntos* o por *Estrategia*, como
+prefiera. Una jugada que había marcado aparece señalada en esa lista: **Tu marcador**.
+
+![Un marcador entre los diez](images/review-es.png)
+
+Y un marcador que la lista no recoge no desaparece en silencio. Bajo los diez está **Marcadores que
+no están entre los diez**, y cada uno dice cuál de las cuatro cosas pasó, porque no significan lo
+mismo:
+
+- *Peor que los diez.*
+- *La búsqueda no llegó tan lejos — no está entre los encontrados.* La búsqueda tiene un presupuesto
+  y un tablero cargado puede agotarlo; lo que vuelve es entonces lo mejor de lo encontrado, no lo
+  mejor que había.
+- *No es una palabra del diccionario del análisis.*
+- *Este turno nunca se jugó.*
+
+### Los botones debajo del tablero
 
 En una pantalla estrecha **cinco de los seis botones son solo signos, sin rótulo**: las palabras
 aparecen junto a ellos únicamente en una ventana ancha. La excepción es el botón verde
@@ -78,7 +141,7 @@ En este orden, de izquierda a derecha:
 > **Retirar, Devolver y Barajar no preguntan nada**, porque no envían nada: solo cambian lo que
 > usted tiene delante, y siempre puede deshacerlo.
 
-### Quitar letras del tablero: Retirar y Devolver
+#### Quitar letras del tablero: Retirar y Devolver
 
 Una ficha puesta en el tablero —mientras no confirme la jugada— se quita de tres maneras:
 
@@ -98,6 +161,30 @@ jugada**, porque entonces el tablero ya no es aquel sobre el que se pusieron esa
 
 ⚠️ **Nada de esto alcanza a las fichas ya jugadas.** Solo se puede retirar la disposición propia sin
 confirmar; una jugada confirmada no la retira nadie.
+
+### El teclado
+
+Bajo los botones hay una fila con los nombres de las teclas, y la ve todo el que tiene sitio en la
+mesa: **↑↓←→** *mueve el cursor*, **A–Z** *coloca una ficha*, **Mayús + letra** *coloca un comodín*,
+**Espacio** *cambia la dirección* — la fila dice hacia dónde va ahora, *horizontal →* o *vertical ↓*
+— **Intro** *confirma la jugada*, **Retroceso** *retira la última ficha*, **Esc** *retira toda la
+jugada*, y **?** abre la *chuleta de atajos*. Una jugada entera se puede hacer sin puntero.
+
+### La columna junto al tablero
+
+- **Marcadores de este turno** — solo cuando hay alguno, y por encima de todo lo demás.
+- **Jugadores** — todos los de la mesa: el nombre, **usted** junto al suyo, los puntos y el tiempo
+  que queda cuando la mesa tiene reloj. Una marca indica de quién es el turno, y bajo la lista está
+  la **Última jugada**: de quién fue, qué palabras formó y cuánto dio. Las fotos, cuando las hay,
+  también están aquí.
+- **Vista previa de la jugada** — mientras hay fichas en el tablero: cada palabra que forma la
+  jugada, letra a letra, con las primas y el total. Antes de poner nada: *Ponga fichas en el tablero
+  para ver cuánto suman.*
+- **Restantes** abre las fichas que nadie ha visto todavía — *Todas las fichas, menos el tablero y su
+  atril.* Al lado, **En la bolsa:**, que es cuántas quedan por robar; debajo el **Idioma** de la mesa
+  y **Compromiso de este reparto**, que abre el resumen que el servidor publicó antes de repartir una
+  sola ficha — 🎲 **[Cómo se sortean las fichas](Sorteo)**.
+- **Chat** — los mensajes de esta mesa.
 
 ## Bots
 

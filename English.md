@@ -52,9 +52,73 @@ is your turn, when somebody sits down, when a game starts, and when a flag falls
 
 📖 **[Rules](Rules)** — colours, multipliers, bingo, exchanging and how a game ends.
 
+## The game screen
+
 ![A game in progress](images/game-en.png)
 
-## The controls under the board
+Three regions: the **row above the board**, the **board with your rack and the controls under it**,
+and the **column beside the board**. On a phone there is no second column — the same cards stand in
+one run with the board.
+
+### The row above the board
+
+It **follows you down the page**, on this screen alone: the page is taller than a phone window, so a
+row that stayed at the top would be gone exactly when you reached the rack.
+
+- **← Start page** — the way out, and it costs you nothing: the table stays, and the start page
+  lists it.
+- **‹** and **›** — *Previous game* and *Next game*: one step into another of your own games without
+  going back to the start page. They are drawn only when there is another one to step to; with an
+  account those are the games the server still lists as yours, so a game you left open on another
+  device is in the ring too.
+- **the bookmark mark**, at the far end — the section below.
+
+### Bookmarks: the moves you considered
+
+The review has always been able to say what the best move was. What it could not say is **what you
+saw and rejected** — and that is what a bookmark is for.
+
+Lay a move out on the board and press the mark: **the move is remembered without being played**.
+Your turn is untouched, the table is not told, and nothing of it reaches the other players. The mark
+is a **hollow fold** while the move in front of you is not one of the ones kept, and a **solid navy
+one** once it is — the same navy the review uses to mean *this is the one you picked out*. It reads
+*Remember this move*.
+
+- The moves stand beside the board under **Bookmarks this turn**, with the number kept; the heading
+  is also the way to fold them out of sight.
+- Each row carries **the longest word the move makes**, **the square that word starts on**, and
+  **what it would score** — counted against the board as it stands now, not the number the button
+  showed when you pressed it.
+- Rows stand **best first**, and not in the order you kept them in.
+- **Press a row and that move goes back on the board.** When it cannot, the row says so before you
+  press it: *The squares of this move are no longer free.* or *You no longer have this move's tiles
+  on your rack.*
+- **Ten a turn** is the ceiling: *Ten bookmarks a turn is the maximum.*
+- The list **goes when the turn goes**, exactly as the tiles you had laid out do. The bookmarks
+  themselves are kept with the game — in this browser, and on the server so that another device
+  finds them. If that second part fails: *The bookmark is in this browser, but it did not reach the
+  server.*
+- 🔴 **A bookmark is yours alone.** It is a move over your own rack, so it would say what you are
+  holding; nobody else at the table can read it.
+
+**Where they pay off is after the game.** In **Game review**, each of your turns opens onto the best
+moves the engine found in that position — by *Points* or by *Strategy*, whichever you ask for. A move
+you had bookmarked is marked in that list, **Your bookmark**.
+
+![A bookmark among the ten](images/review-en.png)
+
+And a bookmark the list does not account for is not quietly dropped. Under the ten stands
+**Bookmarks that are not among the ten**, and every one of them says which of four things happened,
+because they do not mean the same thing:
+
+- *Worse than all ten.*
+- *The search did not get that far — it is not among the moves found.* The search is given a budget,
+  and a crowded board can outlast it; what came back is then the best of what was found, not the best
+  there was.
+- *Not a word in the review's dictionary.*
+- *This turn was never played.*
+
+### The controls under the board
 
 On a narrow screen **five of the six controls are marks with no label** — the words appear beside
 them only in a wide window. The green **Commit** is the exception and always carries its text. Hence
@@ -78,7 +142,7 @@ In this order, from the left:
 > **Take back, Put back and Shuffle ask nothing**, because they send nothing: they change only what
 > is in front of you, and you can always undo them.
 
-### Taking letters off the board: Take back and Put back
+#### Taking letters off the board: Take back and Put back
 
 A tile you have put on the board — until you commit the move — comes off in three ways:
 
@@ -98,6 +162,30 @@ makes a move** — because the board is then no longer the one those tiles were 
 
 ⚠️ **None of this reaches tiles already played.** Only your own uncommitted arrangement can be taken
 back; a committed move is taken back by nobody.
+
+### The keyboard
+
+Under the controls stands a line naming the keys, and it is there for every player with a seat:
+**↑↓←→** *moves the cursor*, **A–Z** *lays a tile*, **Shift + letter** *lays a blank*, **Space**
+*turns the direction* — the line says which way it is running now, *across →* or *down ↓* —
+**Enter** *commits the move*, **Backspace** *takes the last tile back*, **Esc** *takes the whole move
+back*, and **?** opens the *shortcut cheat sheet*. A whole move can be made without a pointer.
+
+### The column beside the board
+
+- **Bookmarks this turn** — only when there are some, and above everything else.
+- **Players** — everybody at the table: the name, **you** beside your own, the score, and the time
+  left when the table has a clock. A mark shows whose turn it is, and under the list stands the
+  **Last move**: whose it was, the words it made and what it scored. Photographs, where there are
+  any, are here too.
+- **Move preview** — while there are tiles on the board: every word the move makes, letter by letter,
+  with the bonuses and the total. Before you lay anything: *Put tiles on the board to see what they
+  score.*
+- **Remaining** opens the tiles nobody has seen yet — *The full pool, less what is on the board and
+  on your rack.* Beside it, **In the bag:**, which is how many are left to draw; under it the
+  table's **Language**, and **Commitment for this deal**, which opens the digest the server published
+  before it dealt a single tile — 🎲 **[How the tiles are drawn](Randomness)**.
+- **Chat** — the messages at this table.
 
 ## Bots
 

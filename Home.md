@@ -52,9 +52,70 @@ przyjdzie Twoja kolej, ktoś usiądzie, partia ruszy albo opadnie chorągiewka.
 
 📖 **[Zasady gry](Zasady)** — kolory, mnożniki, bingo, wymiana i koniec partii.
 
+## Ekran gry
+
 ![Stolik w trakcie gry](images/game-pl.png)
 
-## Przyciski pod planszą
+Trzy części: **wiersz nad planszą**, **plansza ze stojakiem i przyciskami pod nią** oraz **kolumna
+obok planszy**. Na telefonie drugiej kolumny nie ma — te same karty stoją w jednym ciągu z planszą.
+
+### Wiersz nad planszą
+
+**Jedzie z Tobą w dół strony**, i tylko na tym ekranie: strona jest wyższa niż okno telefonu, więc
+wiersz przyklejony do góry znikałby dokładnie wtedy, gdy dojedziesz do stojaka.
+
+- **← Strona główna** — wyjście, które nic nie kosztuje: stolik zostaje i znajdziesz go na stronie
+  głównej.
+- **‹** i **›** — *Poprzednia partia* i *Następna partia*: jeden krok do innej Twojej partii, bez
+  wracania na stronę główną. Rysują się tylko wtedy, gdy jest dokąd przejść; przy koncie są to
+  partie, które serwer wciąż wypisuje jako Twoje, więc partia zostawiona na innym urządzeniu też
+  jest w tym kręgu.
+- **znak zakładki**, na drugim końcu wiersza — o nim niżej.
+
+### Zakładki: ruchy, które rozważyłeś
+
+Analiza od zawsze umiała powiedzieć, jaki ruch był najlepszy. Nie umiała powiedzieć, **co widziałeś i
+odrzuciłeś** — i po to jest zakładka.
+
+Ułóż ruch na planszy i naciśnij znak: **ruch zostaje zapamiętany, ale nie zagrany**. Twoja kolejka
+jest nietknięta, stolik nic o tym nie wie, a do pozostałych graczy nie idzie nic. Znak jest
+**pustą wstążką**, dopóki ruch, który masz przed sobą, nie jest jednym z zapamiętanych, i **pełną,
+granatową**, gdy jest — tym samym granatem, którym analiza zaznacza *to jest ten, który wybrałeś*. Znak
+nosi podpis *Zapamiętaj ten ruch*.
+
+- Ruchy stoją obok planszy pod nagłówkiem **Zakładki tej tury**, z liczbą zapamiętanych; nagłówek
+  jest też sposobem, żeby je złożyć.
+- Każdy wiersz niesie **najdłuższe słowo, jakie ruch układa**, **pole, na którym to słowo się
+  zaczyna**, i **ile dałby punktów** — liczone na planszy takiej, jaka jest teraz, a nie liczba,
+  którą pokazywał przycisk w chwili naciśnięcia.
+- Wiersze stoją **od najlepszego**, a nie w kolejności zapamiętywania.
+- **Naciśnij wiersz, a ten ruch wraca na planszę.** Gdy nie może, wiersz mówi o tym, zanim
+  naciśniesz: *Pola tego ruchu nie są już wolne.* albo *Nie masz już na stojaku płytek tego ruchu.*
+- **Dziesięć na turę** to sufit: *Dziesięć zakładek na turę to maksimum.*
+- Lista **znika razem z turą**, dokładnie tak jak płytki, które ułożyłeś. Same zakładki zostają przy
+  partii — w tej przeglądarce i na serwerze, żeby znalazło je inne urządzenie. Gdy ta druga część się
+  nie uda: *Zakładka jest w tej przeglądarce, ale nie doszła na serwer.*
+- 🔴 **Zakładka jest tylko Twoja.** To ruch na własnym stojaku, więc powiedziałaby, co trzymasz;
+  nikt inny przy stole jej nie przeczyta.
+
+**Pożytek z nich przychodzi po partii.** W **Analizie partii** każda Twoja tura otwiera się na
+najlepsze ruchy, jakie silnik znalazł w tej pozycji — po *Punktach* albo po *Strategii*, jak sobie
+zażyczysz. Ruch, który zapamiętałeś, jest na tej liście oznaczony: **Twoja zakładka**.
+
+![Zakładka wśród dziesięciu](images/review-pl.png)
+
+A zakładka, której na liście nie ma, nie znika po cichu. Pod dziesiątką stoi **Zakładki, których nie
+ma wśród dziesięciu**, i każda mówi, co się stało — bo to nie są cztery sposoby powiedzenia
+jednego:
+
+- *Gorsza niż wszystkie dziesięć.*
+- *Przeszukanie nie doszło tak daleko — nie ma jej wśród znalezionych.* Przeszukanie dostaje budżet,
+  a zatłoczona plansza potrafi go przeżyć; to, co wróciło, jest wtedy najlepsze ze znalezionych, a
+  nie najlepsze, jakie było.
+- *Nie jest słowem w słowniku przeglądu.*
+- *Ta tura nigdy nie została rozegrana.*
+
+### Przyciski pod planszą
 
 Na wąskim ekranie **pięć z sześciu przycisków to same znaki, bez podpisów** — słowa pojawiają się
 obok znaków dopiero na szerokim oknie. Wyjątkiem jest zielony **Zatwierdź**, który podpis nosi
@@ -78,7 +139,7 @@ W tej kolejności, od lewej:
 > **Cofnij, Przywróć i Tasuj nie pytają o nic**, bo niczego nie wysyłają: zmieniają tylko to, co masz
 > przed sobą, i zawsze możesz to odkręcić.
 
-### Zdejmowanie liter z planszy: Cofnij i Przywróć
+#### Zdejmowanie liter z planszy: Cofnij i Przywróć
 
 Płytkę odłożoną na planszę — dopóki nie zatwierdzisz ruchu — możesz zdjąć na trzy sposoby:
 
@@ -98,6 +159,28 @@ ruch** — bo wtedy plansza nie jest już ta sama, na którą te płytki były k
 
 ⚠️ **Nic z tego nie dotyczy płytek już zagranych.** Cofnąć można wyłącznie własny, jeszcze
 niezatwierdzony układ; zatwierdzonego ruchu nie cofa nikt.
+
+### Klawiatura
+
+Pod przyciskami stoi wiersz z nazwami klawiszy, i widzi go każdy, kto ma miejsce przy stole:
+**↑↓←→** *przesuwa kursor*, **A–Ż** *kładzie płytkę*, **Shift + litera** *kładzie blank*, **Spacja**
+*obraca kierunek* — wiersz mówi, w którą stronę idzie teraz, *poziomo →* albo *pionowo ↓* —
+**Enter** *zatwierdza ruch*, **Backspace** *cofa ostatnią płytkę*, **Esc** *cofa cały ruch*, a **?**
+otwiera *ściągę ze skrótami*. Cały ruch da się zrobić bez wskaźnika.
+
+### Kolumna obok planszy
+
+- **Zakładki tej tury** — tylko wtedy, gdy jakieś są, i nad wszystkim innym.
+- **Gracze** — wszyscy przy stole: imię, **Ty** przy Twoim, punkty i pozostały czas, gdy stolik ma
+  zegar. Znaczek pokazuje, czyja jest kolej, a pod listą stoi **Ostatni ruch**: czyj był, jakie
+  słowa ułożył i ile dał. Zdjęcia, jeśli są, też są tutaj.
+- **Podgląd ruchu** — gdy na planszy leżą płytki: każde słowo, jakie ruch układa, litera po literze,
+  z premiami i sumą. Zanim cokolwiek położysz: *Połóż płytki na planszy, żeby zobaczyć punktację.*
+- **Pozostało** otwiera płytki, których nikt jeszcze nie widział — *Pełna pula bez tego, co na
+  planszy i na Twoim stojaku.* Obok **W worku:**, czyli ile zostało do dobrania; niżej **Język**
+  stolika i **Zobowiązanie do tego rozdania**, które otwiera skrót opublikowany przez serwer, zanim
+  rozdał choć jedną płytkę — 🎲 **[Jak losujemy płytki](Losowanie)**.
+- **Czat** — wiadomości przy tym stole.
 
 ## Boty
 
