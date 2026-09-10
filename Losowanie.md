@@ -116,8 +116,18 @@ Lepiej wiedzieć, gdzie ten dowód się kończy. Cztery rzeczy, pierwsza najważ
   Materiał **wystarcza**, żeby razem z listą ruchów odtworzyć całą partię od zera i porównać ją z
   tym, co faktycznie padło — ale **nic w aplikacji dziś tego nie robi**. Narzędzie do tego jest
   zaplanowane i nie istnieje, i dopóki nie istnieje, ten punkt zostaje tutaj.
-- **Że zobowiązanie z końca partii to to samo, które było na jej początku.** Nie sprawdza tego
-  nic poza Twoją własną kopią — i dlatego aplikacja prosi, żeby ją zrobić.
+- **Że zobowiązanie z końca partii to to samo, które było na jej początku.** Częściowo sprawdza to
+  teraz przeglądarka: zapamiętuje pierwsze zobowiązanie, jakie zobaczy przy danym stoliku, a
+  późniejsze i inne zgłasza jako usterkę, zamiast je przyjąć. To sprawdzenie jest jednak węższe,
+  niż brzmi, i warto wiedzieć, gdzie się kończy:
+  - zapamiętane zostaje **pierwsze, jakie zobaczyła ta przeglądarka**, a nie to z początku partii —
+    kto usiadł przy dwudziestym ruchu, ten zapamięta zobowiązanie z dwudziestego ruchu;
+  - leży ono **w pamięci tej przeglądarki**: wyczyszczenie danych strony, wylogowanie albo otwarcie
+    podsumowania na innym urządzeniu nie zostawia nic do porównania, i ekran zachowuje się wtedy
+    tak jak wcześniej.
+
+  Dlatego **własna kopia nadal jest jedyną rzeczą, która pokrywa resztę** — i dlatego aplikacja
+  prosi, żeby ją zrobić.
 - **Że serwer nie próbował wielu sekretów, zanim ogłosił zobowiązanie.** Chroni przed tym kolejność:
   sekret serwera powstaje przy zakładaniu stolika, zanim dotrze pierwsze ziarno gracza, więc serwer
   musiałby zgadnąć bajty, których jeszcze nie ma. Ale **to kolejność w kodzie, a nie coś widocznego

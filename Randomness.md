@@ -118,8 +118,18 @@ It is better to know where the proof stops. Four things, the first the most impo
   The material **is enough** to replay the whole game from zero, given the move list, and compare it
   with what was actually dealt — but **nothing in the app does that today**. The tool for it is
   planned and does not exist, and until it does, this point stays here.
-- **That the commitment at the end is the one that was there at the start.** Nothing checks that
-  except your own copy — which is why the app asks you to make one.
+- **That the commitment at the end is the one that was there at the start.** The browser now
+  checks part of this: it pins the first commitment it sees at a table, and reports a later,
+  different one as a fault instead of adopting it. The check is narrower than it sounds, and it is
+  worth knowing where it stops:
+  - what is pinned is **the first one this browser saw**, not the one from the start of the game —
+    join at the twentieth move and the twentieth move's commitment is what gets pinned;
+  - it lives **in this browser's storage**: clearing site data, signing out, or opening the summary
+    on another device leaves nothing to compare against, and the screen then behaves as it did
+    before.
+
+  So **your own copy is still the only thing that covers the rest** — which is why the app asks you
+  to make one.
 - **That the server did not try many secrets before announcing the commitment.** What stops that is
   the ordering: the server's secret is drawn when the table is created, before the first player seed
   arrives, so the server would have to guess bytes that do not exist yet. But **that ordering is in

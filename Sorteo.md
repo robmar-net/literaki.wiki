@@ -120,8 +120,18 @@ Conviene saber dónde acaba la prueba. Cuatro cosas, la primera la más importan
   El material **basta** para rehacer la partida entera desde cero, junto con la lista de jugadas, y
   compararla con lo que realmente salió — pero **hoy nada en la aplicación lo hace**. La herramienta
   para ello está prevista y no existe, y mientras no exista este punto se queda aquí.
-- **Que el compromiso del final sea el mismo que había al principio.** Eso no lo comprueba nada
-  salvo su propia copia, y por eso la aplicación le pide que la haga.
+- **Que el compromiso del final sea el mismo que había al principio.** El navegador ya comprueba
+  una parte: fija el primer compromiso que ve en una mesa y, si más tarde llega otro distinto, lo
+  señala como fallo en vez de adoptarlo. La comprobación es más estrecha de lo que parece, y
+  conviene saber dónde acaba:
+  - lo que se fija es **el primero que vio este navegador**, no el del principio de la partida:
+    quien se sienta en la jugada veinte fija el compromiso de la jugada veinte;
+  - vive **en el almacenamiento de este navegador**: borrar los datos del sitio, cerrar sesión o
+    abrir el resumen en otro dispositivo no deja nada con qué comparar, y entonces la pantalla se
+    comporta como antes.
+
+  Por eso **su propia copia sigue siendo lo único que cubre el resto**, y por eso la aplicación le
+  pide que la haga.
 - **Que el servidor no probara muchos secretos antes de anunciar el compromiso.** Lo que lo impide
   es el orden: el secreto del servidor se sortea al crear la mesa, antes de que llegue la primera
   semilla de un jugador, así que el servidor tendría que adivinar bytes que aún no existen. Pero
