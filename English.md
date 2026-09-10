@@ -150,15 +150,66 @@ seen a single move. After the game your browser checks it for itself.
 🎲 **[How the tiles are drawn](Randomness)** — the formula, the algorithms, and how to check a game
 yourself.
 
+## Your photo
+
+A photograph belongs to an **account**; a guest has none. It lives on the start page, in the
+**Account** section.
+
+**Add a photo** opens your pictures. A circle appears over the one you chose, centred on it, and you
+move it and make it smaller — with a finger, with a mouse, or with the arrow keys and the **Size**
+slider. The next step draws the cut circle at the size it will really be seen at, and nothing is
+sent until you approve it. **Change the photo** and **Remove the photo** sit in the same place,
+whenever you want them.
+
+🔴 **Everybody at the table sees it** — the people you are playing with, the people watching, and people
+with no account of their own. The app says the same thing beside the button: *Other players see this
+photo at the table and on your card.* It is worth reading before you upload a face.
+
+Where it turns up:
+
+- your **player card**, where it takes the place of the letter tile;
+- the **seat strip** beside the board — on a wide screen everybody who has one; on a phone only the
+  player whose turn it is, and at four seats not even that, because the chip is too narrow to hold a
+  face and a readable name at once;
+- the **waiting room** and the **end-of-game screen**.
+
+Two things about the file itself:
+
+- **The circle is how it is drawn, not how it is kept.** What leaves your browser is the square the
+  circle sits in, corners and all, and every screen rounds it off afterwards. The picture also has
+  an address of its own, and anybody who has seen your face has that address.
+- It is kept **on the server**, with the account — not in this browser. That is the other way round
+  from your saved games, which the app calls *kept on this device*. It is stored as a 256 × 256
+  image, and the server accepts no other size.
+
 ## Your data
 
-There is no account, and nothing to delete. What exists:
+You can play without an account, and without one nothing here outlives the table. What exists either
+way:
 
-- **the name you type** and a player id — kept in your own browser (`localStorage`);
+- **the name you type** and a player id — kept in your own browser (`localStorage`); the name also
+  reaches the server when you sit down, and stays on your player row;
 - **the table state and the chat** — on the server, and they **die with the table**;
 - your **right to return** to a table expires after **24 hours**; abandoned tables are swept after **48**;
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and
   states no longer retention.
+
+**An account adds, on the server:**
+
+- **your address, and never as an address.** It is kept folded — HMAC-SHA-256 under a key this
+  server holds — so a database that leaked would leak no addresses. Confirming an address, and
+  sending the letter that gets you back in when you have forgotten your password, both work off that
+  fold;
+- **your login**, which is the name you play under;
+- **your password as a hash**, never the password itself;
+- **your photograph**, if you added one;
+- the language you read in, and when the account was made and last used.
+
+Staying signed in on a device lasts **30 days** from the last time you used it. **Sign out** erases
+what this browser was keeping — the session, the id, the name, and your saved games.
+
+**Remove the photo** takes a photograph off the server whenever you want. **There is no button that
+deletes a whole account**; if that is what you want, the address below is where to ask.
 
 <a id="report"></a>
 

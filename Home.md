@@ -148,15 +148,63 @@ jakikolwiek ruch. Po partii przeglądarka sama sprawdza, że się zgadza.
 
 🎲 **[Jak losujemy płytki](Losowanie)** — wzór, algorytmy i jak sprawdzić partię samemu.
 
+## Twoje zdjęcie
+
+Zdjęcie należy do **konta**; gość go nie ma. Jest na stronie startowej, w sekcji **Konto**.
+
+**Dodaj zdjęcie** otwiera Twoje obrazki. Na wybranym pojawia się koło, wpisane centralnie, a Ty
+przesuwasz je i zmniejszasz — palcem, myszą albo strzałkami i suwakiem **Rozmiar**. Następny krok
+pokazuje wycięte koło w rozmiarze, w jakim naprawdę będzie widoczne, i nic nie idzie na serwer,
+zanim tego nie zatwierdzisz. **Zmień zdjęcie** i **Usuń zdjęcie** są w tym samym miejscu, kiedy
+tylko zechcesz.
+
+🔴 **Widzą je wszyscy przy stoliku** — ci, z którymi grasz, ci, którzy oglądają, i ci, którzy nie
+mają żadnego konta. Aplikacja mówi to samo przy przycisku: *Zdjęcie widzą inni gracze przy stoliku i
+na Twojej karcie.* Warto to przeczytać, zanim wgrasz twarz.
+
+Gdzie się pojawia:
+
+- na **Twojej karcie gracza**, gdzie zastępuje kafelek z literą;
+- na **pasku miejsc** obok planszy — na szerokim ekranie u każdego, kto je ma; na telefonie tylko u
+  gracza, który ma ruch, a przy czterech miejscach nawet u niego nie, bo w kafelku nie mieści się
+  naraz twarz i czytelne imię;
+- w **poczekalni** i na **ekranie końca partii**.
+
+Dwie rzeczy o samym pliku:
+
+- **Koło to sposób rysowania, a nie sposób przechowywania.** Z przeglądarki wychodzi kwadrat, w
+  którym siedzi to koło, razem z rogami, a zaokrąglają go dopiero ekrany. Zdjęcie ma też własny
+  adres, a ten adres ma każdy, kto zobaczył Twoją twarz.
+- Leży **na serwerze**, przy koncie — nie w tej przeglądarce. To odwrotnie niż zapisane partie, o
+  których aplikacja mówi *trzymane na tym urządzeniu*. Jest zapisane jako obrazek 256 × 256 i
+  żadnego innego rozmiaru serwer nie przyjmuje.
+
 ## Twoje dane
 
-Konta nie ma i nie ma czego kasować. Co jest:
+Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak czy inaczej:
 
 - **imię, które podasz**, i identyfikator gracza — trzymane w Twojej przeglądarce (`localStorage`);
+  imię trafia też na serwer, kiedy siadasz, i zostaje przy Twoim wpisie gracza;
 - **stan stolika i czat** — na serwerze, i **giną razem ze stolikiem**;
 - **prawo powrotu** do stolika wygasa po **24 godzinach**, porzucone stoliki są sprzątane po **48**;
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez
   **7 dni** i żadnej dłuższej retencji nie deklaruje.
+
+**Konto dokłada do tego, na serwerze:**
+
+- **Twój adres, i nigdy jako adres.** Trzymany jest w postaci zwiniętej — HMAC-SHA-256 pod kluczem,
+  który ma ten serwer — więc baza, która wyciekłaby, nie wyniosłaby żadnych adresów. Na tym skrócie
+  opiera się i potwierdzenie adresu, i list, który wpuszcza Cię z powrotem, gdy zapomnisz hasła;
+- **Twój login**, czyli imię, pod którym grasz;
+- **Twoje hasło jako skrót**, nigdy samo hasło;
+- **Twoje zdjęcie**, jeśli je dodasz;
+- język, w którym czytasz, oraz kiedy konto powstało i kiedy było ostatnio używane.
+
+Zalogowanie trzyma się na urządzeniu **30 dni** od ostatniego użycia. **Wyloguj się** kasuje to, co
+trzymała ta przeglądarka — sesję, identyfikator, imię i zapisane partie.
+
+**Usuń zdjęcie** zdejmuje zdjęcie z serwera, kiedy zechcesz. **Nie ma przycisku, który kasuje całe
+konto**; jeśli tego chcesz, adres niżej jest miejscem, żeby o to poprosić.
 
 <a id="report"></a>
 

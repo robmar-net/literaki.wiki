@@ -151,17 +151,69 @@ haber visto una sola jugada. Al terminar, su navegador lo comprueba por su cuent
 🎲 **[Cómo se sortean las fichas](Sorteo)** — la fórmula, los algoritmos y cómo comprobar una
 partida usted mismo.
 
+## Tu foto
+
+Una foto pertenece a una **cuenta**; un invitado no tiene. Está en la página de inicio, en la sección
+**Cuenta**.
+
+**Añadir foto** abre sus imágenes. Sobre la que elija aparece un círculo, centrado, y usted lo mueve
+y lo hace más pequeño: con un dedo, con el ratón, o con las flechas y el deslizador **Tamaño**. El
+paso siguiente dibuja el círculo recortado al tamaño al que se verá de verdad, y no se envía nada
+hasta que usted lo apruebe. **Cambiar la foto** y **Quitar la foto** están en el mismo sitio, cuando
+quiera.
+
+🔴 **La ven todos los de la mesa**: aquellos con quienes juega, quienes miran, y quienes no tienen
+ninguna cuenta. La aplicación dice lo mismo junto al botón: *Los demás jugadores ven esta foto en la
+mesa y en tu ficha.* Conviene leerlo antes de subir una cara.
+
+Dónde aparece:
+
+- en su **ficha de jugador**, donde ocupa el lugar de la ficha con letra;
+- en la **tira de sitios** junto al tablero: en una pantalla ancha, todo el que la tenga; en un
+  teléfono, solo el jugador a quien le toca, y con cuatro sitios ni siquiera él, porque en la casilla
+  no caben a la vez una cara y un nombre legible;
+- en la **sala de espera** y en la **pantalla de final de partida**.
+
+Dos cosas sobre el archivo en sí:
+
+- **El círculo es cómo se dibuja, no cómo se guarda.** De su navegador sale el cuadrado en el que
+  está ese círculo, esquinas incluidas, y son las pantallas las que lo redondean después. La foto
+  tiene además una dirección propia, y esa dirección la tiene cualquiera que haya visto su cara.
+- Se guarda **en el servidor**, con la cuenta, no en este navegador. Es justo al revés que sus
+  partidas guardadas, de las que la aplicación dice *guardado en este dispositivo*. Se almacena como
+  una imagen de 256 × 256, y el servidor no acepta ningún otro tamaño.
+
 ## Sus datos
 
-No hay cuenta, y no hay nada que borrar. Lo que sí existe:
+Se puede jugar sin cuenta, y sin ella nada de lo de aquí sobrevive a la mesa. Lo que existe en
+cualquier caso:
 
 - **el nombre que escriba** y un identificador de jugador, guardados en su propio navegador
-  (`localStorage`);
+  (`localStorage`); el nombre llega además al servidor cuando usted se sienta, y se queda en su
+  registro de jugador;
 - **el estado de la mesa y el chat**, en el servidor, que **desaparecen con la mesa**;
 - su **derecho a volver** a una mesa caduca a las **24 horas**; las mesas abandonadas se limpian a
   las **48**;
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
   mantiene consultables durante **7 días** y no declara una retención mayor.
+
+**Una cuenta añade, en el servidor:**
+
+- **su dirección, y nunca como dirección.** Se guarda plegada — HMAC-SHA-256 bajo una clave que
+  tiene este servidor —, de modo que una base de datos que se filtrara no filtraría ninguna
+  dirección. Sobre ese pliegue funcionan tanto la confirmación de la dirección como la carta que le
+  devuelve el acceso cuando ha olvidado la contraseña;
+- **su nombre de acceso**, que es el nombre con el que juega;
+- **su contraseña como resumen**, nunca la contraseña;
+- **su foto**, si añade una;
+- el idioma en el que lee, y cuándo se creó la cuenta y cuándo se usó por última vez.
+
+La sesión iniciada dura **30 días** en un dispositivo desde la última vez que lo usó. **Cerrar
+sesión** borra lo que este navegador guardaba: la sesión, el identificador, el nombre y sus partidas
+guardadas.
+
+**Quitar la foto** retira una foto del servidor cuando usted quiera. **No hay ningún botón que borre
+una cuenta entera**; si es eso lo que quiere, la dirección de abajo es donde pedirlo.
 
 <a id="report"></a>
 
