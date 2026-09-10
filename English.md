@@ -73,16 +73,16 @@ row that stayed at the top would be gone exactly when you reached the rack.
   device is in the ring too.
 - **the bookmark mark**, at the far end — the section below.
 
-### Bookmarks: the moves you considered
+### Bookmarks: several ideas for one move
 
-The review has always been able to say what the best move was. What it could not say is **what you
-saw and rejected** — and that is what a bookmark is for.
+The board holds one arrangement at a time, so looking at a second idea means taking the first apart.
+**A bookmark is how you keep it**: lay a move out, remember it with one press, lay the next one —
+then go back to whichever came out better, and only then commit.
 
-Lay a move out on the board and press the mark: **the move is remembered without being played**.
-Your turn is untouched, the table is not told, and nothing of it reaches the other players. The mark
-is a **hollow fold** while the move in front of you is not one of the ones kept, and a **solid navy
-one** once it is — the same navy the review uses to mean *this is the one you picked out*. It reads
-*Remember this move*.
+Pressing the mark means **the move is remembered without being played**. Your turn is untouched, the
+table is not told, and nothing of it reaches the other players. The mark is a **hollow fold** while
+the move in front of you is not one of the ones kept, and a **solid navy one** once it is — the same
+navy the review uses to mean *this is the one you picked out*. It reads *Remember this move*.
 
 - The moves stand beside the board under **Bookmarks this turn**, with the number kept; the heading
   is also the way to fold them out of sight.
@@ -101,9 +101,9 @@ one** once it is — the same navy the review uses to mean *this is the one you 
 - 🔴 **A bookmark is yours alone.** It is a move over your own rack, so it would say what you are
   holding; nobody else at the table can read it.
 
-**Where they pay off is after the game.** In **Game review**, each of your turns opens onto the best
-moves the engine found in that position — by *Points* or by *Strategy*, whichever you ask for. A move
-you had bookmarked is marked in that list, **Your bookmark**.
+**And after the game they buy you one more thing.** In **Game review**, each of your turns opens
+onto the best moves the engine found in that position — by *Points* or by *Strategy*, whichever you
+ask for. A move you had bookmarked is marked in that list, **Your bookmark**.
 
 ![A bookmark among the ten](images/review-en.png)
 

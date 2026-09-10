@@ -73,16 +73,17 @@ de un teléfono, así que una fila fijada arriba desaparecería justo cuando ust
   en el círculo.
 - **el marcador**, en el otro extremo de la fila — la sección de abajo.
 
-### Marcadores: las jugadas que consideró
+### Marcadores: varias ideas para una jugada
 
-El análisis siempre supo decir cuál era la mejor jugada. Lo que no sabía decir es **qué vio usted y
-descartó**, y para eso está un marcador.
+El tablero sostiene una sola disposición a la vez, así que mirar una segunda idea obliga a deshacer
+la primera. **Un marcador es la manera de no perderla**: ponga una jugada, guárdela con una
+pulsación, ponga la siguiente — y luego vuelva a la que salió mejor, y solo entonces confirme.
 
-Ponga una jugada en el tablero y pulse la marca: **la jugada se recuerda sin jugarse**. Su turno
-queda intacto, a la mesa no se le dice nada y a los demás jugadores no les llega nada de ella. La
-marca es una **cinta hueca** mientras la jugada que tiene delante no es una de las guardadas, y **azul
-marino llena** cuando lo es — el mismo azul con el que el análisis dice *esta es la que usted eligió*.
-Debajo pone *Recordar esta jugada*.
+Al pulsar la marca **la jugada se recuerda sin jugarse**. Su turno queda intacto, a la mesa no se le
+dice nada y a los demás jugadores no les llega nada de ella. La marca es una **cinta hueca**
+mientras la jugada que tiene delante no es una de las guardadas, y **azul marino llena** cuando lo
+es — el mismo azul con el que el análisis dice *esta es la que usted eligió*. Debajo pone *Recordar
+esta jugada*.
 
 - Las jugadas están junto al tablero bajo **Marcadores de este turno**, con cuántas hay; el
   encabezado es además la manera de plegarlas.
@@ -100,7 +101,7 @@ Debajo pone *Recordar esta jugada*.
 - 🔴 **Un marcador es solo suyo.** Es una jugada sobre su propio atril, así que diría lo que tiene;
   nadie más en la mesa puede leerlo.
 
-**El rendimiento llega después de la partida.** En **Análisis de la partida** cada turno suyo se abre
+**Y después de la partida dan una cosa más.** En **Análisis de la partida** cada turno suyo se abre
 a las mejores jugadas que el motor encontró en esa posición — por *Puntos* o por *Estrategia*, como
 prefiera. Una jugada que había marcado aparece señalada en esa lista: **Tu marcador**.
 

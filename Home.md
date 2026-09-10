@@ -72,16 +72,17 @@ wiersz przyklejony do góry znikałby dokładnie wtedy, gdy dojedziesz do stojak
   jest w tym kręgu.
 - **znak zakładki**, na drugim końcu wiersza — o nim niżej.
 
-### Zakładki: ruchy, które rozważyłeś
+### Zakładki: kilka pomysłów na jeden ruch
 
-Analiza od zawsze umiała powiedzieć, jaki ruch był najlepszy. Nie umiała powiedzieć, **co widziałeś i
-odrzuciłeś** — i po to jest zakładka.
+Na planszy mieści się jeden układ naraz, więc żeby obejrzeć drugi pomysł, trzeba rozebrać pierwszy.
+**Zakładka jest po to, żeby go nie tracić**: układasz ruch, zapamiętujesz go jednym naciśnięciem i
+układasz następny — a potem wracasz do tego, który wyszedł lepiej, i dopiero wtedy zatwierdzasz.
 
-Ułóż ruch na planszy i naciśnij znak: **ruch zostaje zapamiętany, ale nie zagrany**. Twoja kolejka
-jest nietknięta, stolik nic o tym nie wie, a do pozostałych graczy nie idzie nic. Znak jest
-**pustą wstążką**, dopóki ruch, który masz przed sobą, nie jest jednym z zapamiętanych, i **pełną,
-granatową**, gdy jest — tym samym granatem, którym analiza zaznacza *to jest ten, który wybrałeś*. Znak
-nosi podpis *Zapamiętaj ten ruch*.
+Naciśnięcie znaku sprawia, że **ruch zostaje zapamiętany, ale nie zagrany**. Twoja kolejka jest
+nietknięta, stolik nic o tym nie wie, a do pozostałych graczy nie idzie nic. Znak jest **pustą
+wstążką**, dopóki ruch, który masz przed sobą, nie jest jednym z zapamiętanych, i **pełną,
+granatową**, gdy jest — tym samym granatem, którym analiza zaznacza *to jest ten, który wybrałeś*.
+Znak nosi podpis *Zapamiętaj ten ruch*.
 
 - Ruchy stoją obok planszy pod nagłówkiem **Zakładki tej tury**, z liczbą zapamiętanych; nagłówek
   jest też sposobem, żeby je złożyć.
@@ -98,9 +99,9 @@ nosi podpis *Zapamiętaj ten ruch*.
 - 🔴 **Zakładka jest tylko Twoja.** To ruch na własnym stojaku, więc powiedziałaby, co trzymasz;
   nikt inny przy stole jej nie przeczyta.
 
-**Pożytek z nich przychodzi po partii.** W **Analizie partii** każda Twoja tura otwiera się na
-najlepsze ruchy, jakie silnik znalazł w tej pozycji — po *Punktach* albo po *Strategii*, jak sobie
-zażyczysz. Ruch, który zapamiętałeś, jest na tej liście oznaczony: **Twoja zakładka**.
+**A po partii jest z nich jeszcze jeden pożytek.** W **Analizie partii** każda Twoja tura otwiera
+się na najlepsze ruchy, jakie silnik znalazł w tej pozycji — po *Punktach* albo po *Strategii*, jak
+sobie zażyczysz. Ruch, który zapamiętałeś, jest na tej liście oznaczony: **Twoja zakładka**.
 
 ![Zakładka wśród dziesięciu](images/review-pl.png)
 
