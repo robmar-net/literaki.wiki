@@ -108,7 +108,7 @@ przeciw Brynhildr, po polsku, bo wynik bez podanego przeciwnika nic nie znaczy:
 > **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
 > nieaktualna. **Aktualną liczbę każdy bot ma przy swojej nazwie w poczekalni**, i to jest źródło.
 
-Ta sama Brynhildr przeciw Jankowi zdobywa **506**, a przeciw Grażynie **333**: ten sam bot, sto
+Ta sama Brynhildr przeciw Jankowi zdobywa **500**, a przeciw Grażynie **330**: ten sam bot, sto
 siedemdziesiąt punktów różnicy. **Poziom nie ma jednej średniej** — silniejszy przeciwnik zabiera
 planszę i płytki.
 

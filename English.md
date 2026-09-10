@@ -109,7 +109,7 @@ Brynhildr, at a Polish table, because a score with no opponent named means nothi
 > table above may already be out of date. **Every bot carries its current figure beside its name in
 > the waiting room**, and that is the source.
 
-The same Brynhildr scores **506** against Janko and **333** against Grażyna: one bot, a hundred and
+The same Brynhildr scores **500** against Janko and **330** against Grażyna: one bot, a hundred and
 seventy points apart. **A level has no single average** — a stronger opponent takes the board and
 the tiles.
 

@@ -110,7 +110,7 @@ no dice nada:
 > arriba puede estar ya desfasada. **Cada bot lleva su cifra actual junto al nombre en la sala de
 > espera**, y esa es la fuente.
 
-Esa misma Brynhildr hace **506** contra Janko y **333** contra Grażyna: el mismo bot, ciento setenta
+Esa misma Brynhildr hace **500** contra Janko y **330** contra Grażyna: el mismo bot, ciento setenta
 puntos de diferencia. **Un nivel no tiene una media única**: un rival más fuerte se lleva el tablero
 y las fichas.
 
