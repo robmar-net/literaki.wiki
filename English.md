@@ -42,6 +42,12 @@ clock, four playable languages. **No account needed.**
 5. **Create the table** — you land straight in the waiting room, with the link, the code and
    **Copy the link** ready to send.
 
+**Inviting somebody by name.** In the waiting room, if you are signed in and you are the table's
+host, there is also an **Invite a player** box: type at least three letters of a name, pick from the
+list, and invite. The person you named sees it on their own start page and **arrives only once they
+accept** — no seat is held for them, so whoever sits first sits. If they have notifications on, the
+invitation reaches their phone as well.
+
 ![Setting up a table](images/create-en.png)
 
 **You do not need an account**; with one, your games come back to you on another device.

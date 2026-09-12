@@ -42,6 +42,12 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 5. **Crear la mesa** y aterriza directamente en la sala de espera, con el enlace, el código y
    **Copiar el enlace** a mano.
 
+**Invitar a alguien por su nombre.** En la sala de espera, si ha iniciado sesión y es el anfitrión de
+la mesa, hay además un campo **Invitar a un jugador**: escriba al menos tres letras de un nombre,
+elija de la lista e invite. La persona lo ve en su propia página de inicio y **entra solo cuando
+acepta**; no se le reserva ningún asiento, así que se sienta quien lo haga primero. Si tiene las
+notificaciones activadas, la invitación le llega también al teléfono.
+
 ![Preparando una mesa](images/create-es.png)
 
 **No necesita una cuenta**; con una, sus partidas le acompañan en otro dispositivo.

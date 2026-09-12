@@ -42,6 +42,12 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
 5. **Utwórz stolik** — trafiasz prosto do poczekalni, z linkiem, kodem i przyciskiem
    **Kopiuj link**.
 
+**Zaproszenie po imieniu.** W poczekalni, jeśli jesteś zalogowany i jesteś gospodarzem stolika, jest
+też pole **Zaproś gracza**: wpisujesz co najmniej trzy litery nazwy, wybierasz z listy i zapraszasz.
+Zaproszony widzi to na swojej stronie głównej i **wchodzi dopiero wtedy, gdy sam przyjmie** — miejsce
+nie jest dla niego trzymane, więc kto pierwszy usiądzie, ten siedzi. Jeśli ma włączone powiadomienia,
+zaproszenie przyjdzie też na telefon.
+
 ![Zakładanie stolika](images/create-pl.png)
 
 **Konta nie musisz zakładać**; z kontem wracasz do swoich partii na innym urządzeniu.
