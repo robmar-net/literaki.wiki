@@ -42,11 +42,12 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
 5. **Utwórz stolik** — trafiasz prosto do poczekalni, z linkiem, kodem i przyciskiem
    **Kopiuj link**.
 
-**Zaproszenie po imieniu.** W poczekalni, jeśli jesteś zalogowany i jesteś gospodarzem stolika, jest
-też pole **Zaproś gracza**: wpisujesz co najmniej trzy litery nazwy, wybierasz z listy i zapraszasz.
-Zaproszony widzi to na swojej stronie głównej i **wchodzi dopiero wtedy, gdy sam przyjmie** — miejsce
-nie jest dla niego trzymane, więc kto pierwszy usiądzie, ten siedzi. Jeśli ma włączone powiadomienia,
-zaproszenie przyjdzie też na telefon.
+**Którym sposobem zaprosić.** Jeśli wiesz, że ta osoba ma tu konto, **zaproś ją po imieniu** — w
+poczekalni zalogowany gospodarz ma pole **Zaproś gracza**: wpisujesz nazwę, wybierasz z listy,
+zapraszasz, i nie trzeba do tego niczego poza aplikacją. Jeśli tego nie wiesz, lepszy jest wciąż
+**link** albo **sześcioznakowy kod**, bo nazwa, która nikogo tu nie oznacza, do nikogo nie dotrze.
+Tak czy tak miejsce nie jest trzymane: zaproszenie widać u niej na stronie głównej, w
+**Zaproszeniach**, a **wchodzi dopiero wtedy, gdy sama przyjmie**.
 
 ![Zakładanie stolika](images/create-pl.png)
 
@@ -54,7 +55,8 @@ zaproszenie przyjdzie też na telefon.
 
 Na stronie głównej widać partie w toku — można je **oglądać**, nie siadając — oraz stoliki, które
 czekają na graczy. Jest też przełącznik **Powiadomienia**: przeglądarka odezwie się, gdy
-przyjdzie Twoja kolej, ktoś usiądzie, partia ruszy albo opadnie chorągiewka.
+przyjdzie Twoja kolej, ktoś usiądzie, ktoś zaprosi Cię do gry, partia ruszy albo opadnie
+chorągiewka.
 
 📖 **[Zasady gry](Zasady)** — kolory, mnożniki, bingo, wymiana i koniec partii.
 

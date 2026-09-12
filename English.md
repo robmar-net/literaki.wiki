@@ -42,11 +42,12 @@ clock, four playable languages. **No account needed.**
 5. **Create the table** — you land straight in the waiting room, with the link, the code and
    **Copy the link** ready to send.
 
-**Inviting somebody by name.** In the waiting room, if you are signed in and you are the table's
-host, there is also an **Invite a player** box: type at least three letters of a name, pick from the
-list, and invite. The person you named sees it on their own start page and **arrives only once they
-accept** — no seat is held for them, so whoever sits first sits. If they have notifications on, the
-invitation reaches their phone as well.
+**Which way in to use.** If you know the person has an account here, **invite them by name** — the
+signed-in host's **Invite a player** box in the waiting room: type the name, pick it from the list,
+invite, and nothing outside the app is needed. If you do not know that, the **link** or the
+**six-character code** is still the one to send, because a name that names nobody here reaches
+nobody. Either way no seat is held: the invitation shows up under **Invitations** on their start
+page, and they **arrive only once they accept**.
 
 ![Setting up a table](images/create-en.png)
 
@@ -54,7 +55,8 @@ invitation reaches their phone as well.
 
 The home page lists games in progress — you can **watch** one without sitting down — and tables
 waiting for players. There is also a **Notifications** switch: the browser will tell you when it
-is your turn, when somebody sits down, when a game starts, and when a flag falls.
+is your turn, when somebody sits down, when somebody invites you to a game, when a game starts,
+and when a flag falls.
 
 📖 **[Rules](Rules)** — colours, multipliers, bingo, exchanging and how a game ends.
 

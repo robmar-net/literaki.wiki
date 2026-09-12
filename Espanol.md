@@ -42,11 +42,12 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 5. **Crear la mesa** y aterriza directamente en la sala de espera, con el enlace, el código y
    **Copiar el enlace** a mano.
 
-**Invitar a alguien por su nombre.** En la sala de espera, si ha iniciado sesión y es el anfitrión de
-la mesa, hay además un campo **Invitar a un jugador**: escriba al menos tres letras de un nombre,
-elija de la lista e invite. La persona lo ve en su propia página de inicio y **entra solo cuando
-acepta**; no se le reserva ningún asiento, así que se sienta quien lo haga primero. Si tiene las
-notificaciones activadas, la invitación le llega también al teléfono.
+**Qué vía usar.** Si sabe que la persona tiene una cuenta aquí, **invítela por su nombre**: en la
+sala de espera el anfitrión que haya iniciado sesión tiene el campo **Invitar a un jugador**
+—escriba el nombre, elíjalo de la lista e invite—, y no hace falta nada fuera de la aplicación. Si
+no lo sabe, siguen siendo mejores el **enlace** o el **código de seis caracteres**, porque un nombre
+que aquí no nombra a nadie no llega a nadie. En ningún caso se reserva asiento: la invitación
+aparece en **Invitaciones**, en su página de inicio, y **entra solo cuando acepta**.
 
 ![Preparando una mesa](images/create-es.png)
 
@@ -54,7 +55,8 @@ notificaciones activadas, la invitación le llega también al teléfono.
 
 La página de inicio muestra las partidas en curso —puede **verlas** sin sentarse— y las mesas que
 esperan jugadores. También hay un interruptor de **Notificaciones**: el navegador le avisará
-cuando sea su turno, cuando alguien se siente, cuando empiece una partida y cuando caiga un reloj.
+cuando sea su turno, cuando alguien se siente, cuando alguien le invite a una partida, cuando
+empiece una partida y cuando caiga un reloj.
 
 📖 **[Reglas](Reglas)** — colores, multiplicadores, bingo, cambios y final de la partida.
 
