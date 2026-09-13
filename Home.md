@@ -137,14 +137,14 @@ W tej kolejności, od lewej:
 | | co robi |
 |---|---|
 | **Zatwierdź** | zagrywa ułożone słowo. ⚠️ **Napis nie zawsze jest tym czasownikiem**: gdy układ nie jest poprawnym ruchem, przycisk pisze *Ruch nieprawidłowy*, a gdy któregoś ze słów nie ma w słowniku — *Nie ma takiego słowa:* i wypisuje które. Gdy wszystko gra, pokazuje liczbę punktów. |
-| **↺ Cofnij** | zdejmuje z planszy **cały ułożony układ naraz** — patrz niżej |
+| **⚑ Zakwestionuj** | kwestionuje słowo poprzednika. Jako jedyny ma obwódkę zamiast wypełnienia, i działa tylko przy [kwestionowaniu słów](Zasady#checking) |
 | **⇄ Wymień** | wymienia płytki. Te do oddania wskazujesz **na stojaku**, a nie kładąc je na planszy. W trakcie wysyłania przycisk pokazuje **…** |
 | **⇥ Pas** | oddajesz kolejkę, nic nie zagrywając |
-| **⚑ Zakwestionuj** | kwestionuje słowo poprzednika. Jako jedyny ma obwódkę zamiast wypełnienia, i działa tylko przy [kwestionowaniu słów](Zasady#checking) |
+| **↺ Cofnij** | zdejmuje z planszy **cały ułożony układ naraz** — patrz niżej |
 | **⚄ Tasuj** | przestawia płytki na stojaku w losowej kolejności. **To nie jest ruch** — nie kosztuje kolejki i działa także wtedy, gdy nie jest Twoja kolej |
 
 > [!NOTE]
-> **Cztery z nich pytają, zanim zużyją kolejkę** — Zatwierdź, Wymień, Pas i Zakwestionuj.
+> **Cztery z nich pytają, zanim zużyją kolejkę** — Zatwierdź, Zakwestionuj, Wymień i Pas.
 > **Cofnij, Przywróć i Tasuj nie pytają o nic**, bo niczego nie wysyłają: zmieniają tylko to, co masz
 > przed sobą, i zawsze możesz to odkręcić.
 

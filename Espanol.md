@@ -139,14 +139,14 @@ En este orden, de izquierda a derecha:
 | | qué hace |
 |---|---|
 | **Confirmar** | juega la palabra que ha compuesto. ⚠️ **El rótulo no siempre es ese verbo**: cuando la disposición no es una jugada válida, el botón dice *Jugada no válida*, y cuando alguna de las palabras no está en el diccionario — *No es una palabra:*, y la nombra. Cuando todo está bien, muestra los puntos. |
-| **↺ Retirar** | quita del tablero **toda la disposición de una vez** — véase abajo |
+| **⚑ Impugnar** | impugna la palabra del jugador anterior. Es el único dibujado con contorno en vez de relleno, y solo funciona con [comprobación de palabras](Reglas#checking) |
 | **⇄ Cambiar** | cambia fichas. Las que va a entregar se señalan **en el atril**, no colocándolas en el tablero. Mientras se envía, el botón muestra **…** |
 | **⇥ Pasar** | cede el turno sin jugar |
-| **⚑ Impugnar** | impugna la palabra del jugador anterior. Es el único dibujado con contorno en vez de relleno, y solo funciona con [comprobación de palabras](Reglas#checking) |
+| **↺ Retirar** | quita del tablero **toda la disposición de una vez** — véase abajo |
 | **⚄ Barajar** | reordena su atril al azar. **No es una jugada**: no cuesta turno y funciona también cuando no es su turno |
 
 > [!NOTE]
-> **Cuatro de ellos preguntan antes de gastar el turno**: Confirmar, Cambiar, Pasar e Impugnar.
+> **Cuatro de ellos preguntan antes de gastar el turno**: Confirmar, Impugnar, Cambiar y Pasar.
 > **Retirar, Devolver y Barajar no preguntan nada**, porque no envían nada: solo cambian lo que
 > usted tiene delante, y siempre puede deshacerlo.
 

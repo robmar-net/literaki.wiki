@@ -139,14 +139,14 @@ In this order, from the left:
 | | what it does |
 |---|---|
 | **Commit** | plays the word you have laid out. ⚠️ **The label is not always that verb**: when the arrangement is not a legal move the button reads *Not a legal move*, and when one of the words is not in the list — *No such word:*, naming it. When all is well it shows the score. |
-| **↺ Take back** | lifts **the whole arrangement at once** — see below |
+| **⚑ Challenge** | challenges the previous player's word. It is the only one drawn as an outline rather than filled, and it works only under [word checking](Rules#checking) |
 | **⇄ Exchange** | exchanges tiles. You pick the ones to hand in **on the rack**, not by laying them on the board. While the answer is in flight the button shows **…** |
 | **⇥ Pass** | gives up the turn without playing |
-| **⚑ Challenge** | challenges the previous player's word. It is the only one drawn as an outline rather than filled, and it works only under [word checking](Rules#checking) |
+| **↺ Take back** | lifts **the whole arrangement at once** — see below |
 | **⚄ Shuffle** | rearranges your rack at random. **It is not a move** — it costs no turn and works when it is not your turn either |
 
 > [!NOTE]
-> **Four of them ask before they spend the turn** — Commit, Exchange, Pass and Challenge.
+> **Four of them ask before they spend the turn** — Commit, Challenge, Exchange and Pass.
 > **Take back, Put back and Shuffle ask nothing**, because they send nothing: they change only what
 > is in front of you, and you can always undo them.
 
