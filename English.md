@@ -54,9 +54,14 @@ page, and they **arrive only once they accept**.
 **You do not need an account**; with one, your games come back to you on another device.
 
 The home page lists games in progress — you can **watch** one without sitting down — and tables
-waiting for players. There is also a **Notifications** switch: the browser will tell you when it
-is your turn, when somebody sits down, when somebody invites you to a game, when a game starts,
-and when a flag falls.
+waiting for players — both lists are folded, and you open one by its heading, which carries a
+count.
+
+In the top-right corner of the home page there is a **gear**, the same one the board screen has,
+and behind it is everything about this browser: the **interface language**, the **board's look**,
+the **Notifications** switch — the browser will tell you when it is your turn, when somebody sits
+down, when somebody invites you to a game, when a game starts, and when a flag falls — and
+**Account**: signing in, registering, recovering a password and your photograph.
 
 📖 **[Rules](Rules)** — colours, multipliers, bingo, exchanging and how a game ends.
 
@@ -270,8 +275,8 @@ yourself.
 
 ## Your photo
 
-A photograph belongs to an **account**; a guest has none. It lives on the start page, in the
-**Account** section.
+A photograph belongs to an **account**; a guest has none. It lives behind the **gear** in the
+top-right corner, on the **Account** screen.
 
 **Add a photo** opens your pictures. A circle appears over the one you chose, centred on it, and you
 move it and make it smaller — with a finger, with a mouse, or with the arrow keys and the **Size**

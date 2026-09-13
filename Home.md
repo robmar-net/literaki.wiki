@@ -54,9 +54,13 @@ Tak czy tak miejsce nie jest trzymane: zaproszenie widać u niej na stronie gł�
 **Konta nie musisz zakładać**; z kontem wracasz do swoich partii na innym urządzeniu.
 
 Na stronie głównej widać partie w toku — można je **oglądać**, nie siadając — oraz stoliki, które
-czekają na graczy. Jest też przełącznik **Powiadomienia**: przeglądarka odezwie się, gdy
-przyjdzie Twoja kolej, ktoś usiądzie, ktoś zaprosi Cię do gry, partia ruszy albo opadnie
-chorągiewka.
+czekają na graczy — obie listy są zwinięte i rozwijasz je nagłówkiem, przy którym stoi liczba.
+
+W prawym górnym rogu strony głównej jest **zębatka**, ta sama co na ekranie planszy, i za nią stoi
+wszystko, co dotyczy tej przeglądarki: **język interfejsu**, **wygląd planszy**, przełącznik
+**Powiadomienia** — przeglądarka odezwie się, gdy przyjdzie Twoja kolej, ktoś usiądzie, ktoś
+zaprosi Cię do gry, partia ruszy albo opadnie chorągiewka — oraz **Konto**: logowanie, zakładanie
+konta, przypomnienie hasła i Twoje zdjęcie.
 
 📖 **[Zasady gry](Zasady)** — kolory, mnożniki, bingo, wymiana i koniec partii.
 
@@ -264,7 +268,8 @@ jakikolwiek ruch. Po partii przeglądarka sama sprawdza, że się zgadza.
 
 ## Twoje zdjęcie
 
-Zdjęcie należy do **konta**; gość go nie ma. Jest na stronie startowej, w sekcji **Konto**.
+Zdjęcie należy do **konta**; gość go nie ma. Jest za **zębatką** w prawym górnym rogu, na ekranie
+**Konto**.
 
 **Dodaj zdjęcie** otwiera Twoje obrazki. Na wybranym pojawia się koło, wpisane centralnie, a Ty
 przesuwasz je i zmniejszasz — palcem, myszą albo strzałkami i suwakiem **Rozmiar**. Następny krok

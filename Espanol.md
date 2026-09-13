@@ -54,9 +54,15 @@ aparece en **Invitaciones**, en su página de inicio, y **entra solo cuando acep
 **No necesita una cuenta**; con una, sus partidas le acompañan en otro dispositivo.
 
 La página de inicio muestra las partidas en curso —puede **verlas** sin sentarse— y las mesas que
-esperan jugadores. También hay un interruptor de **Notificaciones**: el navegador le avisará
-cuando sea su turno, cuando alguien se siente, cuando alguien le invite a una partida, cuando
-empiece una partida y cuando caiga un reloj.
+esperan jugadores; ambas listas están plegadas y se abren por su encabezado, que lleva un
+recuento.
+
+En la esquina superior derecha de la página de inicio hay un **engranaje**, el mismo que en la
+pantalla del tablero, y detrás está todo lo que concierne a este navegador: el **idioma de la
+interfaz**, el **aspecto del tablero**, el interruptor de **Notificaciones** —el navegador le
+avisará cuando sea su turno, cuando alguien se siente, cuando alguien le invite a una partida,
+cuando empiece una partida y cuando caiga un reloj— y **Cuenta**: iniciar sesión, registrarse,
+recuperar la contraseña y su foto.
 
 📖 **[Reglas](Reglas)** — colores, multiplicadores, bingo, cambios y final de la partida.
 
@@ -271,8 +277,8 @@ partida usted mismo.
 
 ## Tu foto
 
-Una foto pertenece a una **cuenta**; un invitado no tiene. Está en la página de inicio, en la sección
-**Cuenta**.
+Una foto pertenece a una **cuenta**; un invitado no tiene. Está detrás del **engranaje** de la
+esquina superior derecha, en la pantalla **Cuenta**.
 
 **Añadir foto** abre sus imágenes. Sobre la que elija aparece un círculo, centrado, y usted lo mueve
 y lo hace más pequeño: con un dedo, con el ratón, o con las flechas y el deslizador **Tamaño**. El
