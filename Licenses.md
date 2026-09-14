@@ -2,8 +2,8 @@
 
 *One page, in English, for all four languages. Licence terms translated four times are four texts
 that can disagree, and none of the four word-list licences is mine to reword. The full texts are
-`LICENSE` and `NOTICE` in the source repository, and those govern — this is a summary that
-discharges the attribution the licences require.*
+`LICENSE` and `NOTICE` in the source repository — which is private — and those govern; this is a
+summary that discharges the attribution the licences require.*
 
 ## The word lists
 
@@ -91,8 +91,14 @@ purpose and the cost — older data — is accepted.
 
 **This is not an open-source licence**, and its own text says so first: conditions 1–3 are BSD
 3-Clause verbatim, but two further conditions restrict **commercial use** and **automated access**,
-which places it outside the OSI definition. The source is published so the game's fairness can be
-inspected — there is a randomness verifier — not so it can be resold.
+which places it outside the OSI definition.
+
+⚠️ **The source is not published.** The code is in a private repository, and this is the licence it
+carries there: it is written so that, if the source is ever opened, it is opened so the game's
+fairness can be inspected and not so the game can be resold. **Checking a deal does not wait on
+that** — the commitment on the table card and the check on the result screen work today and need no
+source at all. [How the tiles are drawn](Randomness) sets out the whole mechanism, and says where
+that check stops.
 
 For a player, in practice:
 
