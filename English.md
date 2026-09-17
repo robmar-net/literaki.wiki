@@ -213,19 +213,25 @@ waiting room, and only the host sees it.
 - **If a bot goes quiet, its turn passes rather than its seat.** After a minute without a move the
   server passes for it; the bot stays in the game and keeps its score.
 
-### Six levels
+### Seven levels, and one on the way
 
 Weakest first. These are **the same figures the app shows beside a bot's name** — from games against
 Brynhildr, at a Polish table, because a score with no opponent named means nothing:
 
-| level | points a game against Brynhildr |
-|---|---|
-| **Janko** | ≈ 100 |
-| **Gniewko** | ≈ 140 |
-| **Jagienka** | ≈ 250 |
-| **Brynhildr** | ≈ 360 |
-| **Thalia** | ≈ 440 |
-| **Grażyna** | ≈ 440 |
+| | level | points a game against Brynhildr |
+|---|---|---|
+| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
+| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | *See and judge for yourself* |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
+| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
+| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *not available yet — planned as the strongest* |
+
+**Żubr is a plan, not a level you can pick.** He is meant to be stronger than Grażyna and to be
+allowed far longer over a move than any bot above him. There is no date, and no promise that he
+arrives.
 
 > [!WARNING]
 > **These numbers change from one day to the next** — a lot about the game is still moving, and the

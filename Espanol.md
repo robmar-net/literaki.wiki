@@ -214,20 +214,26 @@ jugada*, y **?** abre la *chuleta de atajos*. Una jugada entera se puede hacer s
 - **Si un bot se queda callado, se pierde su turno y no su asiento.** Tras un minuto sin jugada el
   servidor pasa por él; el bot sigue en la partida y conserva sus puntos.
 
-### Seis niveles
+### Siete niveles, y uno en camino
 
 De más flojo a más fuerte. Son **las mismas cifras que la aplicación muestra junto al nombre del
 bot**: de partidas contra Brynhildr, en una mesa en polaco, porque una puntuación sin rival nombrado
 no dice nada:
 
-| nivel | puntos por partida contra Brynhildr |
-|---|---|
-| **Janko** | ≈ 100 |
-| **Gniewko** | ≈ 140 |
-| **Jagienka** | ≈ 250 |
-| **Brynhildr** | ≈ 360 |
-| **Thalia** | ≈ 440 |
-| **Grażyna** | ≈ 440 |
+| | nivel | puntos por partida contra Brynhildr |
+|---|---|---|
+| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
+| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | *Míralo y decide por tu cuenta* |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
+| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
+| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *aún no disponible — previsto como el más fuerte* |
+
+**Żubr es un plan, no un nivel que se pueda elegir.** Está pensado para ser más fuerte que Grażyna
+y para disponer de mucho más tiempo por jugada que cualquier bot de arriba. No hay fecha ni
+promesa de que llegue.
 
 > [!WARNING]
 > **Estas cifras cambian de un día para otro**: en el juego se mueve mucho todavía y la tabla de
