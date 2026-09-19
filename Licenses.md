@@ -113,9 +113,12 @@ Literaki is preparing an optional weather context for bot chat. When it is avail
 will request forecast data for fixed Warsaw coordinates from MET Norway's Locationforecast API. It
 will not request, infer or store a player's location.
 
-- **Source and attribution:** Data from [MET Norway](https://api.met.no/doc/TermsOfService).
+- **Source and attribution:** Data from
+  <a href="https://api.met.no/doc/TermsOfService" target="_blank"
+  rel="noopener noreferrer">MET Norway</a>.
 - **Forecast API:**
-  [MET Norway Locationforecast documentation](https://api.met.no/weatherapi/locationforecast/2.0/documentation).
+  <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" target="_blank"
+  rel="noopener noreferrer">MET Norway Locationforecast documentation</a>.
 - Forecast data may be stale or unavailable. In that case, bots must not invent weather conditions.
 
 ## The name
