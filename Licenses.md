@@ -107,6 +107,17 @@ For a player, in practice:
 - **No bots.** Automated or unattended play, move solvers, bulk querying, scraping and rate-limit
   circumvention are not permitted against a server run by the copyright holder.
 
+## Optional weather context for bot chat (planned)
+
+Literaki is preparing an optional weather context for bot chat. When it is available, the backend
+will request forecast data for fixed Warsaw coordinates from MET Norway's Locationforecast API. It
+will not request, infer or store a player's location.
+
+- **Source and attribution:** Data from [MET Norway](https://api.met.no/doc/TermsOfService).
+- **Forecast API:**
+  [MET Norway Locationforecast documentation](https://api.met.no/weatherapi/locationforecast/2.0/documentation).
+- Forecast data may be stale or unavailable. In that case, bots must not invent weather conditions.
+
 ## The name
 
 **"Literaki"** is a word game created in 2002 by **Marek Futrega** for kurnik.pl, where its
