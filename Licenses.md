@@ -12,7 +12,7 @@ licence, none of them covered by the licence of the game.
 
 ### polski — SJP.pl
 
-- **Source:** <https://sjp.pl/slownik/growy/>, list version `20260820`, 3 240 471 entries
+- **Source:** <https://sjp.pl/sl/growy/>, list version `20260820`, 3 240 471 entries
 - **Licence:** offered as GPL 2 **or**, at the recipient's option, **Creative Commons Attribution
   4.0 International** — <https://creativecommons.org/licenses/by/4.0/>. This project relies on CC BY 4.0.
 - **Attribution:** *"Słownik języka polskiego"* word list, © sjp.pl contributors, licensed under
@@ -107,7 +107,7 @@ For a player, in practice:
 - **No bots.** Automated or unattended play, move solvers, bulk querying, scraping and rate-limit
   circumvention are not permitted against a server run by the copyright holder.
 
-## Optional weather context for bot chat (planned)
+## Optional weather context for bot chat
 
 Literaki is preparing an optional weather context for bot chat. When it is available, the backend
 will request forecast data for fixed Warsaw coordinates from MET Norway's Locationforecast API. It
@@ -120,6 +120,6 @@ will not request, infer or store a player's location.
 
 ## The name
 
-**"Literaki"** is a word game created in 2002 by **Marek Futrega** for kurnik.pl, where its
+**"Literaki"** is a word game created in 2002 by **Marek Futręga** for kurnik.pl, where its
 originator describes it as belonging to the public domain. This project makes **no trademark claim**
 to the name and is **not affiliated** with kurnik.pl or with any other operator of a game by that name.
