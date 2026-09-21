@@ -222,11 +222,10 @@ przeciw Brynhildr, po polsku, bo wynik bez podanego przeciwnika nic nie znaczy:
 | <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
-| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *jeszcze niedostępny — planowany jako najmocniejszy* |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *Najmocniejsza, cały czas rozwijana* |
 
-**Żubr to plan, a nie poziom, który da się wybrać.** Ma być silniejszy od Grażyny i ma dostać nad
-ruchem znacznie więcej czasu niż którykolwiek bot wyżej. Nie ma daty ani obietnicy, że w ogóle się
-pojawi.
+**Żubr to plan, a nie poziom, który da się wybrać.** Ma być silniejsza od Grażyny i ma dostać nad
+ruchem znacznie więcej czasu niż którykolwiek bot wyżej. 
 
 > [!WARNING]
 > **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
