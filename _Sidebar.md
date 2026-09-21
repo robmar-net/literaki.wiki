@@ -2,6 +2,17 @@
 
 ---
 
+**Plany najbliższych prac**
+[Roadmap](Roadmap)
+
+**Inne**
+
+Wersja Android (prawie gotowa pierwsza wersja)
+
+Wersja iOS (nie rozpoczęta)
+
+---
+
 **Polski**
 [Start](Home) · [Zasady](Zasady) · [Losowanie](Losowanie) · [Kontakt](Kontakt)
 
