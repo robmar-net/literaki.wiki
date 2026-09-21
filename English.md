@@ -227,11 +227,10 @@ Brynhildr, at a Polish table, because a score with no opponent named means nothi
 | <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
-| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *not available yet — planned as the strongest* |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *planned as the strongest* |
 
-**Żubr is a plan, not a level you can pick.** He is meant to be stronger than Grażyna and to be
-allowed far longer over a move than any bot above him. There is no date, and no promise that he
-arrives.
+**Żubr is a plan, not a level you can pick.** She is meant to be stronger than Grażyna and to be
+allowed far longer over a move than any bot above her.
 
 > [!WARNING]
 > **These numbers change from one day to the next** — a lot about the game is still moving, and the
