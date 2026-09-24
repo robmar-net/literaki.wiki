@@ -18,8 +18,7 @@ licence, none of them covered by the licence of the game.
 - **Attribution:** *"Słownik języka polskiego"* word list, © sjp.pl contributors, licensed under
   CC BY 4.0.
 - **Used exactly as published.** No entry added, removed or rewritten.
-- ⚠️ **The word *meanings* the game shows are a different text under different terms** — not
-  this list, and not CC BY 4.0. See below.
+- ⚠️ **The word *meanings* the game shows are not this list and not CC BY 4.0** — see below.
 
 ### english — ENABLE1
 
@@ -87,35 +86,12 @@ to the list it came from.
 NonCommercial term would attach to every future use of this game, so the older list was chosen on
 purpose and the cost — older data — is accepted.
 
-## The word meanings — shown by permission, not by licence
+## The word meanings from sjp.pl
 
-The game also shows **what a Polish word means**: at a table played with the Polish tiles, hold a
-tile on the board and its word's entry is read from <https://sjp.pl>. 🔴 **That text is not the word
-list above, and no licence covers it.** The list is offered under GPL 2 or CC BY 4.0; the
-explanations on sjp.pl carry no licence anywhere on the site — they were written by the site's
-contributors and remain theirs.
-
-- **Polish only, because sjp.pl is a dictionary of one language.** Meanings are offered at Polish
-  tables and nowhere else; at an English, Spanish or Ukrainian table no held tile asks. What is
-  translated is the *interface*, not the dictionary.
-- **Shown with permission.** The **SJP.PL team** gave it by e-mail on **2026-09-23**, in answer to
-  a written request. The app says so on the screen that shows a meaning, in whichever of its six
-  interface languages the player is reading: *"The meanings come from the sjp.pl dictionary and
-  are shown with the permission of the SJP.PL team."*
-- **Attribution is the link, and only the link.** At the team's own request the credit is
-  *"źródło: sjp.pl/SŁOWO"* — **no contributor name and no date**. Every such link points at the
-  entry it quotes and opens in a new tab.
-- **Nothing is redistributed.** No dump, no mirror, no copy on this project's volume. One page is
-  fetched when one player holds one tile; the answer is kept **in memory for a week**, so a second
-  look the same evening costs sjp.pl nothing, and a restart forgets all of it.
-- **Nothing is reworded.** What the entry says is shown as the entry says it, under its address.
-- **The words asked for are wider than the playing list.** A word that list does not hold can
-  still have its meaning shown — drawn in red, with a note that it cannot be played. So the
-  addresses this game asks of sjp.pl are **not** a subset of the 3 240 471 entries described above.
-- ⚠️ **What is not in hand, said rather than implied: nothing about a rate or a volume.** No limit
-  was granted and none was promised. Every bound on the fetching is **this project's own restraint,
-  not the site's** — signed-in players only, a per-IP limit, two requests in flight at a time, one
-  to fifteen lower-case letters, and the week's cache above.
+The Polish explanations the game shows for a held tile are **not part of the CC BY 4.0 word list**
+and carry no licence of their own: they belong to sjp.pl's contributors, are shown with the
+permission of the **SJP.PL team** (2026-09-23), are never copied or redistributed, and are credited
+exactly as the team asked — by the link *sjp.pl/SŁOWO* alone, with no author and no date.
 
 ## The game
 
