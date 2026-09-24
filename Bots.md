@@ -15,13 +15,16 @@ they decide.
 | level | how it chooses a move |
 |---|---|
 | **Janko** | Sees every move and **will not play one worth more than 6 points**. Refusal, not blindness. When nothing is cheap enough it passes — 7.4 % of its turns. |
-| **Gniewko** | The same ceiling at 9 points, plus one move of lookahead. |
+| **Gniewko** | The same, with the ceiling at 9 points. |
 | **Jagienka** | **Misses moves.** Finds about a fifth of ordinary ones, a sixth of those laid alongside existing tiles, and less of a word with every letter past the second. |
 | **Bà Triệu** | Draws one of the six other engines anew **before every move**. |
-| **Brynhildr** | Finds about half the ordinary moves. She is the yardstick — every published figure is measured against her. |
-| **Thalia** | Grażyna's play with one concession: inside a narrow window she takes the first move that **opens two word premiums**, deliberately, and pays a few points a game for it. |
-| **Grażyna** | The best move by score plus the value of the tiles she keeps, with one move of lookahead. Nothing random. |
-| **Żubr** | The strongest, and the only one that searches. Below. |
+| **Brynhildr** | Finds about half the ordinary moves. She is the yardstick — every figure on the start page is measured against her. |
+| **Thalia** | Grażyna's evaluation **without the lookahead**, and one concession: inside a narrow window she takes the first move that **opens two word premiums**, deliberately, and pays a few points a game for it. |
+| **Grażyna** | The best move by score plus the value of the tiles she keeps. She never misses one. |
+| **Żubr** | The strongest: the only one that plays each candidate out over many sampled positions and solves the endgame exactly. Below. |
+
+**Four of them look one move ahead** over the moves they noticed — Gniewko, Jagienka, Brynhildr and
+Grażyna. Janko is left out on cost, Thalia on purpose, and Żubr searches differently.
 
 A weaker level is not always a blinder one: Janko and Gniewko see everything Grażyna sees and
 decline it, while Jagienka and Brynhildr genuinely overlook moves. Both make a weaker opponent, and
@@ -32,10 +35,10 @@ they feel completely different across the board.
 The strongest level and the one still being developed. The app shows her no figure on purpose —
 *see and judge for yourself*. Which module decides depends on how many tiles are left in the bag:
 
-- **Bag open.** She takes the most promising candidate moves and plays each out in sampled
-  "worlds" — guesses of your rack and of the bag, consistent with everything she has not seen —
-  then plays the move that does best on average. Frozen: 7 candidates, a 60-decipoint margin,
-  21 worlds.
+- **Bag open.** She takes the promising moves — the top seven, anything within six points of the
+  best, and every move that opens a word premium or keeps a rack ready for a bingo — and plays
+  each out in 21 sampled "worlds": guesses of your rack and of the bag, consistent with
+  everything she has not seen. Then she plays the move that did best on average.
 - **One to seven tiles left.** A separate small-bag module: who empties the bag and who draws next
   change the position.
 - **Bag empty.** An exact search to the end of the game, up to a node budget, which records
@@ -43,7 +46,7 @@ The strongest level and the one still being developed. The app shows her no figu
 - **Throughout.** The worth of the tiles kept on the rack comes from a table fitted over tens of
   thousands of bot games, per language.
 
-Measured in the laboratory — Polish table, bots against bots, 300 paired games each:
+Measured in the laboratory — Polish table, bots against bots, 300 pairs (600 games) each:
 
 | | points a game |
 |---|---|
@@ -53,8 +56,9 @@ Measured in the laboratory — Polish table, bots against bots, 300 paired games
 
 v1 costs about **8.6×** the computation of v0, a price accepted deliberately. So: stronger than
 Grażyna by a small, confirmed margin, and **neither unbeatable nor optimal** — a tournament result
-is not a proof of good play. She is also the slowest level, about 2.4 s over a move and sometimes
-past 20 s, and no move of hers has yet had to be passed for her.
+is not a proof of optimal play. She is also the slowest level: in the laboratory her midgame
+search took 2.4 s on average and 24.6 s at its slowest, well inside the minute after which the
+server passes for a bot. What you wait at the table is that plus the table's own pace.
 
 By temperament she is a friendly, fearless soldier, and she talks that way in the bot chat.
 
@@ -62,13 +66,14 @@ By temperament she is a friendly, fearless soldier, and she talks that way in th
 
 - **Paired games.** The same deals are played twice with the seats swapped, so the luck of the draw
   cancels and the first-move advantage — about 1.8 points — is not read as strength.
-- **Everything pinned.** Each run fixes the dictionary, the letter pack, the leave table and the
-  code version by hash. The same manifest replays the same games.
+- **Everything pinned.** Each laboratory run fixes the dictionary, the letter pack and the leave
+  table by hash and records the commit it ran on. The same manifest replays the same games.
 - **A control before any measurement.** The instrument must first reproduce a known result —
   Brynhildr against Brynhildr, 359.4 points a game in Polish. If it cannot, nothing it says is
   published: a reading from an instrument that reproduces nothing known is a number, not a
   measurement.
-- **Uncertainty is always reported** — a standard error and a 95 % interval, never a bare average.
+- **Uncertainty is reported** — every laboratory reading carries its standard error and a 95 %
+  interval. The figures on the cards are those readings, rounded.
 - **The rules are fixed before the run**: how many games, when to stop, what counts as better. When
   a result passes on strength and fails on cost, that call is made openly rather than quietly.
 - **6000 games per pair** for the ladder, every level against the common opponent.
@@ -85,8 +90,9 @@ Open work, one line each:
 - **Count wins, not points.** Winning is the goal; the margin is only a proxy for it.
 - **Play for the result.** Well ahead, play safe; far behind, take risks. Today every module
   maximises the point margin whatever the score.
-- **Solve the endgame exactly more often.** About 61 % of empty-bag turns are solved exactly at
-  today's node budget.
+- **Solve the endgame exactly more often.** Today about half of the empty-bag turns end in an
+  exact answer — 52 % at the ordinary node budget, 61 % when the table's pace affords her a
+  longer one.
 - **Treat the small bag properly.** With one to seven tiles left, consider every possible draw
   instead of assuming a naive opponent.
 - **Read the opponent's rack from their play** instead of treating every unseen tile as equally
