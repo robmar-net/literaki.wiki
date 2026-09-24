@@ -2,7 +2,7 @@
 
 ---
 
-**Plany najbliższych prac**
+**Co nowego i co planujemy**
 
 [Roadmap](Roadmap)
 

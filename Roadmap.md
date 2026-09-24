@@ -1,41 +1,62 @@
 # Roadmap
 
-Poniżej znajdują się funkcje planowane do dodania do Literaków. Kolejność i szczegóły mogą się jeszcze zmienić.
-
-## 🔁 Jeszcze jedna partia w tym samym składzie
-
-Po zakończeniu gry gospodarz będzie mógł od razu zaproponować kolejną partię.
-
-Nowy stolik zachowa ustawienia poprzedniej gry, w tym m.in. liczbę miejsc, język, słownik, zegar i sposób sprawdzania słów.
-
-Jeżeli przy stole grały boty, pojawią się również przy nowym stole. Gospodarz od razu zajmie swoje miejsce, a pozostali gracze otrzymają zaproszenia i sami zdecydują, czy chcą dołączyć.
-
-Funkcja będzie działać zarówno dla gry dwóch osób, jak i dla większych stolików z dowolną kombinacją graczy, botów i wolnych miejsc.
+Co jest już w grze, co dopracowujemy i co planujemy. Kolejność i szczegóły mogą się jeszcze zmienić.
 
 ---
 
-## 🎮 Zaproś konkretnego gracza do gry
+## 🆕 Co doszło ostatnio
 
-Na karcie gracza pojawi się przycisk **„Zaproś do gry”**.
+Rzeczy, które są już na [literaki.fly.dev](https://literaki.fly.dev) i można ich używać dzisiaj:
 
-Pozwoli on szybko utworzyć dwuosobowy stolik i wysłać zaproszenie wybranej osobie bez przechodzenia przez pełny formularz tworzenia stołu.
+- **Żubr — ósmy poziom bota.** Najmocniejszy i wciąż rozwijany. [Jak grają boty](Bots) opisuje, czym różni się od pozostałych *(po angielsku)*.
+- **Objaśnienia słów.** Przytrzymaj literę na planszy przy polskim stoliku, a zobaczysz, co znaczy jej słowo — ze słownika sjp.pl, za zgodą Zespołu SJP.PL.
+- **Rozmowa z botami** — w testach, dla zapisanych kont, włączana świadomie dla konkretnego stołu.
+- Trzy pozycje z tej roadmapy, opisane niżej.
 
-Przed wysłaniem wyzwania będzie można wybrać:
+---
+
+## ✅ 🔁 Jeszcze jedna partia w tym samym składzie
+
+**Już działa.**
+
+Po zakończeniu gry gospodarz może od razu zaproponować kolejną partię.
+
+Nowy stolik zachowuje ustawienia poprzedniej gry, w tym m.in. liczbę miejsc, język, słownik, zegar i sposób sprawdzania słów.
+
+Jeżeli przy stole grały boty, pojawiają się również przy nowym stole. Gospodarz od razu zajmuje swoje miejsce, a pozostali gracze dostają zaproszenia i sami decydują, czy chcą dołączyć.
+
+Działa zarówno dla gry dwóch osób, jak i dla większych stolików z dowolną kombinacją graczy, botów i wolnych miejsc.
+
+> **Jeszcze dopracujemy:** osoby, które zostały w starym pokoju, nie dowiadują się na miejscu, że gospodarz założył nowy stolik — zaproszenie znajdą w swoich stolikach.
+
+---
+
+## ✅ 🎮 Zaproś konkretnego gracza do gry
+
+**Już działa.**
+
+Na karcie gracza jest przycisk **„Zaproś do gry”**.
+
+Pozwala szybko utworzyć dwuosobowy stolik i wysłać zaproszenie wybranej osobie bez przechodzenia przez pełny formularz tworzenia stołu.
+
+Przed wysłaniem wyzwania wybierasz:
 
 - język gry,
 - kto może oglądać partię,
 - wariant czasowy.
 
-Stół będzie automatycznie prywatny i przeznaczony tylko dla obu graczy.
+Stół jest automatycznie prywatny i przeznaczony tylko dla obu graczy.
 
 ### Preferencje zaproszeń
 
-Każdy gracz będzie mógł w swoich ustawieniach określić, **jakie zaproszenia chce otrzymywać**.
+**Już działa.**
 
-Osobno będzie można zaznaczyć:
+Każdy gracz określa w swoich ustawieniach, **jakie zaproszenia chce otrzymywać** — punkt **„Jakie zaproszenia do gry akceptuję”**.
+
+Osobno zaznacza się:
 
 - akceptowane języki gry,
-- czy dopuszczalne są partie oglądane przez wszystkich lub tylko przez graczy,
+- czy dopuszczalne są partie oglądane przez wszystkich, czy tylko przez graczy,
 - akceptowane warianty czasu:
   - szybka,
   - godzinna,
@@ -43,24 +64,23 @@ Osobno będzie można zaznaczyć:
   - bez zegara,
   - własna.
 
-Można będzie zaznaczyć kilka możliwości jednocześnie.
+Można zaznaczyć kilka możliwości jednocześnie.
 
-Informacja o akceptowanych rodzajach gier będzie widoczna na karcie gracza obok przycisku **„Zaproś do gry”**, dzięki czemu przed wysłaniem zaproszenia będzie wiadomo, jakie warianty odpowiadają drugiej osobie.
+Informacja o akceptowanych rodzajach gier jest widoczna na karcie gracza obok przycisku **„Zaproś do gry”**, więc przed wysłaniem zaproszenia wiadomo, jakie warianty odpowiadają drugiej osobie.
 
-Przy tworzeniu wyzwania będzie można wybrać tylko spośród opcji zaakceptowanych przez zapraszanego gracza.
+Przy tworzeniu wyzwania da się wybrać tylko spośród opcji zaakceptowanych przez zapraszanego gracza.
 
-Jeżeli ktoś nie chce w danym momencie otrzymywać żadnych wyzwań, będzie mógł wyłączyć wszystkie możliwości.
+Kto w danym momencie nie chce dostawać żadnych wyzwań, wyłącza wszystkie możliwości.
 
 ---
 
-## ⚙️ Lepsze zapamiętywanie ustawień „Nowego stolika”
+## ✅ ⚙️ Lepsze zapamiętywanie ustawień „Nowego stolika”
 
-Uporządkujemy sposób zapamiętywania ustawień używanych podczas tworzenia gry.
+**Już działa.**
 
-Po utworzeniu stolika Literaki będą pamiętać m.in.:
+Po utworzeniu stolika Literaki pamiętają:
 
 - język gry,
-- ostatnio używany słownik dla danego języka,
 - liczbę miejsc,
 - zasady dołączania do stołu,
 - możliwość oglądania partii,
@@ -68,19 +88,25 @@ Po utworzeniu stolika Literaki będą pamiętać m.in.:
 - ustawienia własnego zegara,
 - sposób sprawdzania słów.
 
-Dzięki temu kolejne tworzenie stołu powinno wymagać znacznie mniej klikania.
+Dzięki temu kolejne tworzenie stołu wymaga znacznie mniej klikania.
 
-Zapamiętane ustawienia będą powiązane z kontem, a nie tylko z jedną przeglądarką.
+Zapamiętane ustawienia są powiązane z kontem, a nie z jedną przeglądarką — wracają na każdym urządzeniu, na którym się zalogujesz. Gość ma tę pamięć tylko na swoim urządzeniu.
+
+> **Słownik:** każdy język gry ma dziś dokładnie jeden słownik, więc nie ma z czego wybierać ani czego zapamiętywać — wybór języka od razu daje jego słownik. Pamięć słownika dla danego języka zrobimy w dniu, w którym jakiś język dostanie drugi.
 
 ### Rozmowa z botami pozostaje świadomym wyborem
 
-Ustawienie **„Boty rozmawiają”** nie będzie automatycznie zapamiętywane.
+**Już działa.**
 
-Nowy stolik będzie zawsze zaczynał z ustawieniem **„Boty milczą”**, a rozmowę z botami będzie trzeba świadomie włączyć dla konkretnego stołu.
+Ustawienie **„Boty rozmawiają”** nie jest zapamiętywane.
+
+Nowy stolik zawsze zaczyna z ustawieniem **„Boty milczą”**, a rozmowę z botami trzeba świadomie włączyć dla konkretnego stołu.
 
 ---
 
-## 🌍 Nowe języki interfejsu
+## 🔜 🌍 Nowe języki interfejsu
+
+**W planach.**
 
 Planowane jest dodanie kolejnych wersji językowych interfejsu:
 
@@ -89,12 +115,20 @@ Planowane jest dodanie kolejnych wersji językowych interfejsu:
 - 🇻🇳 wietnamskiej,
 - 🇮🇹 włoskiej.
 
-Dotyczy to języka interfejsu — menu, przycisków, ustawień, komunikatów i dialogów.
+Dotyczy to języka interfejsu — menu, przycisków, ustawień, komunikatów i dialogów. Dziś interfejs jest w sześciu językach: polskim, angielskim, hiszpańskim, ukraińskim, niemieckim i francuskim.
 
 Nie oznacza to automatycznego dodania nowych języków samej rozgrywki ani nowych słowników do gry.
 
 ---
 
+## 🔬 W toku
+
+- **Pomiar siły botów w każdym języku.** Wszystkie liczby przy botach pochodzą dziś z polskiego stolika; trwa pomiar każdego poziomu osobno dla polskiego, angielskiego, hiszpańskiego i ukraińskiego.
+- **Rozwój Żubra.** Kierunki są wypisane na stronie [Jak grają boty](Bots).
+- **Wersja na Androida.** Pierwsza wersja jest prawie gotowa.
+
+---
+
 ## 🛠️ Roadmapa jest orientacyjna
 
-Literaki są aktywnie rozwijane. Powyższe funkcje są planowane, ale ich szczegóły mogą się zmieniać w trakcie implementacji i testów.
+Literaki są aktywnie rozwijane. Funkcje oznaczone jako planowane mogą się jeszcze zmienić w trakcie implementacji i testów.
