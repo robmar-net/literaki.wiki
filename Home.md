@@ -208,7 +208,7 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 - **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
   pasuje za niego; bot zostaje w grze i zachowuje punkty.
 
-### Siedem poziomów i jeszcze jeden w drodze
+### Osiem poziomów
 
 Od najsłabszego. To są **te same liczby, które aplikacja pokazuje przy nazwie bota** — z partii
 przeciw Brynhildr, po polsku, bo wynik bez podanego przeciwnika nic nie znaczy:
@@ -224,8 +224,9 @@ przeciw Brynhildr, po polsku, bo wynik bez podanego przeciwnika nic nie znaczy:
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
 | <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *Najmocniejsza, cały czas rozwijana* |
 
-**Żubr to plan, a nie poziom, który da się wybrać.** Ma być silniejsza od Grażyny i ma dostać nad
-ruchem znacznie więcej czasu niż którykolwiek bot wyżej. 
+**Żubr to ósmy poziom i można ją wybrać.** Jest najmocniejsza i wciąż rozwijana; nad ruchem myśli
+sekundy, a aplikacja celowo nie podaje przy niej liczby. Jak podejmuje decyzje —
+[How the bots play](Bots) *(po angielsku)*.
 
 > [!WARNING]
 > **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być

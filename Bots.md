@@ -1,0 +1,107 @@
+# How the bots play
+
+*This page is in English only. The start pages carry the short version in all four languages.*
+
+Every bot sees exactly what you see: its own rack, the board, the history, and how many tiles are
+still unseen. It never sees your rack or the order of the bag — a leak would be a defect, and the
+code is guarded against one.
+
+The eight levels and their figures are on the [start page](English#bots); each bot also carries its
+current figure beside its name in the waiting room, and **that is the source**. This page is how
+they decide.
+
+## What actually separates the levels
+
+| level | how it chooses a move |
+|---|---|
+| **Janko** | Sees every move and **will not play one worth more than 6 points**. Refusal, not blindness. When nothing is cheap enough it passes — 7.4 % of its turns. |
+| **Gniewko** | The same ceiling at 9 points, plus one move of lookahead. |
+| **Jagienka** | **Misses moves.** Finds about a fifth of ordinary ones, a sixth of those laid alongside existing tiles, and less of a word with every letter past the second. |
+| **Bà Triệu** | Draws one of the six other engines anew **before every move**. |
+| **Brynhildr** | Finds about half the ordinary moves. She is the yardstick — every published figure is measured against her. |
+| **Thalia** | Grażyna's play with one concession: inside a narrow window she takes the first move that **opens two word premiums**, deliberately, and pays a few points a game for it. |
+| **Grażyna** | The best move by score plus the value of the tiles she keeps, with one move of lookahead. Nothing random. |
+| **Żubr** | The strongest, and the only one that searches. Below. |
+
+A weaker level is not always a blinder one: Janko and Gniewko see everything Grażyna sees and
+decline it, while Jagienka and Brynhildr genuinely overlook moves. Both make a weaker opponent, and
+they feel completely different across the board.
+
+## Żubr
+
+The strongest level and the one still being developed. The app shows her no figure on purpose —
+*see and judge for yourself*. Which module decides depends on how many tiles are left in the bag:
+
+- **Bag open.** She takes the most promising candidate moves and plays each out in sampled
+  "worlds" — guesses of your rack and of the bag, consistent with everything she has not seen —
+  then plays the move that does best on average. Frozen: 7 candidates, a 60-decipoint margin,
+  21 worlds.
+- **One to seven tiles left.** A separate small-bag module: who empties the bag and who draws next
+  change the position.
+- **Bag empty.** An exact search to the end of the game, up to a node budget, which records
+  honestly whether the answer was exact or cut short.
+- **Throughout.** The worth of the tiles kept on the rack comes from a table fitted over tens of
+  thousands of bot games, per language.
+
+Measured in the laboratory — Polish table, bots against bots, 300 paired games each:
+
+| | points a game |
+|---|---|
+| v0 against Grażyna | **+6.56**, 95 % CI [+5.34, +7.78] |
+| v1, in production, against Grażyna | **+11.0**, 95 % CI [+3.92, +18.08] |
+| v1 against v0 | +4.4, [−1.7, +10.6] — **not established** |
+
+v1 costs about **8.6×** the computation of v0, a price accepted deliberately. So: stronger than
+Grażyna by a small, confirmed margin, and **neither unbeatable nor optimal** — a tournament result
+is not a proof of good play. She is also the slowest level, about 2.4 s over a move and sometimes
+past 20 s, and no move of hers has yet had to be passed for her.
+
+By temperament she is a friendly, fearless soldier, and she talks that way in the bot chat.
+
+## How the figures are measured
+
+- **Paired games.** The same deals are played twice with the seats swapped, so the luck of the draw
+  cancels and the first-move advantage — about 1.8 points — is not read as strength.
+- **Everything pinned.** Each run fixes the dictionary, the letter pack, the leave table and the
+  code version by hash. The same manifest replays the same games.
+- **A control before any measurement.** The instrument must first reproduce a known result —
+  Brynhildr against Brynhildr, 359.4 points a game in Polish. If it cannot, nothing it says is
+  published: a reading from an instrument that reproduces nothing known is a number, not a
+  measurement.
+- **Uncertainty is always reported** — a standard error and a 95 % interval, never a bare average.
+- **The rules are fixed before the run**: how many games, when to stop, what counts as better. When
+  a result passes on strength and fails on cost, that call is made openly rather than quietly.
+- **6000 games per pair** for the ladder, every level against the common opponent.
+
+> [!WARNING]
+> Two limits, stated rather than implied. These are **bots against bots — nobody has measured a bot
+> against a person**, and a player's score sits somewhere between the rows. And every figure here
+> comes from a **Polish** table; the other three languages have not been measured yet.
+
+## Where Żubr goes next
+
+Open work, one line each:
+
+- **Count wins, not points.** Winning is the goal; the margin is only a proxy for it.
+- **Play for the result.** Well ahead, play safe; far behind, take risks. Today every module
+  maximises the point margin whatever the score.
+- **Solve the endgame exactly more often.** About 61 % of empty-bag turns are solved exactly at
+  today's node budget.
+- **Treat the small bag properly.** With one to seven tiles left, consider every possible draw
+  instead of assuming a naive opponent.
+- **Read the opponent's rack from their play** instead of treating every unseen tile as equally
+  likely. A cheap hook while a long lane stands open says something.
+- **Find which part of v1 earns the gain**, and the cheapest version that keeps it.
+- **A leave table fitted from Żubr's own games**, rather than borrowed from Grażyna's.
+- **A different search for hidden information** — information-set Monte-Carlo tree search instead
+  of sampled worlds.
+- **More varied opponents**, with one held back for confirmation.
+- **Every language.** The code is language-agnostic, but all of this was tuned on Polish.
+
+The methods come from the public literature on machine play: Sheppard 2002 on rack evaluation,
+simulation and endgame play; Richards and Amir, IJCAI 2007, on inferring an opponent's rack;
+Cowling, Powley and Whitehouse, IEEE TCIAIG 2012, on information-set Monte-Carlo tree search;
+Zinkevich and others, NeurIPS 2007, on regret minimisation; Appel and Jacobson, CACM 1988, and
+Gordon, 1994, on generating moves from a dictionary automaton. **The implementation here is our
+own — no code and no data is copied.** Figures published for other games do not carry over to
+Literaki, which is why everything is measured again here.

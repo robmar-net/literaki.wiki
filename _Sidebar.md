@@ -26,9 +26,8 @@ Wersja iOS (nie rozpoczęta)
 **Українська**
 [Початок](Ukrainska) · [Правила](Pravyla) · [Випадковість](Vypadkovist) · [Контакти](Kontakty)
 
-*Français · Deutsch → English*
-
 ---
 
+🤖 [How the bots play](Bots)
 📄 [Licences](Licenses)
 🐛 [Issues](https://github.com/robmar-net/literaki/issues/new/choose)

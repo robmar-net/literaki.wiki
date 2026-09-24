@@ -214,7 +214,7 @@ jugada*, y **?** abre la *chuleta de atajos*. Una jugada entera se puede hacer s
 - **Si un bot se queda callado, se pierde su turno y no su asiento.** Tras un minuto sin jugada el
   servidor pasa por él; el bot sigue en la partida y conserva sus puntos.
 
-### Siete niveles, y uno en camino
+### Ocho niveles
 
 De más flojo a más fuerte. Son **las mismas cifras que la aplicación muestra junto al nombre del
 bot**: de partidas contra Brynhildr, en una mesa en polaco, porque una puntuación sin rival nombrado
@@ -229,11 +229,11 @@ no dice nada:
 | <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
-| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *aún no disponible — previsto como el más fuerte* |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *Míralo y decide por tu cuenta* |
 
-**Żubr es un plan, no un nivel que se pueda elegir.** Está pensado para ser más fuerte que Grażyna
-y para disponer de mucho más tiempo por jugada que cualquier bot de arriba. No hay fecha ni
-promesa de que llegue.
+**Żubr es el octavo nivel y ya se puede elegir.** Es el más fuerte y sigue en desarrollo; piensa
+segundos en vez de un instante, y la aplicación no le pone cifra a propósito. Cómo decide:
+[How the bots play](Bots) *(en inglés)*.
 
 > [!WARNING]
 > **Estas cifras cambian de un día para otro**: en el juego se mueve mucho todavía y la tabla de
