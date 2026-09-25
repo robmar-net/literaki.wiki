@@ -22,9 +22,13 @@ clock, four playable languages. **No account needed.**
      polski, english, español and українська today.
    - **Dictionary** — not a choice. *Chosen with the language — each has exactly one.*
    - **Seats** — two, three or four.
-   - **Clock** — *Fast*, *One hour*, *Correspondence*, *No clock* or *Custom*, in that order, and
-     each with its budget written beside it. *A budget for the whole game, per player, and the
+   - **Clock** — *Fast*, *One hour*, *Correspondence*, *Three-day*, *Week-long*, *No clock* or
+     *Custom*, in that order, and each with its budget written beside it. *A budget for the whole game, per player, and the
      increment each move adds.*
+     *Three-day* and *Week-long* give each player 3 or 7 days for the whole game, but a move is due
+     at least once every 48 hours: miss it and you lose on time, exactly as when a budget runs out.
+     On your own turn your clock counts down to that 48-hour limit whenever it comes before the end
+     of the whole budget.
      *Custom* is whole minutes, from one minute to twenty-four hours.
    - **Word checking** — *Auto-validation* or *Challenge*. What each one does to a game is on the
      [rules page](Rules#checking).
@@ -324,7 +328,7 @@ way:
 - **the name you type** and a player id — kept in your own browser (`localStorage`); the name also
   reaches the server when you sit down, and stays on your player row;
 - **the table state and the chat** — on the server, and they **die with the table**;
-- your **right to return** to a table expires after **24 hours**; abandoned tables are swept after **48**;
+- your **right to return** to a table expires after **48 hours**; abandoned tables are swept after **72**;
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and
   states no longer retention.
 

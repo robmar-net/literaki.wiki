@@ -23,8 +23,12 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
      dziś polski, english, español i українська.
    - **Słownik** — to nie jest wybór. *Wybierany razem z językiem — każdy ma jeden.*
    - **Liczba miejsc** — dwa, trzy albo cztery.
-   - **Zegar** — *Szybka*, *Godzinna*, *Korespondencyjna*, *Bez zegara* albo *Własna*, w tej
-     kolejności, a przy każdej wypisany jest jej budżet. *Budżet na całą partię dla każdego gracza, a po nim dodatek za ruch.*
+   - **Zegar** — *Szybka*, *Godzinna*, *Korespondencyjna*, *Trzydniowa*, *Tygodniowa*, *Bez zegara*
+     albo *Własna*, w tej kolejności, a przy każdej wypisany jest jej budżet. *Budżet na całą partię dla każdego gracza, a po nim dodatek za ruch.*
+     *Trzydniowa* i *Tygodniowa* dają każdemu graczowi 3 albo 7 dni na całą partię, ale ruch trzeba
+     zrobić przynajmniej raz na 48 godzin: kto nie zdąży, przegrywa na czas, dokładnie tak, jak gdy
+     skończy mu się budżet. W Twojej turze zegar odlicza do tej granicy 48 godzin, jeśli wypada ona
+     przed końcem całego budżetu.
      *Własna* to pełne minuty, od jednej minuty do dwudziestu czterech godzin.
    - **Sprawdzanie słów** — *Autowalidacja* albo *Kwestionowanie słów*. Co każde z nich robi partii,
      jest na [stronie zasad](Zasady#checking).
@@ -316,7 +320,7 @@ Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak
 - **imię, które podasz**, i identyfikator gracza — trzymane w Twojej przeglądarce (`localStorage`);
   imię trafia też na serwer, kiedy siadasz, i zostaje przy Twoim wpisie gracza;
 - **stan stolika i czat** — na serwerze, i **giną razem ze stolikiem**;
-- **prawo powrotu** do stolika wygasa po **24 godzinach**, porzucone stoliki są sprzątane po **48**;
+- **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po **72**;
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez
   **7 dni** i żadnej dłuższej retencji nie deklaruje.
 

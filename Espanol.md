@@ -23,9 +23,13 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
      su cuenta: hoy polski, english, español y українська.
    - **Diccionario**: no es una elección. *Se elige con el idioma: cada uno tiene exactamente uno.*
    - **Sitios**: dos, tres o cuatro.
-   - **Reloj**: *Rápido*, *Una hora*, *Por correspondencia*, *Sin reloj* o *Personalizado*, en ese
-     orden, con su presupuesto escrito al lado. *Un presupuesto para toda la partida, por jugador, y el incremento
-     que añade cada jugada.* *Personalizado* son minutos enteros, de un minuto a veinticuatro horas.
+   - **Reloj**: *Rápido*, *Una hora*, *Por correspondencia*, *De tres días*, *De una semana*,
+     *Sin reloj* o *Personalizado*, en ese orden, con su presupuesto escrito al lado. *Un presupuesto para toda la partida, por jugador, y el incremento
+     que añade cada jugada.* *De tres días* y *De una semana* dan a cada jugador 3 o 7 días para toda
+     la partida, pero hay que jugar al menos una vez cada 48 horas: quien no lo haga pierde por
+     tiempo, exactamente como cuando se agota el presupuesto. En su propio turno, el reloj cuenta
+     hacia ese límite de 48 horas siempre que llegue antes que el final de todo el presupuesto.
+     *Personalizado* son minutos enteros, de un minuto a veinticuatro horas.
    - **Comprobación de palabras**: *Validación automática* o *Impugnación*. Lo que cada una le hace a
      la partida está en la [página de reglas](Reglas#checking).
    - **Su nombre**, que no aparece si ha iniciado sesión: juega con su nombre de acceso.
@@ -328,8 +332,8 @@ cualquier caso:
   (`localStorage`); el nombre llega además al servidor cuando usted se sienta, y se queda en su
   registro de jugador;
 - **el estado de la mesa y el chat**, en el servidor, que **desaparecen con la mesa**;
-- su **derecho a volver** a una mesa caduca a las **24 horas**; las mesas abandonadas se limpian a
-  las **48**;
+- su **derecho a volver** a una mesa caduca a las **48 horas**; las mesas abandonadas se limpian a
+  las **72**;
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
   mantiene consultables durante **7 días** y no declara una retención mayor.
 
