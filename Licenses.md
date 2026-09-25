@@ -93,6 +93,15 @@ and carry no licence of their own: they belong to sjp.pl's contributors, are sho
 permission of the **SJP.PL team** (2026-09-23), are never copied or redistributed, and are credited
 exactly as the team asked — by the link *sjp.pl/SŁOWO* alone, with no author and no date.
 
+## The word meanings from Wiktionary
+
+The English, Spanish and Ukrainian explanations come from **en.wiktionary.org**,
+**es.wiktionary.org** and **uk.wiktionary.org**. They are **not part of any word list** — no wiki
+decides whether a word may be played — and they are used under **CC BY-SA 4.0**, the one licence
+here with a share-alike term. Each is fetched while you play and never stored, and each is shown
+shortened: its wiki is named beside it, the licence is linked, and so is the entry itself, from
+which the list of everyone who wrote it is one click away. Nobody at Wikimedia endorses this game.
+
 ## The game
 
 **Literaki Online — Source Licence.** © 2026 Robert Maron.
