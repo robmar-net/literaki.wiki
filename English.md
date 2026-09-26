@@ -328,7 +328,8 @@ way:
 - **the name you type** and a player id — kept in your own browser (`localStorage`); the name also
   reaches the server when you sit down, and stays on your player row;
 - **the table state and the chat** — on the server, and they **die with the table**;
-- your **right to return** to a table expires after **48 hours**; abandoned tables are swept after **72**;
+- your **right to return** to a table expires after **48 hours**; abandoned tables are swept after **72**
+  (with a notification 12, 4 and 1 hour before);
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and
   states no longer retention.
 

@@ -320,7 +320,8 @@ Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak
 - **imię, które podasz**, i identyfikator gracza — trzymane w Twojej przeglądarce (`localStorage`);
   imię trafia też na serwer, kiedy siadasz, i zostaje przy Twoim wpisie gracza;
 - **stan stolika i czat** — na serwerze, i **giną razem ze stolikiem**;
-- **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po **72**;
+- **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po **72**
+  (powiadomienie przychodzi 12, 4 i 1 godzinę wcześniej);
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez
   **7 dni** i żadnej dłuższej retencji nie deklaruje.
 
