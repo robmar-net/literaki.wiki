@@ -275,6 +275,28 @@ Four things the table cannot say:
 > sits somewhere between these rows. Each language page quotes tables in its own language — these
 > are English.
 
+### Bot chat (test)
+
+*An experimental chat with AI bots, unrelated to the game engine or the result of the game.* It is
+off by default:
+
+- **You enrol first**, in **Settings** — *I take part in the bot chat test*. After that,
+  *Talking with the bots* appears when you open a table. *Talking with the bots (AI) is available to
+  a signed-in host.*
+- **Whether the bots at a table talk is shown before you sit** and in the waiting room, and the host
+  can turn it off during the game.
+- **The game itself does not change.** *They always play using the normal, non-AI game engine; AI
+  is used only for conversation.*
+- *The bots are language models, not thinking people. They can be wrong, make things up and
+  misread the situation.* *The chat is for adults only. Everyone at the table must know they are
+  talking with bots and agree to this mode.*
+- **If a bot mentions the weather, it is Warsaw's and never yours.** The server fetches a forecast
+  for fixed Warsaw coordinates from MET Norway; it never asks for, guesses or stores where a player
+  is. A forecast more than two hours old is not handed to the bots at all. *Weather data: MET
+  Norway* — the sources are on the [licences page](Licenses#weather).
+
+What the chat sends to the model provider is under [Your data](#your-data).
+
 ## Languages
 
 | | |
@@ -338,7 +360,12 @@ way:
 
 - **the name you type** and a player id — kept in your own browser (`localStorage`); the name also
   reaches the server when you sit down, and stays on your player row;
-- **the table state and the chat** — on the server, and they **die with the table**;
+- **the table state and the chat** — on the server; the state **dies with the table**, and the chat
+  is deleted **7 days** after the game ends;
+- **with the language-model provider — only at a table where the host turned bot conversation on:**
+  that table's chat messages and the game state the conversation needs are sent to the OpenRouter
+  service and to the model providers it routes requests to, under a zero-data-retention policy
+  only. Your e-mail address, password, identifier and IP address are not sent;
 - your **right to return** to a table expires after **48 hours**; abandoned tables are swept after **72**
   (with a notification 12, 4 and 1 hour before);
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and

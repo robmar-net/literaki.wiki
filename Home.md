@@ -269,6 +269,28 @@ Cztery rzeczy, których tabela nie powie:
 > między tymi wierszami. Każda strona języka podaje liczby ze stolików w swoim języku — te są
 > z polskich.
 
+### Czat z botami (test)
+
+*Eksperymentalny czat z botami AI, bez związku z silnikiem gry ani wynikiem partii.* Domyślnie jest
+wyłączony:
+
+- **Najpierw trzeba się zapisać**, w **Ustawieniach** — *Biorę udział w testach czatu z botami*.
+  Dopiero wtedy przy zakładaniu stolika pojawia się *Rozmowa z botami*. *Rozmowa z botami (AI) jest
+  dostępna dla zalogowanego gospodarza.*
+- **To, czy boty przy stoliku rozmawiają, widać, zanim usiądziesz**, i w poczekalni, a gospodarz może
+  wyłączyć rozmowę w trakcie gry.
+- **Sama gra się nie zmienia.** *Zawsze grają przy użyciu zwykłego silnika gry, bez udziału AI; AI
+  służy tylko do rozmowy.*
+- *Boty to modele językowe, nie rozumne osoby. Mogą się mylić, zmyślać i źle rozumieć sytuację.*
+  *Czat jest tylko dla osób pełnoletnich. Wszyscy przy stole muszą wiedzieć, że rozmawiają z
+  botami, i zgodzić się na ten tryb.*
+- **Jeśli bot wspomni o pogodzie, to o warszawskiej, nigdy o Twojej.** Serwer pobiera prognozę dla
+  stałych współrzędnych Warszawy z MET Norway; nigdy nie pyta, nie zgaduje ani nie zapisuje, gdzie
+  jest gracz. Prognoza starsza niż dwie godziny w ogóle nie trafia do botów. *Dane pogodowe: MET
+  Norway* — źródła są na [stronie licencji](Licenses#weather).
+
+Co czat wysyła dostawcy modelu, opisuje [Twoje dane](#twoje-dane).
+
 ## Języki
 
 | | |
@@ -330,7 +352,13 @@ Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak
 
 - **imię, które podasz**, i identyfikator gracza — trzymane w Twojej przeglądarce (`localStorage`);
   imię trafia też na serwer, kiedy siadasz, i zostaje przy Twoim wpisie gracza;
-- **stan stolika i czat** — na serwerze, i **giną razem ze stolikiem**;
+- **stan stolika i czat** — na serwerze; stan **ginie razem ze stolikiem**, a czat jest usuwany
+  **7 dni** po zakończeniu partii;
+- **u dostawcy modeli językowych — tylko przy stoliku, przy którym gospodarz włączył rozmowę z
+  botami:** wiadomości czatu tego stolika oraz stan partii potrzebny do rozmowy są wysyłane do
+  usługi OpenRouter i do dostawców modeli, do których ona kieruje zapytania, wyłącznie w trybie bez
+  zatrzymywania danych (zero data retention). Nie są wysyłane Twój adres e-mail, hasło,
+  identyfikator ani adres IP;
 - **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po **72**
   (powiadomienie przychodzi 12, 4 i 1 godzinę wcześniej);
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez

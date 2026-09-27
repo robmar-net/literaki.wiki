@@ -276,6 +276,28 @@ Cuatro cosas que la tabla no dice:
 > queda en algún punto entre estas filas. Cada página de idioma da las cifras de mesas en su idioma;
 > estas son en español.
 
+### Chat con bots (prueba)
+
+*Un chat experimental con bots de IA, sin relación con el motor del juego ni con el resultado de la
+partida.* Está desactivado por defecto:
+
+- **Primero hay que inscribirse**, en **Ajustes** — *Participo en la prueba del chat con bots*.
+  Solo entonces aparece *Conversación con los bots* al abrir una mesa. *La conversación con los
+  bots (IA) está disponible para un anfitrión con sesión iniciada.*
+- **Si los bots de una mesa hablan se muestra antes de sentarse** y en la sala de espera, y el
+  anfitrión puede apagarlo durante la partida.
+- **El juego en sí no cambia.** *Siempre juegan con el motor de juego normal, sin IA; la IA solo se
+  usa para conversar.*
+- *Los bots son modelos de lenguaje, no personas que razonan. Pueden equivocarse, inventar y
+  entender mal la situación.* *El chat es solo para personas mayores de edad. Todos en la mesa deben
+  saber que hablan con bots y aceptar este modo.*
+- **Si un bot menciona el tiempo, es el de Varsovia y nunca el suyo.** El servidor pide una
+  previsión para coordenadas fijas de Varsovia a MET Norway; nunca pregunta, adivina ni guarda dónde
+  está un jugador. Una previsión de más de dos horas no llega a los bots. *Datos meteorológicos: MET
+  Norway* — las fuentes están en la [página de licencias](Licenses#weather).
+
+Lo que el chat envía al proveedor del modelo está en [Sus datos](#sus-datos).
+
 ## Idiomas
 
 | | |
@@ -341,7 +363,13 @@ cualquier caso:
 - **el nombre que escriba** y un identificador de jugador, guardados en su propio navegador
   (`localStorage`); el nombre llega además al servidor cuando usted se sienta, y se queda en su
   registro de jugador;
-- **el estado de la mesa y el chat**, en el servidor, que **desaparecen con la mesa**;
+- **el estado de la mesa y el chat**, en el servidor; el estado **desaparece con la mesa**, y el chat
+  se borra **7 días** después de que termine la partida;
+- **con el proveedor de modelos de lenguaje — solo en una mesa donde el anfitrión activó la
+  conversación con bots:** los mensajes del chat de esa mesa y el estado de la partida necesario
+  para la conversación se envían al servicio OpenRouter y a los proveedores de modelos a los que
+  este dirige las peticiones, únicamente bajo una política de no retención de datos. No se envían su
+  dirección de correo, su contraseña, su identificador ni su dirección IP;
 - su **derecho a volver** a una mesa caduca a las **48 horas**; las mesas abandonadas se limpian a
   las **72** (con un aviso 12, 4 y 1 hora antes);
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
