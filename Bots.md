@@ -44,6 +44,10 @@ The strongest level and the one still being developed. The app shows her no figu
   change the position.
 - **Bag empty.** An exact search to the end of the game, up to a node budget, which records
   honestly whether the answer was exact or cut short.
+- **Playing for the win.** At a two-player table she values a move by her chance of winning rather
+  than by the points: a draw counts as half a win, and the margin only breaks a tie. So across the
+  sampled worlds she picks the move that wins most often, and in the endgame she first proves
+  whether a move wins, draws or loses. At a table of three or four she still plays for the margin.
 - **Throughout.** The worth of the tiles kept on the rack comes from a table fitted over tens of
   thousands of bot games, per language.
 
@@ -52,17 +56,23 @@ Measured in the laboratory — Polish table, bots against bots, 300 pairs (600 g
 | | points a game |
 |---|---|
 | v0 against Grażyna | **+6.56**, 95 % CI [+5.34, +7.78] |
-| v1, in production, against Grażyna | **+11.0**, 95 % CI [+3.92, +18.08] |
+| v1, playing for the margin, against Grażyna | **+11.0**, 95 % CI [+3.92, +18.08] |
 | v1 against v0 | +4.4, [−1.7, +10.6] — **not established** |
+| v1 playing for the win, **in production**, against Grażyna | **+9.0**, 95 % CI [+2.0, +16.0] |
+
+Playing for the win was switched on deliberately without a demonstrated gain: head to head, 800
+pairs, it won 51.1 % of games against the same Żubr playing for the margin, 95 % CI [49.3 %,
+53.0 %], which includes an even split, and it scored about 3 points a game fewer. Against Grażyna
+nothing got worse that the measurement could see.
 
 v1 costs about **8.6×** the computation of v0, a price accepted deliberately. So: stronger than
 Grażyna by a small, confirmed margin, and **neither unbeatable nor optimal** — a tournament result
 is not a proof of optimal play. She is also the slowest level: in the laboratory her midgame
-search took 2.4 s on average and 24.6 s at its slowest, well inside the minute after which the
+search took about 2.7 s on average and 28.6 s at its slowest, well inside the minute after which the
 server passes for a bot. What you wait at the table is that plus the table's own pace.
 
-Against Brynhildr, in every language, she scores about as many points as Grażyna, and Brynhildr
-scores 10 to 14 fewer against her. So she wins more often: 92 %, 91 %, 88 % and 90 % of her games
+Against Brynhildr, in every language — measured just before she started playing for the win — she
+scores about as many points as Grażyna, and Brynhildr scores 10 to 14 fewer against her. So she wins more often: 92 %, 91 %, 88 % and 90 % of her games
 (Polish, English, Spanish, Ukrainian), against Grażyna's 89 %, 89 %, 85 % and 89 %. In Ukrainian that
 win-share advantage is small and **not established**; the point advantage holds in every language.
 
@@ -95,12 +105,10 @@ By temperament she is a friendly, fearless soldier, and she talks that way in th
 
 Open work, one line each:
 
-- **Count wins, not points.** Winning is the goal; the margin is only a proxy for it.
-- **Play for the result.** Well ahead, play safe; far behind, take risks. Today every module
-  maximises the point margin whatever the score.
-- **Solve the endgame exactly more often.** Today about half of the empty-bag turns end in an
-  exact answer — 52 % at the ordinary node budget, 61 % when the table's pace affords her a
-  longer one.
+- **Judge every change by wins, not points.** She already plays for the win; the laboratory still
+  decides most questions on the point margin.
+- **Solve the endgame completely more often.** The node budget still cuts the search short on a
+  good share of empty-bag turns, and more often at the paces that leave her the smaller budget.
 - **Treat the small bag properly.** With one to seven tiles left, consider every possible draw
   instead of assuming a naive opponent.
 - **Read the opponent's rack from their play** instead of treating every unseen tile as equally
