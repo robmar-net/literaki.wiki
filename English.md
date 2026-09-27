@@ -244,25 +244,31 @@ move. [How the bots play](Bots) has more.
 
 > [!WARNING]
 > **These numbers change from one day to the next** — a lot about the game is still moving, and the
-> table above may already be out of date. **Every bot carries its current figure beside its name in
-> the waiting room**, and that is the source.
+> table above may already be out of date. **Six of the bots carry their current figure beside their
+> name in the waiting room**, and that is the source. Bà Triệu and Żubr carry a short note instead,
+> so for those two the table above is the only figure.
 
 The same Brynhildr scores **410** against Janko and **280** against Grażyna: one bot, a hundred and
 thirty points apart. **A level has no single average** — a stronger opponent takes the board and
 the tiles.
 
-Three things the table cannot say:
+Four things the table cannot say:
 
 - **Janko and Gniewko are for learning, and a game against them runs noticeably longer.** They
   place fewer tiles a turn, so the bag empties slowly and there are a good many more moves. It is
   the one change you feel immediately.
-- **A weaker bot is not a bot that sees less.** It sees every move Grażyna sees; what it will not do
-  is play the highest-scoring one. A bot tuned to genuinely "miss more" ends up playing the *worst*
-  legal move it can find, which reads as broken rather than as a beginner.
+- **A weaker bot does not always see less.** Janko and Gniewko see every move Grażyna sees and
+  decline the high-scoring ones; Jagienka and Brynhildr genuinely overlook moves. Both make a weaker
+  opponent, and they feel quite different across the board.
 - **Thalia sits only ten points below Grażyna, and that is not a mistake.** What really separates
   them is intent: Thalia leaves word-bonus squares open **on purpose**, about three times as often
   as Grażyna does, and pays a few points a game for it. Her card in the app says so beside her
   name.
+- **Bà Triệu is not a level but a mixture.** Before every move she draws one of the six other
+  engines and plays as that one, so two games against her are less alike than two games against
+  anybody else, and her card says *See and judge for yourself* rather than a figure. It shows from
+  the other side too: Brynhildr scores about 15 points more against her than against another
+  Brynhildr, because a mixture leaves more on the board than one steady player of the same average.
 
 > [!NOTE]
 > These are bots against bots: **nobody has measured a bot against a person**, and a player's score

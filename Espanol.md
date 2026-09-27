@@ -245,25 +245,31 @@ Más: [How the bots play](Bots) *(en inglés)*.
 
 > [!WARNING]
 > **Estas cifras cambian de un día para otro**: en el juego se mueve mucho todavía y la tabla de
-> arriba puede estar ya desfasada. **Cada bot lleva su cifra actual junto al nombre en la sala de
-> espera**, y esa es la fuente.
+> arriba puede estar ya desfasada. **Seis de los bots llevan su cifra actual junto al nombre en la
+> sala de espera**, y esa es la fuente. Bà Triệu y Żubr llevan en su lugar una nota breve, así que
+> para ellas la única cifra es la de la tabla de arriba.
 
 Esa misma Brynhildr hace **460** contra Janko y **320** contra Grażyna: el mismo bot, ciento cuarenta
 puntos de diferencia. **Un nivel no tiene una media única**: un rival más fuerte se lleva el tablero
 y las fichas.
 
-Tres cosas que la tabla no dice:
+Cuatro cosas que la tabla no dice:
 
 - **Janko y Gniewko son para aprender, y una partida con ellos dura bastante más.** Colocan menos
   fichas por turno, así que la bolsa se vacía despacio y hay muchas más jugadas. Es el cambio que se
   nota de inmediato.
-- **Un bot más flojo no es un bot que vea menos.** Ve todas las jugadas que ve Grażyna; lo que no
-  hará es jugar la de más puntos. Un bot ajustado para «fallar de verdad» acaba jugando la *peor*
-  jugada legal que encuentra, y eso parece estropeado, no principiante.
+- **Un bot más flojo no siempre ve menos.** Janko y Gniewko ven todas las jugadas que ve Grażyna y
+  renuncian a las de muchos puntos; Jagienka y Brynhildr pasan por alto jugadas de verdad. Las dos
+  cosas dan un rival más flojo, pero en el tablero se notan de forma muy distinta.
 - **Thalia y Grażyna llevan la misma cifra, y no es un error.** Grażyna es un poco más fuerte, pero
   lo que de verdad las separa es la intención: Thalia deja libres casillas de premio de palabra **a
   propósito**, unas tres veces más a menudo que Grażyna, y paga unos pocos puntos por partida por
   ello. Su ficha en la aplicación lo dice junto al nombre.
+- **Bà Triệu no es un nivel, sino una mezcla.** Antes de cada jugada sortea uno de los otros seis
+  motores y juega como él, así que dos partidas contra ella se parecen menos que dos partidas contra
+  cualquier otro, y su ficha dice *Míralo y decide por tu cuenta* en lugar de una cifra. Se nota
+  también desde el otro lado: Brynhildr saca contra ella unos 15 puntos más que contra otra
+  Brynhildr, porque una mezcla deja más en el tablero que un jugador constante de la misma media.
 
 > [!NOTE]
 > Son bots contra bots: **nadie ha medido un bot contra una persona** y la puntuación de un jugador

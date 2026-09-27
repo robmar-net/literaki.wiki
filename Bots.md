@@ -6,8 +6,9 @@ Every bot sees exactly what you see: its own rack, the board, the history, and h
 still unseen. It never sees your rack or the order of the bag — a leak would be a defect, and the
 code is guarded against one.
 
-The eight levels and their figures are on the [start page](English#bots); each bot also carries its
-current figure beside its name in the waiting room, and **that is the source**. This page is how
+The eight levels and their figures are on the [start page](English#bots); six of them also carry their
+current figure beside their name in the waiting room, and **that is the source**; Bà Triệu and Żubr
+carry a note instead. This page is how
 they decide.
 
 ## What actually separates the levels

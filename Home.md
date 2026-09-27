@@ -239,24 +239,30 @@ przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Więcej —
 
 > [!WARNING]
 > **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
-> nieaktualna. **Aktualną liczbę każdy bot ma przy swojej nazwie w poczekalni**, i to jest źródło.
+> nieaktualna. **Aktualną liczbę sześć botów ma przy swojej nazwie w poczekalni**, i to jest źródło.
+> Bà Triệu i Żubr mają tam zamiast niej krótką notkę, więc dla nich jedyną liczbą jest tabela wyżej.
 
 Ta sama Brynhildr przeciw Jankowi zdobywa **500**, a przeciw Grażynie **330**: ten sam bot, sto
 siedemdziesiąt punktów różnicy. **Poziom nie ma jednej średniej** — silniejszy przeciwnik zabiera
 planszę i płytki.
 
-Trzy rzeczy, których tabela nie powie:
+Cztery rzeczy, których tabela nie powie:
 
 - **Janko i Gniewko są do nauki, a partia z nimi trwa wyraźnie dłużej.** Kładą mniej płytek na
   turę, więc worek pustoszeje wolniej i ruchów jest sporo więcej. To jedyna zmiana, którą czuć od
   razu.
-- **Słabszy bot to nie jest bot, który gorzej widzi.** Widzi wszystkie ruchy, które widzi Grażyna —
-  po prostu nie zagra tego najwyżej punktowanego. Bot naprawdę „przegapiający” kończy grając
-  najgorszy możliwy ruch, co wygląda na zepsute, a nie na początkującego.
+- **Słabszy bot nie zawsze gorzej widzi.** Janko i Gniewko widzą wszystkie ruchy, które widzi
+  Grażyna, i odmawiają tych wysoko punktowanych; Jagienka i Brynhildr naprawdę przegapiają ruchy.
+  Jedno i drugie daje słabszego przeciwnika, ale przy planszy czuć to zupełnie inaczej.
 - **Thalia i Grażyna mają tę samą liczbę i to nie pomyłka.** Grażyna jest odrobinę silniejsza, ale
   różnica, która naprawdę je dzieli, to zamiar: Thalia **celowo** zostawia otwarte pola premii
   słownej — mniej więcej trzy razy częściej niż Grażyna — i płaci za to kilka punktów na partię.
   W aplikacji ma to dopisane przy nazwie.
+- **Bà Triệu to nie poziom, tylko mieszanka.** Przed każdym ruchem losuje jeden z sześciu pozostałych
+  silników i gra jak on, więc dwie partie z nią są do siebie mniej podobne niż dwie partie z
+  kimkolwiek innym, a w aplikacji zamiast liczby ma *Zobacz i oceń samodzielnie*. Widać to też z
+  drugiej strony: Brynhildr zdobywa przeciw niej prawie 20 punktów więcej niż przeciw drugiej
+  Brynhildr, bo mieszanka zostawia na planszy więcej niż jeden równy gracz o tej samej średniej.
 
 > [!NOTE]
 > To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**, a wynik gracza leży gdzieś
