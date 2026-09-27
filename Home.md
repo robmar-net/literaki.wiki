@@ -20,11 +20,14 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
    ostrożnej odpowiedzi.
 
    - **Język** — to, w co gra *ten serwer*; klient pyta o to serwer, zamiast decydować sam:
-     dziś polski, english, español i українська.
-   - **Słownik** — to nie jest wybór. *Wybierany razem z językiem — każdy ma jeden.*
+     dziś polski, english, español i українська. Pod listą jest wypisany **słownik** tego języka —
+     to nie jest osobny wybór, bo każdy język ma jeden.
+   - **Nazwa stolika** — *Opcjonalnie — pokaże się na listach i w czasie gry.* Licznik obok pola
+     pokazuje, ile znaków z 32 już zajęła.
    - **Liczba miejsc** — dwa, trzy albo cztery.
-   - **Zegar** — *Szybka*, *Godzinna*, *Korespondencyjna*, *Trzydniowa*, *Tygodniowa*, *Bez zegara*
-     albo *Własna*, w tej kolejności, a przy każdej wypisany jest jej budżet. *Budżet na całą partię dla każdego gracza, a po nim dodatek za ruch.*
+   - **Zegar** — *Szybka*, *Godzinna*, *24h*, *Trzydniowa*, *Tygodniowa*, *Bez zegara*
+     albo *Własna*, w tej kolejności, a przy każdej wypisany jest jej budżet. Pod listą jedno zdanie
+     mówi, co znaczy wybrany, na przykład *1 h na całą partię dla każdego gracza.*
      *Trzydniowa* i *Tygodniowa* dają każdemu graczowi 3 albo 7 dni na całą partię, ale ruch trzeba
      zrobić przynajmniej raz na 48 godzin: kto nie zdąży, przegrywa na czas, dokładnie tak, jak gdy
      skończy mu się budżet. W Twojej turze zegar odlicza do tej granicy 48 godzin, jeśli wypada ona
@@ -80,12 +83,13 @@ obok planszy**. Na telefonie drugiej kolumny nie ma — te same karty stoją w j
 **Jedzie z Tobą w dół strony**, i tylko na tym ekranie: strona jest wyższa niż okno telefonu, więc
 wiersz przyklejony do góry znikałby dokładnie wtedy, gdy dojedziesz do stojaka.
 
-- **← Strona główna** — wyjście, które nic nie kosztuje: stolik zostaje i znajdziesz go na stronie
+- **domek** (*Strona główna*) — wyjście, które nic nie kosztuje: stolik zostaje i znajdziesz go na stronie
   głównej.
 - **‹** i **›** — *Poprzednia partia* i *Następna partia*: jeden krok do innej Twojej partii, bez
   wracania na stronę główną. Rysują się tylko wtedy, gdy jest dokąd przejść; przy koncie są to
   partie, które serwer wciąż wypisuje jako Twoje, więc partia zostawiona na innym urządzeniu też
   jest w tym kręgu.
+- **zębatka** (*Ustawienia*) — ta sama co na stronie głównej.
 - **znak zakładki**, na drugim końcu wiersza — o nim niżej.
 
 ### Zakładki: kilka pomysłów na jeden ruch
@@ -134,7 +138,7 @@ jednego:
 
 ### Przyciski pod planszą
 
-Na wąskim ekranie **pięć z sześciu przycisków to same znaki, bez podpisów** — słowa pojawiają się
+Na wąskim ekranie **sześć z siedmiu przycisków to same znaki, bez podpisów** — słowa pojawiają się
 obok znaków dopiero na szerokim oknie. Wyjątkiem jest zielony **Zatwierdź**, który podpis nosi
 zawsze. Dlatego ten spis jest tutaj.
 
@@ -147,12 +151,13 @@ W tej kolejności, od lewej:
 | **Zatwierdź** | zagrywa ułożone słowo. ⚠️ **Napis nie zawsze jest tym czasownikiem**: gdy układ nie jest poprawnym ruchem, przycisk pisze *Ruch nieprawidłowy*, a gdy któregoś ze słów nie ma w słowniku — *Nie ma takiego słowa:* i wypisuje które. Gdy wszystko gra, pokazuje liczbę punktów. |
 | **⚑ Zakwestionuj** | kwestionuje słowo poprzednika. Jako jedyny ma obwódkę zamiast wypełnienia, i działa tylko przy [kwestionowaniu słów](Zasady#checking) |
 | **⇄ Wymień** | wymienia płytki. Te do oddania wskazujesz **na stojaku**, a nie kładąc je na planszy. W trakcie wysyłania przycisk pokazuje **…** |
+| **⚐ Zrezygnuj** | poddajesz tę partię. Kto się poddał, nie wygrywa, nawet prowadząc — [zasady](Zasady) |
 | **⇥ Pas** | oddajesz kolejkę, nic nie zagrywając |
 | **↺ Cofnij** | zdejmuje z planszy **cały ułożony układ naraz** — patrz niżej |
 | **⚄ Tasuj** | przestawia płytki na stojaku w losowej kolejności. **To nie jest ruch** — nie kosztuje kolejki i działa także wtedy, gdy nie jest Twoja kolej |
 
 > [!NOTE]
-> **Cztery z nich pytają, zanim zużyją kolejkę** — Zatwierdź, Zakwestionuj, Wymień i Pas.
+> **Pięć z nich pyta, zanim cokolwiek wyśle** — Zatwierdź, Zakwestionuj, Wymień, Zrezygnuj i Pas.
 > **Cofnij, Przywróć i Tasuj nie pytają o nic**, bo niczego nie wysyłają: zmieniają tylko to, co masz
 > przed sobą, i zawsze możesz to odkręcić.
 
@@ -194,9 +199,10 @@ otwiera *ściągę ze skrótami*. Cały ruch da się zrobić bez wskaźnika.
 - **Podgląd ruchu** — gdy na planszy leżą płytki: każde słowo, jakie ruch układa, litera po literze,
   z premiami i sumą. Zanim cokolwiek położysz: *Połóż płytki na planszy, żeby zobaczyć punktację.*
 - **Pozostało** otwiera płytki, których nikt jeszcze nie widział — *Pełna pula bez tego, co na
-  planszy i na Twoim stojaku.* Obok **W worku:**, czyli ile zostało do dobrania; niżej **Język**
-  stolika i **Zobowiązanie do tego rozdania**, które otwiera skrót opublikowany przez serwer, zanim
-  rozdał choć jedną płytkę — 🎲 **[Jak losujemy płytki](Losowanie)**.
+  planszy i na Twoim stojaku.* Pod nim **Przebieg partii** i **Zobowiązanie do tego rozdania**,
+  które otwiera skrót opublikowany przez serwer, zanim rozdał choć jedną płytkę — 🎲 **[Jak losujemy
+  płytki](Losowanie)**. **W worku:** — ile zostało do dobrania — i **Język** stolika stoją pod
+  planszą.
 - **Czat** — wiadomości przy tym stole.
 
 ## Boty

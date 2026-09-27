@@ -19,12 +19,14 @@ clock, four playable languages. **No account needed.**
    left it — except the two questions about strangers, which always start from their careful answer.
 
    - **Language** — what *this server* plays, which it asks the server rather than deciding itself:
-     polski, english, español and українська today.
-   - **Dictionary** — not a choice. *Chosen with the language — each has exactly one.*
+     polski, english, español and українська today. The language's **dictionary** is written under
+     the list — it is not a choice of its own, because each language has exactly one.
+   - **Table name** — *Optional — shown on the lists and during the game.* A counter beside the field
+     shows how many of its 32 characters are used.
    - **Seats** — two, three or four.
    - **Clock** — *Fast*, *One hour*, *Correspondence*, *Three-day*, *Week-long*, *No clock* or
-     *Custom*, in that order, and each with its budget written beside it. *A budget for the whole game, per player, and the
-     increment each move adds.*
+     *Custom*, in that order, and each with its budget written beside it. Under the list one sentence
+     says what the chosen one means, for example *1 h for the whole game, per player.*
      *Three-day* and *Week-long* give each player 3 or 7 days for the whole game, but a move is due
      at least once every 48 hours: miss it and you lose on time, exactly as when a budget runs out.
      On your own turn your clock counts down to that 48-hour limit whenever it comes before the end
@@ -82,12 +84,13 @@ one run with the board.
 It **follows you down the page**, on this screen alone: the page is taller than a phone window, so a
 row that stayed at the top would be gone exactly when you reached the rack.
 
-- **← Start page** — the way out, and it costs you nothing: the table stays, and the start page
+- **the house** (*Start page*) — the way out, and it costs you nothing: the table stays, and the start page
   lists it.
 - **‹** and **›** — *Previous game* and *Next game*: one step into another of your own games without
   going back to the start page. They are drawn only when there is another one to step to; with an
   account those are the games the server still lists as yours, so a game you left open on another
   device is in the ring too.
+- **the gear** (*Settings*) — the same one as on the start page.
 - **the bookmark mark**, at the far end — the section below.
 
 ### Bookmarks: several ideas for one move
@@ -137,7 +140,7 @@ because they do not mean the same thing:
 
 ### The controls under the board
 
-On a narrow screen **five of the six controls are marks with no label** — the words appear beside
+On a narrow screen **six of the seven controls are marks with no label** — the words appear beside
 them only in a wide window. The green **Commit** is the exception and always carries its text. Hence
 this list.
 
@@ -150,12 +153,13 @@ In this order, from the left:
 | **Commit** | plays the word you have laid out. ⚠️ **The label is not always that verb**: when the arrangement is not a legal move the button reads *Not a legal move*, and when one of the words is not in the list — *No such word:*, naming it. When all is well it shows the score. |
 | **⚑ Challenge** | challenges the previous player's word. It is the only one drawn as an outline rather than filled, and it works only under [word checking](Rules#checking) |
 | **⇄ Exchange** | exchanges tiles. You pick the ones to hand in **on the rack**, not by laying them on the board. While the answer is in flight the button shows **…** |
+| **⚐ Resign** | gives up this game. A player who resigned cannot win it, even while ahead — see the [rules](Rules) |
 | **⇥ Pass** | gives up the turn without playing |
 | **↺ Take back** | lifts **the whole arrangement at once** — see below |
 | **⚄ Shuffle** | rearranges your rack at random. **It is not a move** — it costs no turn and works when it is not your turn either |
 
 > [!NOTE]
-> **Four of them ask before they spend the turn** — Commit, Challenge, Exchange and Pass.
+> **Five of them ask before they send anything** — Commit, Challenge, Exchange, Resign and Pass.
 > **Take back, Put back and Shuffle ask nothing**, because they send nothing: they change only what
 > is in front of you, and you can always undo them.
 
@@ -199,9 +203,10 @@ back*, and **?** opens the *shortcut cheat sheet*. A whole move can be made with
   with the bonuses and the total. Before you lay anything: *Put tiles on the board to see what they
   score.*
 - **Remaining** opens the tiles nobody has seen yet — *The full pool, less what is on the board and
-  on your rack.* Beside it, **In the bag:**, which is how many are left to draw; under it the
-  table's **Language**, and **Commitment for this deal**, which opens the digest the server published
-  before it dealt a single tile — 🎲 **[How the tiles are drawn](Randomness)**.
+  on your rack.* Under it, the **Move history** and the **Commitment for this deal**, which opens
+  the digest the server published before it dealt a single tile — 🎲 **[How the tiles are
+  drawn](Randomness)**. **In the bag:** — how many are left to draw — and the table's **Language**
+  stand under the board.
 - **Chat** — the messages at this table.
 
 ## Bots

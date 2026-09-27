@@ -20,12 +20,15 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
    prudente.
 
    - **Idioma**: a lo que juega *este servidor*, que el cliente le pregunta en vez de decidirlo por
-     su cuenta: hoy polski, english, español y українська.
-   - **Diccionario**: no es una elección. *Se elige con el idioma: cada uno tiene exactamente uno.*
+     su cuenta: hoy polski, english, español y українська. Debajo de la lista aparece el
+     **diccionario** de ese idioma: no es una elección aparte, porque cada idioma tiene exactamente uno.
+   - **Nombre de la mesa**: *Opcional: aparece en las listas y durante la partida.* Un contador junto
+     al campo indica cuántos de sus 32 caracteres se han usado.
    - **Sitios**: dos, tres o cuatro.
    - **Reloj**: *Rápido*, *Una hora*, *Por correspondencia*, *De tres días*, *De una semana*,
-     *Sin reloj* o *Personalizado*, en ese orden, con su presupuesto escrito al lado. *Un presupuesto para toda la partida, por jugador, y el incremento
-     que añade cada jugada.* *De tres días* y *De una semana* dan a cada jugador 3 o 7 días para toda
+     *Sin reloj* o *Personalizado*, en ese orden, con su presupuesto escrito al lado. Debajo de la
+     lista, una frase dice qué significa el elegido, por ejemplo *1 h para toda la partida, por
+     jugador.* *De tres días* y *De una semana* dan a cada jugador 3 o 7 días para toda
      la partida, pero hay que jugar al menos una vez cada 48 horas: quien no lo haga pierde por
      tiempo, exactamente como cuando se agota el presupuesto. En su propio turno, el reloj cuenta
      hacia ese límite de 48 horas siempre que llegue antes que el final de todo el presupuesto.
@@ -83,12 +86,13 @@ sola tira con el tablero.
 **Le acompaña al bajar por la página**, y solo en esta pantalla: la página es más alta que la ventana
 de un teléfono, así que una fila fijada arriba desaparecería justo cuando usted llega al atril.
 
-- **← Página de inicio** — la salida, y no cuesta nada: la mesa se queda y la página de inicio la
+- **la casa** (*Página de inicio*) — la salida, y no cuesta nada: la mesa se queda y la página de inicio la
   lista.
 - **‹** y **›** — *Partida anterior* y *Partida siguiente*: un paso a otra de sus partidas sin volver
   a la página de inicio. Solo se dibujan cuando hay otra a la que pasar; con una cuenta son las que
   el servidor sigue considerando suyas, así que una partida dejada en otro dispositivo también está
   en el círculo.
+- **el engranaje** (*Ajustes*) — el mismo que en la página de inicio.
 - **el marcador**, en el otro extremo de la fila — la sección de abajo.
 
 ### Marcadores: varias ideas para una jugada
@@ -138,7 +142,7 @@ mismo:
 
 ### Los botones debajo del tablero
 
-En una pantalla estrecha **cinco de los seis botones son solo signos, sin rótulo**: las palabras
+En una pantalla estrecha **seis de los siete botones son solo signos, sin rótulo**: las palabras
 aparecen junto a ellos únicamente en una ventana ancha. La excepción es el botón verde
 **Confirmar**, que siempre lleva su texto. De ahí esta lista.
 
@@ -151,12 +155,13 @@ En este orden, de izquierda a derecha:
 | **Confirmar** | juega la palabra que ha compuesto. ⚠️ **El rótulo no siempre es ese verbo**: cuando la disposición no es una jugada válida, el botón dice *Jugada no válida*, y cuando alguna de las palabras no está en el diccionario — *No es una palabra:*, y la nombra. Cuando todo está bien, muestra los puntos. |
 | **⚑ Impugnar** | impugna la palabra del jugador anterior. Es el único dibujado con contorno en vez de relleno, y solo funciona con [comprobación de palabras](Reglas#checking) |
 | **⇄ Cambiar** | cambia fichas. Las que va a entregar se señalan **en el atril**, no colocándolas en el tablero. Mientras se envía, el botón muestra **…** |
+| **⚐ Abandonar** | abandona esta partida. Quien abandona no puede ganarla, aunque vaya por delante; véanse las [reglas](Reglas) |
 | **⇥ Pasar** | cede el turno sin jugar |
 | **↺ Retirar** | quita del tablero **toda la disposición de una vez** — véase abajo |
 | **⚄ Barajar** | reordena su atril al azar. **No es una jugada**: no cuesta turno y funciona también cuando no es su turno |
 
 > [!NOTE]
-> **Cuatro de ellos preguntan antes de gastar el turno**: Confirmar, Impugnar, Cambiar y Pasar.
+> **Cinco de ellos preguntan antes de enviar nada**: Confirmar, Impugnar, Cambiar, Abandonar y Pasar.
 > **Retirar, Devolver y Barajar no preguntan nada**, porque no envían nada: solo cambian lo que
 > usted tiene delante, y siempre puede deshacerlo.
 
@@ -199,10 +204,11 @@ jugada*, y **?** abre la *chuleta de atajos*. Una jugada entera se puede hacer s
 - **Vista previa de la jugada** — mientras hay fichas en el tablero: cada palabra que forma la
   jugada, letra a letra, con las primas y el total. Antes de poner nada: *Ponga fichas en el tablero
   para ver cuánto suman.*
-- **Restantes** abre las fichas que nadie ha visto todavía — *Todas las fichas, menos el tablero y su
-  atril.* Al lado, **En la bolsa:**, que es cuántas quedan por robar; debajo el **Idioma** de la mesa
-  y **Compromiso de este reparto**, que abre el resumen que el servidor publicó antes de repartir una
-  sola ficha — 🎲 **[Cómo se sortean las fichas](Sorteo)**.
+- **Restantes** abre las fichas que nadie ha visto todavía — *Todas las fichas, menos el tablero y
+  su atril.* Debajo, el **Desarrollo de la partida** y el **Compromiso de este reparto**, que abre
+  el resumen que el servidor publicó antes de repartir una sola ficha — 🎲 **[Cómo se sortean las
+  fichas](Sorteo)**. **En la bolsa:** — cuántas quedan por robar — y el **Idioma** de la mesa están
+  debajo del tablero.
 - **Chat** — los mensajes de esta mesa.
 
 ## Bots
