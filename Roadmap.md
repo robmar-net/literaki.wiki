@@ -9,6 +9,7 @@ Co jest już w grze, co dopracowujemy i co planujemy. Kolejność i szczegóły 
 Rzeczy, które są już na [literaki.fly.dev](https://literaki.fly.dev) i można ich używać dzisiaj:
 
 - **Żubr — ósmy poziom bota.** Najmocniejszy i wciąż rozwijany. [Jak grają boty](Bots) opisuje, czym różni się od pozostałych *(po angielsku)*.
+- **Siła botów zmierzona w każdym języku.** Liczba przy nazwie bota pochodzi teraz ze stolików w języku gry — polskim, angielskim, hiszpańskim albo ukraińskim.
 - **Objaśnienia słów.** Przytrzymaj literę na planszy przy polskim stoliku, a zobaczysz, co znaczy jej słowo — ze słownika sjp.pl, za zgodą Zespołu SJP.PL.
 - **Rozmowa z botami** — w testach, dla zapisanych kont, włączana świadomie dla konkretnego stołu.
 - Trzy pozycje z tej roadmapy, opisane niżej.
@@ -123,7 +124,6 @@ Nie oznacza to automatycznego dodania nowych języków samej rozgrywki ani nowyc
 
 ## 🔬 W toku
 
-- **Pomiar siły botów w każdym języku.** Wszystkie liczby przy botach pochodzą dziś z polskiego stolika; trwa pomiar każdego poziomu osobno dla polskiego, angielskiego, hiszpańskiego i ukraińskiego.
 - **Rozwój Żubra.** Kierunki są wypisane na stronie [Jak grają boty](Bots).
 - **Wersja na Androida.** Pierwsza wersja jest prawie gotowa.
 
