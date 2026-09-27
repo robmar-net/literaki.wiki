@@ -8,13 +8,13 @@ A crossword word game where the bonus is carried by the **colour of the square, 
 and what counts is whether your tile's colour **matches** the square's. Two to four players, a chess
 clock, four playable languages. **No account needed.**
 
-### ▶ [Play](https://literaki.fly.dev)
+### ▶ [Play](https://literakilounge.com)
 
 ![Home page](images/home-en.png)
 
 ## Getting started
 
-1. Open **[literaki.fly.dev](https://literaki.fly.dev)** and click **New table**.
+1. Open **[literakilounge.com](https://literakilounge.com)** and click **New table**.
 2. Set it up. Every option explains itself on the screen, and the form opens where your last table
    left it — except the two questions about strangers, which always start from their careful answer.
 

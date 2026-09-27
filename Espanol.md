@@ -8,13 +8,13 @@ Un juego de palabras cruzadas en el que la bonificación la lleva el **color de 
 letra** — y lo que cuenta es que el color de su ficha **coincida** con el de la casilla. De dos a
 cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 
-### ▶ [Jugar](https://literaki.fly.dev)
+### ▶ [Jugar](https://literakilounge.com)
 
 ![Página de inicio](images/home-es.png)
 
 ## Cómo empezar
 
-1. Abra **[literaki.fly.dev](https://literaki.fly.dev)** y pulse **Mesa nueva**.
+1. Abra **[literakilounge.com](https://literakilounge.com)** y pulse **Mesa nueva**.
 2. Prepárela. Cada opción se explica sola en la pantalla, y el formulario se abre donde lo dejó su
    mesa anterior, salvo las dos preguntas sobre desconocidos, que siempre vuelven a su respuesta
    prudente.

@@ -8,13 +8,13 @@ Krzyżówkowa gra w słowa, w której premię niesie **kolor pola, a nie litera*
 kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szachowy, cztery języki gry.
 **Bez zakładania konta.**
 
-### ▶ [Zagraj](https://literaki.fly.dev)
+### ▶ [Zagraj](https://literakilounge.com)
 
 ![Strona główna](images/home-pl.png)
 
 ## Jak zacząć
 
-1. Wejdź na **[literaki.fly.dev](https://literaki.fly.dev)** i kliknij **Nowy stolik**.
+1. Wejdź na **[literakilounge.com](https://literakilounge.com)** i kliknij **Nowy stolik**.
 2. Ustaw stolik. Każda opcja opisuje się na ekranie sama, a formularz otwiera się tam, gdzie
    zostawił go poprzedni stolik — poza dwoma pytaniami o obcych, które zawsze wracają do
    ostrożnej odpowiedzi.

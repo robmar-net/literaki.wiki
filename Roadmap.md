@@ -6,7 +6,7 @@ Co jest już w grze, co dopracowujemy i co planujemy. Kolejność i szczegóły 
 
 ## 🆕 Co doszło ostatnio
 
-Rzeczy, które są już na [literaki.fly.dev](https://literaki.fly.dev) i można ich używać dzisiaj:
+Rzeczy, które są już na [literakilounge.com](https://literakilounge.com) i można ich używać dzisiaj:
 
 - **Żubr — ósmy poziom bota.** Najmocniejszy i wciąż rozwijany. [Jak grają boty](Bots) opisuje, czym różni się od pozostałych *(po angielsku)*.
 - **Siła botów zmierzona w każdym języku.** Liczba przy nazwie bota pochodzi teraz ze stolików w języku gry — polskim, angielskim, hiszpańskim albo ukraińskim.
