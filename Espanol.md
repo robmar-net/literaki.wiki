@@ -220,31 +220,35 @@ jugada*, y **?** abre la *chuleta de atajos*. Una jugada entera se puede hacer s
 
 ### Ocho niveles
 
-De más flojo a más fuerte. Son **las mismas cifras que la aplicación muestra junto al nombre del
-bot**: de partidas contra Brynhildr, en una mesa en polaco, porque una puntuación sin rival nombrado
-no dice nada:
+De más flojo a más fuerte. Las cifras son de partidas contra Brynhildr en una mesa en español,
+porque una puntuación sin rival nombrado no dice nada. **La aplicación muestra las mismas cifras
+junto al nombre del bot**; para Bà Triệu y Żubr pone en su lugar una nota breve:
 
 | | nivel | puntos por partida contra Brynhildr |
 |---|---|---|
-| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
-| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
-| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 |
-| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | *Míralo y decide por tu cuenta* |
-| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
+| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 90 |
+| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 120 |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 220 |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 350 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
-| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *Míralo y decide por tu cuenta* |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 |
 
 **Żubr es el octavo nivel y ya se puede elegir.** Es el más fuerte y sigue en desarrollo; piensa
-segundos en vez de un instante, y la aplicación no le pone cifra a propósito. Cómo decide:
-[How the bots play](Bots) *(en inglés)*.
+segundos en vez de un instante. Hace tantos puntos como Grażyna y aun así es más fuerte, porque
+**su rival hace menos**: Brynhildr, unos 12 puntos menos por partida. Por eso Żubr gana más a
+menudo: cerca del 88 % de sus partidas contra Brynhildr, frente al 85 % de Grażyna. Los demás eligen
+la jugada por sus puntos y, como mucho, un vistazo rápido adelante; Żubr juega las mejores
+candidatas sobre muchos atriles del rival adivinados, y en el final calcula hasta la última jugada.
+Más: [How the bots play](Bots) *(en inglés)*.
 
 > [!WARNING]
 > **Estas cifras cambian de un día para otro**: en el juego se mueve mucho todavía y la tabla de
 > arriba puede estar ya desfasada. **Cada bot lleva su cifra actual junto al nombre en la sala de
 > espera**, y esa es la fuente.
 
-Esa misma Brynhildr hace **500** contra Janko y **330** contra Grażyna: el mismo bot, ciento setenta
+Esa misma Brynhildr hace **460** contra Janko y **320** contra Grażyna: el mismo bot, ciento cuarenta
 puntos de diferencia. **Un nivel no tiene una media única**: un rival más fuerte se lleva el tablero
 y las fichas.
 
@@ -263,8 +267,8 @@ Tres cosas que la tabla no dice:
 
 > [!NOTE]
 > Son bots contra bots: **nadie ha medido un bot contra una persona** y la puntuación de un jugador
-> queda en algún punto entre estas filas. La medición es de una mesa en polaco; en otro idioma
-> —sobre todo Janko y Gniewko— las cifras cambian.
+> queda en algún punto entre estas filas. Cada página de idioma da las cifras de mesas en su idioma;
+> estas son en español.
 
 ## Idiomas
 

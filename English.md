@@ -219,31 +219,36 @@ waiting room, and only the host sees it.
 
 ### Eight levels
 
-Weakest first. These are **the same figures the app shows beside a bot's name** — from games against
-Brynhildr, at a Polish table, because a score with no opponent named means nothing:
+Weakest first. The figures come from games against Brynhildr at an English table, because a score
+with no opponent named means nothing. **The app shows the same figures beside a bot's name**; for
+Bà Triệu and Żubr it shows a short note instead:
 
 | | level | points a game against Brynhildr |
 |---|---|---|
 | <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
 | <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
-| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 |
-| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | *See and judge for yourself* |
-| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
-| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
-| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
-| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *See and judge for yourself* |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 210 |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 270 |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 300 |
+| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 370 |
+| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 380 |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 380 |
 
 **Żubr is the eighth level, and you can pick her.** She is the strongest and still being
-developed; she thinks for seconds rather than an instant, and the app gives her no figure on
-purpose. [How the bots play](Bots) sets out how she decides.
+developed; she thinks for seconds rather than an instant. She scores about as many points as
+Grażyna and is still the stronger player, because **her opponent scores less** — Brynhildr about
+10 points a game less. So Żubr wins more often: about 91 % of her games against Brynhildr, against
+Grażyna's 89 %. The others pick a move by its score and at most a quick look ahead; Żubr plays the
+best candidates out over many guessed opponent racks, and in the endgame calculates to the last
+move. [How the bots play](Bots) has more.
 
 > [!WARNING]
 > **These numbers change from one day to the next** — a lot about the game is still moving, and the
 > table above may already be out of date. **Every bot carries its current figure beside its name in
 > the waiting room**, and that is the source.
 
-The same Brynhildr scores **500** against Janko and **330** against Grażyna: one bot, a hundred and
-seventy points apart. **A level has no single average** — a stronger opponent takes the board and
+The same Brynhildr scores **410** against Janko and **280** against Grażyna: one bot, a hundred and
+thirty points apart. **A level has no single average** — a stronger opponent takes the board and
 the tiles.
 
 Three things the table cannot say:
@@ -254,15 +259,15 @@ Three things the table cannot say:
 - **A weaker bot is not a bot that sees less.** It sees every move Grażyna sees; what it will not do
   is play the highest-scoring one. A bot tuned to genuinely "miss more" ends up playing the *worst*
   legal move it can find, which reads as broken rather than as a beginner.
-- **Thalia and Grażyna carry the same figure, and that is not a mistake.** Grażyna is a shade
-  stronger, but what really separates them is intent: Thalia leaves word-bonus squares open **on
-  purpose**, about three times as often as Grażyna does, and pays a few points a game for it. Her
-  card in the app says so beside her name.
+- **Thalia sits only ten points below Grażyna, and that is not a mistake.** What really separates
+  them is intent: Thalia leaves word-bonus squares open **on purpose**, about three times as often
+  as Grażyna does, and pays a few points a game for it. Her card in the app says so beside her
+  name.
 
 > [!NOTE]
 > These are bots against bots: **nobody has measured a bot against a person**, and a player's score
-> sits somewhere between these rows. The measurement is a Polish table, and on another language —
-> Janko and Gniewko especially — the numbers differ.
+> sits somewhere between these rows. Each language page quotes tables in its own language — these
+> are English.
 
 ## Languages
 

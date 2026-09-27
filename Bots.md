@@ -60,6 +60,11 @@ is not a proof of optimal play. She is also the slowest level: in the laboratory
 search took 2.4 s on average and 24.6 s at its slowest, well inside the minute after which the
 server passes for a bot. What you wait at the table is that plus the table's own pace.
 
+Against Brynhildr, in every language, she scores about as many points as Grażyna, and Brynhildr
+scores 10 to 14 fewer against her. So she wins more often: 92 %, 91 %, 88 % and 90 % of her games
+(Polish, English, Spanish, Ukrainian), against Grażyna's 89 %, 89 %, 85 % and 89 %. In Ukrainian that
+win-share advantage is small and **not established**; the point advantage holds in every language.
+
 By temperament she is a friendly, fearless soldier, and she talks that way in the bot chat.
 
 ## How the figures are measured
@@ -76,12 +81,14 @@ By temperament she is a friendly, fearless soldier, and she talks that way in th
   interval. The figures on the cards are those readings, rounded.
 - **The rules are fixed before the run**: how many games, when to stop, what counts as better. When
   a result passes on strength and fails on cost, that call is made openly rather than quietly.
-- **6000 games per pair** for the ladder, every level against the common opponent.
+- **6000 games per pair** for the ladder, every level against the common opponent, in each of the
+  four languages (Żubr in Polish: 1500).
 
 > [!WARNING]
 > Two limits, stated rather than implied. These are **bots against bots — nobody has measured a bot
-> against a person**, and a player's score sits somewhere between the rows. And every figure here
-> comes from a **Polish** table; the other three languages have not been measured yet.
+> against a person**, and a player's score sits somewhere between the rows. And the laboratory
+> comparisons on this page come from a **Polish** table; only the ladder is measured in all four
+> languages.
 
 ## Where Żubr goes next
 

@@ -214,22 +214,27 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 
 ### Osiem poziomów
 
-Od najsłabszego. To są **te same liczby, które aplikacja pokazuje przy nazwie bota** — z partii
-przeciw Brynhildr, po polsku, bo wynik bez podanego przeciwnika nic nie znaczy:
+Od najsłabszego. Liczby są z partii przeciw Brynhildr przy polskim stoliku, bo wynik bez podanego
+przeciwnika nic nie znaczy. **Aplikacja pokazuje te same liczby przy nazwie bota**; przy Bà Triệu
+i Żubr ma zamiast liczby krótki opis:
 
 | | poziom | punktów na partię z Brynhildr |
 |---|---|---|
 | <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
 | <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
 | <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 |
-| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | *Zobacz i oceń samodzielnie* |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 |
 | <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
-| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | *Zobacz i oceń samodzielnie* |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 |
 
 **Żubr to ósmy poziom i można ją wybrać.** Jest najmocniejsza i wciąż rozwijana; nad ruchem myśli
-sekundy, a aplikacja celowo nie podaje przy niej liczby. Jak podejmuje decyzje —
+sekundy. Punktów zdobywa tyle co Grażyna, a mimo to jest silniejsza, bo **przeciwnik zdobywa przy
+niej mniej** — Brynhildr około 14 punktów na partię mniej. Dlatego Żubr częściej wygrywa: około
+92 % partii z Brynhildr, Grażyna 89 %. Pozostałe boty wybierają ruch po punktach i co najwyżej
+szybkim spojrzeniu naprzód; Żubr rozgrywa najlepsze ruchy na wielu odgadniętych stojakach
+przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Więcej —
 [How the bots play](Bots) *(po angielsku)*.
 
 > [!WARNING]
@@ -255,8 +260,8 @@ Trzy rzeczy, których tabela nie powie:
 
 > [!NOTE]
 > To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**, a wynik gracza leży gdzieś
-> między tymi wierszami. Pomiar jest z polskiego stolika i przy innym języku — zwłaszcza dla Janka
-> i Gniewka — liczby będą inne.
+> między tymi wierszami. Każda strona języka podaje liczby ze stolików w swoim języku — te są
+> z polskich.
 
 ## Języki
 
