@@ -294,6 +294,11 @@ wyłączony:
   stałych współrzędnych Warszawy z MET Norway; nigdy nie pyta, nie zgaduje ani nie zapisuje, gdzie
   jest gracz. Prognoza starsza niż dwie godziny w ogóle nie trafia do botów. *Dane pogodowe: MET
   Norway* — źródła są na [stronie licencji](Licenses#weather).
+- **Bot pamięta wasze wcześniejsze partie.** Dla każdego zalogowanego gracza przy stoliku bot
+  dostaje zapis waszych zakończonych partii z tą samą postacią bota, pod jakimkolwiek imieniem wtedy
+  siedziała: ile ich było i od kiedy, ostatnią wspólną partię (datę, wyniki i z kim jeszcze
+  graliście), bilans partii jeden na jeden, rekordy i bieżącą serię. Partie ukryte i te, które
+  usunąłeś ze swojej listy, są pomijane.
 
 Co czat wysyła dostawcy modelu, opisuje [Twoje dane](#twoje-dane).
 
@@ -363,7 +368,10 @@ Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak
 - **u dostawcy modeli językowych — tylko przy stoliku, przy którym gospodarz włączył rozmowę z
   botami:** wiadomości czatu tego stolika oraz stan partii potrzebny do rozmowy są wysyłane do
   usługi OpenRouter i do dostawców modeli, do których ona kieruje zapytania, wyłącznie w trybie bez
-  zatrzymywania danych (zero data retention). Nie są wysyłane Twój adres e-mail, hasło,
+  zatrzymywania danych (zero data retention). Dla każdego gracza przy tym stoliku, który jest
+  zalogowany na konto, wysyłany jest też zapis jego wcześniejszych zakończonych partii z tą samą
+  postacią bota: daty, wyniki, rozstrzygnięcia oraz imiona pozostałych graczy w tych partiach;
+  partie, które gracz usunął ze swojej listy, są pomijane. Nie są wysyłane Twój adres e-mail, hasło,
   identyfikator ani adres IP;
 - **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po **72**
   (powiadomienie przychodzi 12, 4 i 1 godzinę wcześniej);

@@ -299,6 +299,10 @@ off by default:
   for fixed Warsaw coordinates from MET Norway; it never asks for, guesses or stores where a player
   is. A forecast more than two hours old is not handed to the bots at all. *Weather data: MET
   Norway* — the sources are on the [licences page](Licenses#weather).
+- **A bot remembers your earlier games.** For each signed-in player at the table, the bot is given
+  your finished games against the same bot character, whatever name it sat under then: how many and
+  since when, the last one (its date, the scores and who else played), the one-on-one record, the
+  records and the current streak. Hidden games and games you removed from your list are left out.
 
 What the chat sends to the model provider is under [Your data](#your-data).
 
@@ -369,8 +373,11 @@ way:
   is deleted **7 days** after the game ends;
 - **with the language-model provider — only at a table where the host turned bot conversation on:**
   that table's chat messages and the game state the conversation needs are sent to the OpenRouter
-  service and to the model providers it routes requests to, under a zero-data-retention policy
-  only. Your e-mail address, password, identifier and IP address are not sent;
+  service and to the model providers it routes requests to, under a zero-data-retention policy only.
+  For each player at that table who is signed in to an account, the record of their earlier finished
+  games against the same bot character is sent too: dates, scores, results and the names of the
+  other players in those games; games a player has removed from their list are left out. Your e-mail
+  address, password, identifier and IP address are not sent;
 - your **right to return** to a table expires after **48 hours**; abandoned tables are swept after **72**
   (with a notification 12, 4 and 1 hour before);
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and

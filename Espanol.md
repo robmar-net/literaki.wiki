@@ -301,6 +301,11 @@ partida.* Está desactivado por defecto:
   previsión para coordenadas fijas de Varsovia a MET Norway; nunca pregunta, adivina ni guarda dónde
   está un jugador. Una previsión de más de dos horas no llega a los bots. *Datos meteorológicos: MET
   Norway* — las fuentes están en la [página de licencias](Licenses#weather).
+- **Un bot recuerda sus partidas anteriores.** Para cada jugador con sesión iniciada en la mesa, el
+  bot recibe sus partidas terminadas contra el mismo personaje de bot, con el nombre que tuviera
+  entonces: cuántas y desde cuándo, la última (su fecha, las puntuaciones y con quién más jugaron),
+  el balance de las partidas uno contra uno, los récords y la racha actual. Se omiten las partidas
+  ocultas y las que usted haya quitado de su lista.
 
 Lo que el chat envía al proveedor del modelo está en [Sus datos](#sus-datos).
 
@@ -374,8 +379,12 @@ cualquier caso:
 - **con el proveedor de modelos de lenguaje — solo en una mesa donde el anfitrión activó la
   conversación con bots:** los mensajes del chat de esa mesa y el estado de la partida necesario
   para la conversación se envían al servicio OpenRouter y a los proveedores de modelos a los que
-  este dirige las peticiones, únicamente bajo una política de no retención de datos. No se envían su
-  dirección de correo, su contraseña, su identificador ni su dirección IP;
+  este dirige las peticiones, únicamente bajo una política de no retención de datos. Para cada
+  jugador de esa mesa que haya iniciado sesión con una cuenta, también se envía el registro de sus
+  partidas terminadas anteriores contra el mismo personaje de bot: fechas, puntuaciones, resultados
+  y los nombres de los demás jugadores de esas partidas; se omiten las partidas que un jugador haya
+  quitado de su lista. No se envían su dirección de correo, su contraseña, su identificador ni su
+  dirección IP;
 - su **derecho a volver** a una mesa caduca a las **48 horas**; las mesas abandonadas se limpian a
   las **72** (con un aviso 12, 4 y 1 hora antes);
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
