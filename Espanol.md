@@ -1,5 +1,7 @@
 # Literaki
 
+🛠️ **[Cómo lo hacemos](How-we-build)** — cómo se construye esta aplicación, con agentes de IA *(página en inglés)*
+
 > [!WARNING]
 > **Proyecto en construcción.** Literaki todavía se está haciendo: algo puede fallar y
 > el aspecto cambiará. Disculpe las molestias — y gracias por la paciencia.

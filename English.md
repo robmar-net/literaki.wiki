@@ -1,5 +1,7 @@
 # Literaki
 
+🛠️ **[How we build it](How-we-build)** — how this application is written, with AI coding agents
+
 > [!WARNING]
 > **Work in progress.** Literaki is still being built: things may break and the look
 > will still change. Sorry about that — and thank you for your patience.

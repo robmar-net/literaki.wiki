@@ -1,5 +1,7 @@
 # Literaki
 
+🛠️ **[Jak to robimy](How-we-build)** — jak powstaje ta aplikacja, z pomocą agentów AI *(strona po angielsku)*
+
 > [!WARNING]
 > **Projekt w budowie.** Literaki dopiero powstają: coś może nie działać, a wygląd
 > jeszcze się zmieni. Przepraszamy — i dziękujemy za cierpliwość.

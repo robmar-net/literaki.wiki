@@ -28,6 +28,7 @@ Wersja iOS (nie rozpoczęta)
 
 ---
 
+🛠️ [How we build](How-we-build)
 🤖 [How the bots play](Bots)
 📄 [Licences](Licenses)
 🐛 [Issues](https://github.com/robmar-net/literaki/issues/new/choose)
