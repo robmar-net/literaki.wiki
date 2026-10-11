@@ -35,7 +35,7 @@ El material se forma con tres clases de datos, y **ninguna de las partes control
 | ingrediente | cuánto | de dónde |
 |---|---|---|
 | el secreto del servidor | 32 bytes | el generador criptográfico del sistema, sorteado **al crear la mesa**, antes de que llegue la primera semilla de un jugador |
-| la semilla del jugador | 16 bytes **de cada asiento** | su navegador, [`crypto.getRandomValues`](https://developer.mozilla.org/es/docs/Web/API/Crypto/getRandomValues), nueva cada vez que se sienta |
+| la semilla del jugador | 16 bytes **de cada asiento** | su navegador, [`crypto.getRandomValues`](https://developer.mozilla.org/es/docs/Web/API/Crypto/getRandomValues), nueva cada vez que se sienta; en el asiento de un bot, el servidor |
 | el identificador de la mesa | 16 bytes | el UUID de la mesa |
 
 **La imprevisibilidad viene de los dos primeros.** El identificador de la mesa no es aquí una fuente

@@ -24,7 +24,7 @@ Po zakończeniu gry gospodarz może od razu zaproponować kolejną partię.
 
 Nowy stolik zachowuje ustawienia poprzedniej gry, w tym m.in. liczbę miejsc, język, słownik, zegar i sposób sprawdzania słów.
 
-Jeżeli przy stole grały boty, pojawiają się również przy nowym stole. Gospodarz od razu zajmuje swoje miejsce, a pozostali gracze dostają zaproszenia i sami decydują, czy chcą dołączyć.
+Jeżeli przy stole grały boty, pojawiają się również przy nowym stole. Gospodarz od razu zajmuje swoje miejsce, a pozostali gracze z kontem dostają zaproszenia i sami decydują, czy chcą dołączyć.
 
 Działa zarówno dla gry dwóch osób, jak i dla większych stolików z dowolną kombinacją graczy, botów i wolnych miejsc.
 
@@ -61,7 +61,9 @@ Osobno zaznacza się:
 - akceptowane warianty czasu:
   - szybka,
   - godzinna,
-  - korespondencyjna,
+  - 24h,
+  - trzydniowa,
+  - tygodniowa,
   - bez zegara,
   - własna.
 
@@ -105,18 +107,9 @@ Nowy stolik zawsze zaczyna z ustawieniem **„Boty milczą”**, a rozmowę z bo
 
 ---
 
-## 🔜 🌍 Nowe języki interfejsu
+## ✅ 🌍 Nowe języki interfejsu
 
-**W planach.**
-
-Planowane jest dodanie kolejnych wersji językowych interfejsu:
-
-- 🇯🇵 japońskiej,
-- 🇰🇷 koreańskiej,
-- 🇻🇳 wietnamskiej,
-- 🇮🇹 włoskiej.
-
-Dotyczy to języka interfejsu — menu, przycisków, ustawień, komunikatów i dialogów. Dziś interfejs jest w sześciu językach: polskim, angielskim, hiszpańskim, ukraińskim, niemieckim i francuskim.
+**Już działa.** Interfejs jest w jedenastu językach — doszły japoński, koreański, wietnamski, włoski i chiński.
 
 Nie oznacza to automatycznego dodania nowych języków samej rozgrywki ani nowych słowników do gry.
 

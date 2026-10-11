@@ -16,9 +16,9 @@ clock, four playable languages. **No account needed.**
 
 ## Getting started
 
-1. Open **[literakilounge.com](https://literakilounge.com)** and click **New table**.
+1. Open **[literakilounge.com](https://literakilounge.com)** and click **New table** (on a phone: on the **Tables** tab).
 2. Set it up. Every option explains itself on the screen, and the form opens where your last table
-   left it — except the two questions about strangers, which always start from their careful answer.
+   left it.
 
    - **Language** — what *this server* plays, which it asks the server rather than deciding itself:
      polski, english, español and українська today. The language's **dictionary** is written under
@@ -29,9 +29,9 @@ clock, four playable languages. **No account needed.**
    - **Clock** — *Fast*, *One hour*, *Correspondence*, *Three-day*, *Week-long*, *No clock* or
      *Custom*, in that order, and each with its budget written beside it. Under the list one sentence
      says what the chosen one means, for example *1 h for the whole game, per player.*
-     *Three-day* and *Week-long* give each player 3 or 7 days for the whole game, but a move is due
-     at least once every 48 hours: miss it and you lose on time, exactly as when a budget runs out.
-     On your own turn your clock counts down to that 48-hour limit whenever it comes before the end
+     *Three-day* and *Week-long* give each player 3 or 7 days for the whole game, but a single move
+     has a time limit too: miss it and you lose on time, exactly as when a budget runs out.
+     On your own turn your clock counts down to that limit whenever it comes before the end
      of the whole budget.
      *Custom* is whole minutes, from one minute to twenty-four hours.
    - **Word checking** — *Auto-validation* or *Challenge*. What each one does to a game is on the
@@ -78,8 +78,7 @@ down, when somebody invites you to a game, when a game starts, and when a flag f
 ![A game in progress](images/game-en.png)
 
 Three regions: the **row above the board**, the **board with your rack and the controls under it**,
-and the **column beside the board**. On a phone there is no second column — the same cards stand in
-one run with the board.
+and the **column beside the board**. On a phone there is no second column.
 
 ### The row above the board
 
@@ -118,8 +117,7 @@ navy the review uses to mean *this is the one you picked out*. It reads *Remembe
 - **Ten a turn** is the ceiling: *Ten bookmarks a turn is the maximum.*
 - The list **goes when the turn goes**, exactly as the tiles you had laid out do. The bookmarks
   themselves are kept with the game — in this browser, and on the server so that another device
-  finds them. If that second part fails: *The bookmark is in this browser, but it did not reach the
-  server.*
+  finds them.
 - 🔴 **A bookmark is yours alone.** It is a move over your own rack, so it would say what you are
   holding; nobody else at the table can read it.
 
@@ -192,7 +190,7 @@ Under the controls stands a line naming the keys, and it is there for every play
 **↑↓←→** *moves the cursor*, **A–Z** *lays a tile*, **Shift + letter** *lays a blank*, **Space**
 *turns the direction* — the line says which way it is running now, *across →* or *down ↓* —
 **Enter** *commits the move*, **Backspace** *takes the last tile back*, **Esc** *takes the whole move
-back*, and **?** opens the *shortcut cheat sheet*. A whole move can be made without a pointer.
+back*. A whole move can be made without a pointer.
 
 ### The column beside the board
 
@@ -217,7 +215,7 @@ Short of players? **The host can put a machine on a free seat** — the **Add a 
 waiting room, and only the host sees it.
 
 - **A bot only plays with auto-validation.** It does not play the challenge window and cannot be
-  seated at a challenge table — the waiting room says so where the button would be.
+  seated at a challenge table.
 - **Somebody at the table has to be a person.** A table of nothing but bots will not start.
 - **It plays the same game you do** — the same connection, the same rules, the same clock. It sees
   nothing a player cannot.
@@ -287,7 +285,7 @@ Four things the table cannot say:
 *An experimental chat with AI bots, unrelated to the game engine or the result of the game.* It is
 off by default:
 
-- **You enrol first**, in **Settings** — *I take part in the bot chat test*. After that,
+- **You enrol first**, in **Settings**. After that,
   *Talking with the bots* appears when you open a table. *Talking with the bots (AI) is available to
   a signed-in host.*
 - **Whether the bots at a table talk is shown before you sit** and in the waiting room, and the host
@@ -312,7 +310,7 @@ What the chat sends to the model provider is under [Your data](#your-data).
 
 | | |
 |---|---|
-| **Interface** — 6 | polski · english · українська · français · deutsch · español |
+| **Interface** — 11 | polski · english · українська · français · deutsch · español · italiano · tiếng việt · 日本語 · 한국어 · 简体中文 |
 | **Game** — tiles and dictionary — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
 You choose the interface language for yourself and your browser remembers it. The game language is
@@ -346,7 +344,7 @@ photo at the table and on your card.* It is worth reading before you upload a fa
 
 Where it turns up:
 
-- the **start page**, in the corner beside your login — and that is the way into your own card;
+- the **start page**, in the corner beside your login;
 - your **player card**, where it takes the place of the letter tile;
 - the **seat strip** beside the board — on a wide screen everybody who has one; on a phone only the
   player whose turn it is, and at four seats not even that, because the chip is too narrow to hold a

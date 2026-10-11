@@ -35,7 +35,7 @@ The material is built from three kinds of data, and **no single party controls a
 | ingredient | how much | from where |
 |---|---|---|
 | the server's secret | 32 bytes | the system's cryptographic generator, drawn **when the table is created** — before the first player seed arrives |
-| a player seed | 16 bytes **from every seat** | your browser, [`crypto.getRandomValues`](https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues), fresh every time you sit down |
+| a player seed | 16 bytes **from every seat** | your browser, [`crypto.getRandomValues`](https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues), fresh every time you sit down; at a bot's seat — the server |
 | the table identifier | 16 bytes | the table's UUID |
 
 **The unpredictability comes from the first two.** The table identifier is not a source of

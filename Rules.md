@@ -23,8 +23,8 @@ A tile's colour is not arbitrary — it follows directly from its value:
 full pool, less what is on the board and on your own rack.
 
 These are **every** tile the English bag holds. Each language has its own set: the Spanish bag
-has no **k** or **w** at all, and the Polish one no **q**, **v** or **x** — a letter its
-dictionary does not need has no tile, and cannot be played.
+has no **k** or **w** at all, and the Polish one no **q**, **v** or **x** — a letter with no
+tile cannot be played, not even with a blank.
 
 ## Word squares
 
@@ -38,8 +38,8 @@ occupied square score without it.
 
 - Rack: **7 tiles**, refilled to seven after every move while the bag lasts.
 - In the bag at the start: all **100 tiles** from the table above.
-- Using your **whole rack** in one move is a **bingo**: **+50 points**, added **after** the word
-  multipliers. With a full rack that is seven tiles.
+- Playing **all seven tiles** in one move is a **bingo**: **+50 points**, added **after** the word
+  multipliers.
 
 ## Exchanging
 
@@ -63,10 +63,11 @@ hints are off: the risk runs both ways, as at a table with real tiles.
 
 ## How a game ends, and the final score
 
-A game ends in one of two ways:
+A game ends in one of three ways:
 
 1. **somebody goes out** — plays away every tile on their rack once the bag is empty;
-2. **silence** — every player still in the game has passed twice in a row.
+2. **silence** — every player still in the game has passed twice in a row;
+3. **one player is left** — everybody else has resigned or had their flag fall.
 
 Then the final score is settled:
 

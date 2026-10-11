@@ -22,7 +22,7 @@ Kolor płytki nie jest przypadkowy — wynika wprost z jej wartości:
 pełną pulę bez tego, co leży na planszy i co masz na stojaku.
 
 To są **wszystkie** płytki, jakie polski worek zawiera. Liter **q**, **v** i **x** nie ma w nim
-wcale — polski słownik ich nie potrzebuje, więc nie mają płytki i nie da się ich położyć.
+wcale — nie mają płytki, więc nie da się ich położyć, także blankiem.
 
 ## Pola słowne
 
@@ -36,8 +36,8 @@ zajęte pole liczą się już bez niej.
 
 - Stojak: **7 płytek**, uzupełniany do siedmiu po każdym ruchu, póki są w worku.
 - W worku na start: wszystkie **100 płytek** z tabeli wyżej.
-- Zużycie w jednym ruchu **całego stojaka** to **bingo**: **+50 punktów**, doliczane
-  **po** mnożnikach słownych. Przy pełnym stojaku to siedem płytek.
+- Położenie w jednym ruchu **wszystkich siedmiu płytek** to **bingo**: **+50 punktów**, doliczane
+  **po** mnożnikach słownych.
 
 ## Wymiana
 
@@ -62,10 +62,11 @@ z prawdziwymi płytkami.
 
 ## Koniec partii i punktacja końcowa
 
-Partia kończy się na jeden z dwóch sposobów:
+Partia kończy się na jeden z trzech sposobów:
 
 1. **ktoś wychodzi** — pozbywa się wszystkich płytek ze stojaka, gdy worek jest już pusty;
-2. **cisza** — każdy grający pod rząd dwa razy spasował.
+2. **cisza** — każdy grający pod rząd dwa razy spasował;
+3. **zostaje jeden gracz** — pozostali się poddali albo opadła im chorągiewka.
 
 Potem liczy się końcowe punkty:
 

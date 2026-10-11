@@ -16,10 +16,9 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
 
 ## Jak zacząć
 
-1. Wejdź na **[literakilounge.com](https://literakilounge.com)** i kliknij **Nowy stolik**.
+1. Wejdź na **[literakilounge.com](https://literakilounge.com)** i kliknij **Nowy stolik** (na telefonie: w zakładce **Stoliki**).
 2. Ustaw stolik. Każda opcja opisuje się na ekranie sama, a formularz otwiera się tam, gdzie
-   zostawił go poprzedni stolik — poza dwoma pytaniami o obcych, które zawsze wracają do
-   ostrożnej odpowiedzi.
+   zostawił go poprzedni stolik.
 
    - **Język** — to, w co gra *ten serwer*; klient pyta o to serwer, zamiast decydować sam:
      dziś polski, english, español i українська. Pod listą jest wypisany **słownik** tego języka —
@@ -30,9 +29,9 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
    - **Zegar** — *Szybka*, *Godzinna*, *24h*, *Trzydniowa*, *Tygodniowa*, *Bez zegara*
      albo *Własna*, w tej kolejności, a przy każdej wypisany jest jej budżet. Pod listą jedno zdanie
      mówi, co znaczy wybrany, na przykład *1 h na całą partię dla każdego gracza.*
-     *Trzydniowa* i *Tygodniowa* dają każdemu graczowi 3 albo 7 dni na całą partię, ale ruch trzeba
-     zrobić przynajmniej raz na 48 godzin: kto nie zdąży, przegrywa na czas, dokładnie tak, jak gdy
-     skończy mu się budżet. W Twojej turze zegar odlicza do tej granicy 48 godzin, jeśli wypada ona
+     *Trzydniowa* i *Tygodniowa* dają każdemu graczowi 3 albo 7 dni na całą partię, ale jeden ruch też
+     ma swój limit czasu: kto nie zdąży, przegrywa na czas, dokładnie tak, jak gdy
+     skończy mu się budżet. W Twojej turze zegar odlicza do tej granicy, jeśli wypada ona
      przed końcem całego budżetu.
      *Własna* to pełne minuty, od jednej minuty do dwudziestu czterech godzin.
    - **Sprawdzanie słów** — *Autowalidacja* albo *Kwestionowanie słów*. Co każde z nich robi partii,
@@ -78,7 +77,7 @@ konta, przypomnienie hasła i Twoje zdjęcie.
 ![Stolik w trakcie gry](images/game-pl.png)
 
 Trzy części: **wiersz nad planszą**, **plansza ze stojakiem i przyciskami pod nią** oraz **kolumna
-obok planszy**. Na telefonie drugiej kolumny nie ma — te same karty stoją w jednym ciągu z planszą.
+obok planszy**. Na telefonie drugiej kolumny nie ma.
 
 ### Wiersz nad planszą
 
@@ -116,8 +115,7 @@ Znak nosi podpis *Zapamiętaj ten ruch*.
   naciśniesz: *Pola tego ruchu nie są już wolne.* albo *Nie masz już na stojaku płytek tego ruchu.*
 - **Dziesięć na turę** to sufit: *Dziesięć zakładek na turę to maksimum.*
 - Lista **znika razem z turą**, dokładnie tak jak płytki, które ułożyłeś. Same zakładki zostają przy
-  partii — w tej przeglądarce i na serwerze, żeby znalazło je inne urządzenie. Gdy ta druga część się
-  nie uda: *Zakładka jest w tej przeglądarce, ale nie doszła na serwer.*
+  partii — w tej przeglądarce i na serwerze, żeby znalazło je inne urządzenie.
 - 🔴 **Zakładka jest tylko Twoja.** To ruch na własnym stojaku, więc powiedziałaby, co trzymasz;
   nikt inny przy stole jej nie przeczyta.
 
@@ -189,8 +187,8 @@ niezatwierdzony układ; zatwierdzonego ruchu nie cofa nikt.
 Pod przyciskami stoi wiersz z nazwami klawiszy, i widzi go każdy, kto ma miejsce przy stole:
 **↑↓←→** *przesuwa kursor*, **A–Ż** *kładzie płytkę*, **Shift + litera** *kładzie blank*, **Spacja**
 *obraca kierunek* — wiersz mówi, w którą stronę idzie teraz, *poziomo →* albo *pionowo ↓* —
-**Enter** *zatwierdza ruch*, **Backspace** *cofa ostatnią płytkę*, **Esc** *cofa cały ruch*, a **?**
-otwiera *ściągę ze skrótami*. Cały ruch da się zrobić bez wskaźnika.
+**Enter** *zatwierdza ruch*, **Backspace** *cofa ostatnią płytkę*, **Esc** *cofa cały ruch*.
+Cały ruch da się zrobić bez wskaźnika.
 
 ### Kolumna obok planszy
 
@@ -213,7 +211,7 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 **Dodaj bota** jest w poczekalni i widzi go tylko gospodarz.
 
 - **Bot gra tylko przy autowalidacji.** Nie kwestionuje słów i nie da się go posadzić przy stoliku
-  z kwestionowaniem — poczekalnia mówi o tym w miejscu przycisku.
+  z kwestionowaniem.
 - **Ktoś przy stoliku musi być człowiekiem.** Stolik z samych botów się nie zacznie.
 - **Bot gra w tę samą grę co Ty** — tym samym łączem, na tych samych zasadach i z tym samym
   zegarem. Nie widzi niczego, czego nie widzi gracz.
@@ -282,7 +280,7 @@ Cztery rzeczy, których tabela nie powie:
 *Eksperymentalny czat z botami AI, bez związku z silnikiem gry ani wynikiem partii.* Domyślnie jest
 wyłączony:
 
-- **Najpierw trzeba się zapisać**, w **Ustawieniach** — *Biorę udział w testach czatu z botami*.
+- **Najpierw trzeba się zapisać**, w **Ustawieniach**.
   Dopiero wtedy przy zakładaniu stolika pojawia się *Rozmowa z botami*. *Rozmowa z botami (AI) jest
   dostępna dla zalogowanego gospodarza.*
 - **To, czy boty przy stoliku rozmawiają, widać, zanim usiądziesz**, i w poczekalni, a gospodarz może
@@ -308,7 +306,7 @@ Co czat wysyła dostawcy modelu, opisuje [Twoje dane](#twoje-dane).
 
 | | |
 |---|---|
-| **Interfejs** — 6 | polski · english · українська · français · deutsch · español |
+| **Interfejs** — 11 | polski · english · українська · français · deutsch · español · italiano · tiếng việt · 日本語 · 한국어 · 简体中文 |
 | **Gra** — litery i słownik — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
 Język interfejsu wybierasz dla siebie i pamięta go przeglądarka. Język gry ustala się przy
@@ -341,7 +339,7 @@ na Twojej karcie.* Warto to przeczytać, zanim wgrasz twarz.
 
 Gdzie się pojawia:
 
-- na **stronie startowej**, w rogu obok Twojego loginu — i to jest wejście do Twojej karty;
+- na **stronie startowej**, w rogu obok Twojego loginu;
 - na **Twojej karcie gracza**, gdzie zastępuje kafelek z literą;
 - na **pasku miejsc** obok planszy — na szerokim ekranie u każdego, kto je ma; na telefonie tylko u
   gracza, który ma ruch, a przy czterech miejscach nawet u niego nie, bo w kafelku nie mieści się

@@ -16,10 +16,9 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 
 ## Cómo empezar
 
-1. Abra **[literakilounge.com](https://literakilounge.com)** y pulse **Mesa nueva**.
+1. Abra **[literakilounge.com](https://literakilounge.com)** y pulse **Mesa nueva** (en el teléfono: en la pestaña **Mesas**).
 2. Prepárela. Cada opción se explica sola en la pantalla, y el formulario se abre donde lo dejó su
-   mesa anterior, salvo las dos preguntas sobre desconocidos, que siempre vuelven a su respuesta
-   prudente.
+   mesa anterior.
 
    - **Idioma**: a lo que juega *este servidor*, que el cliente le pregunta en vez de decidirlo por
      su cuenta: hoy polski, english, español y українська. Debajo de la lista aparece el
@@ -31,9 +30,9 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
      *Sin reloj* o *Personalizado*, en ese orden, con su presupuesto escrito al lado. Debajo de la
      lista, una frase dice qué significa el elegido, por ejemplo *1 h para toda la partida, por
      jugador.* *De tres días* y *De una semana* dan a cada jugador 3 o 7 días para toda
-     la partida, pero hay que jugar al menos una vez cada 48 horas: quien no lo haga pierde por
+     la partida, pero cada jugada también tiene su límite de tiempo: quien no lo haga pierde por
      tiempo, exactamente como cuando se agota el presupuesto. En su propio turno, el reloj cuenta
-     hacia ese límite de 48 horas siempre que llegue antes que el final de todo el presupuesto.
+     hacia ese límite siempre que llegue antes que el final de todo el presupuesto.
      *Personalizado* son minutos enteros, de un minuto a veinticuatro horas.
    - **Comprobación de palabras**: *Validación automática* o *Impugnación*. Lo que cada una le hace a
      la partida está en la [página de reglas](Reglas#checking).
@@ -80,8 +79,7 @@ recuperar la contraseña y su foto.
 ![Una partida en curso](images/game-es.png)
 
 Tres zonas: la **fila sobre el tablero**, el **tablero con su atril y los botones debajo**, y la
-**columna junto al tablero**. En el teléfono no hay segunda columna: las mismas tarjetas van en una
-sola tira con el tablero.
+**columna junto al tablero**. En el teléfono no hay segunda columna.
 
 ### La fila sobre el tablero
 
@@ -121,7 +119,6 @@ esta jugada*.
 - **Diez por turno** es el techo: *Diez marcadores por turno es el máximo.*
 - La lista **se va con el turno**, igual que las fichas que había puesto. Los marcadores en sí se
   quedan con la partida: en este navegador y en el servidor, para que otro dispositivo los encuentre.
-  Si esa segunda parte falla: *El marcador está en este navegador, pero no llegó al servidor.*
 - 🔴 **Un marcador es solo suyo.** Es una jugada sobre su propio atril, así que diría lo que tiene;
   nadie más en la mesa puede leerlo.
 
@@ -194,7 +191,7 @@ Bajo los botones hay una fila con los nombres de las teclas, y la ve todo el que
 mesa: **↑↓←→** *mueve el cursor*, **A–Z** *coloca una ficha*, **Mayús + letra** *coloca un comodín*,
 **Espacio** *cambia la dirección* — la fila dice hacia dónde va ahora, *horizontal →* o *vertical ↓*
 — **Intro** *confirma la jugada*, **Retroceso** *retira la última ficha*, **Esc** *retira toda la
-jugada*, y **?** abre la *chuleta de atajos*. Una jugada entera se puede hacer sin puntero.
+jugada*. Una jugada entera se puede hacer sin puntero.
 
 ### La columna junto al tablero
 
@@ -219,7 +216,7 @@ jugada*, y **?** abre la *chuleta de atajos*. Una jugada entera se puede hacer s
 **Añadir un bot** está en la sala de espera y solo lo ve el anfitrión.
 
 - **Un bot solo juega con validación automática.** No impugna palabras y no se le puede sentar en
-  una mesa con impugnación: la sala de espera lo dice donde estaría el botón.
+  una mesa con impugnación.
 - **Alguien en la mesa tiene que ser una persona.** Una mesa de solo bots no arranca.
 - **Juega la misma partida que usted**: la misma conexión, las mismas reglas, el mismo reloj. No ve
   nada que no vea un jugador.
@@ -289,7 +286,7 @@ Cuatro cosas que la tabla no dice:
 *Un chat experimental con bots de IA, sin relación con el motor del juego ni con el resultado de la
 partida.* Está desactivado por defecto:
 
-- **Primero hay que inscribirse**, en **Ajustes** — *Participo en la prueba del chat con bots*.
+- **Primero hay que inscribirse**, en **Ajustes**.
   Solo entonces aparece *Conversación con los bots* al abrir una mesa. *La conversación con los
   bots (IA) está disponible para un anfitrión con sesión iniciada.*
 - **Si los bots de una mesa hablan se muestra antes de sentarse** y en la sala de espera, y el
@@ -315,7 +312,7 @@ Lo que el chat envía al proveedor del modelo está en [Sus datos](#sus-datos).
 
 | | |
 |---|---|
-| **Interfaz** — 6 | polski · english · українська · français · deutsch · español |
+| **Interfaz** — 11 | polski · english · українська · français · deutsch · español · italiano · tiếng việt · 日本語 · 한국어 · 简体中文 |
 | **Partida** — fichas y diccionario — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
 El idioma de la interfaz lo elige usted y su navegador lo recuerda. El idioma de la partida se fija
@@ -349,8 +346,7 @@ mesa y en tu ficha.* Conviene leerlo antes de subir una cara.
 
 Dónde aparece:
 
-- en la **página de inicio**, en la esquina junto a su nombre de acceso, que es por donde se entra
-  a su propia ficha;
+- en la **página de inicio**, en la esquina junto a su nombre de acceso;
 - en su **ficha de jugador**, donde ocupa el lugar de la ficha con letra;
 - en la **tira de sitios** junto al tablero: en una pantalla ancha, todo el que la tenga; en un
   teléfono, solo el jugador a quien le toca, y con cuatro sitios ni siquiera él, porque en la casilla

@@ -23,7 +23,7 @@ El color de una ficha no es arbitrario: se deriva de su valor.
 las fichas, menos el tablero y su atril.
 
 Estas son **todas** las fichas que contiene la bolsa española. Las letras **k** y **w** no están
-en ella: el diccionario español no las necesita, así que no tienen ficha y no se pueden jugar.
+en ella: no tienen ficha, así que no se pueden jugar, ni siquiera con el comodín.
 
 ## Casillas de palabra
 
@@ -37,8 +37,8 @@ posteriores que pasen por una casilla ocupada puntúan sin ella.
 
 - Atril: **7 fichas**, repuesto hasta siete tras cada jugada mientras quede bolsa.
 - En la bolsa al empezar: las **100 fichas** de la tabla anterior.
-- Usar **todo el atril** en una jugada es un **bingo**: **+50 puntos**, sumados **después** de los
-  multiplicadores de palabra. Con el atril lleno son siete fichas.
+- Colocar **las siete fichas** en una jugada es un **bingo**: **+50 puntos**, sumados **después** de los
+  multiplicadores de palabra.
 
 ## Cambiar fichas
 
@@ -63,10 +63,11 @@ mesa con fichas de verdad.
 
 ## Cómo termina la partida y el recuento final
 
-La partida termina de dos maneras:
+La partida termina de tres maneras:
 
 1. **alguien se queda sin fichas** — juega todas las de su atril con la bolsa ya vacía;
-2. **silencio** — todos los jugadores que siguen en la partida han pasado dos veces seguidas.
+2. **silencio** — todos los jugadores que siguen en la partida han pasado dos veces seguidas;
+3. **queda un solo jugador** — todos los demás se han retirado o han agotado su reloj.
 
 Después se ajusta el resultado:
 

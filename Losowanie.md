@@ -33,7 +33,7 @@ Materiał powstaje z trzech rodzajów danych i **żadna ze stron nie kontroluje 
 | składnik | ile | skąd |
 |---|---|---|
 | sekret serwera | 32 bajty | systemowy generator kryptograficzny, losowany **przy zakładaniu stolika** — zanim dotrze pierwsze ziarno gracza |
-| ziarno gracza | po 16 bajtów **z każdego miejsca** | Twoja przeglądarka, [`crypto.getRandomValues`](https://developer.mozilla.org/pl/docs/Web/API/Crypto/getRandomValues), świeże za każdym razem, gdy siadasz |
+| ziarno gracza | po 16 bajtów **z każdego miejsca** | Twoja przeglądarka, [`crypto.getRandomValues`](https://developer.mozilla.org/pl/docs/Web/API/Crypto/getRandomValues), świeże za każdym razem, gdy siadasz; przy miejscu bota — serwer |
 | identyfikator stolika | 16 bajtów | UUID stolika |
 
 **Nieprzewidywalność bierze się z pierwszych dwóch.** Identyfikator stolika nie jest tu źródłem
