@@ -61,6 +61,18 @@ validez están activos, así que verá si la palabra pasa antes de confirmarla.
 un turno. Los avisos de validez están desactivados: el riesgo corre en ambos sentidos, como en una
 mesa con fichas de verdad.
 
+### Qué diccionario decide
+
+Para el polaco, al crear una mesa eliges una de tres listas de palabras. La predeterminada es
+**SJP**, la lista de sjp.pl usada hasta ahora. Las otras dos, **STANDARD** y **BROAD**, las
+construimos nosotros: STANDARD sin formas arcaicas, BROAD con ellas. Una mesa conserva su lista
+durante toda la partida, y los bots juegan con la misma. La elección se ofrece solo al crear la
+mesa: en el salón no cambia nada.
+
+Cómo se construyeron nuestras listas, y los criterios con los que se juzgó cada palabra, está
+documentado en la [wiki del proyecto del diccionario](https://github.com/robmar-net/literaki-slownik/wiki).
+Las condiciones de licencia están en la página [Licenses](Licenses).
+
 ## Cómo termina la partida y el recuento final
 
 La partida termina de tres maneras:

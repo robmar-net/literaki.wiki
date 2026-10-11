@@ -61,6 +61,17 @@ you can see whether a word will pass before you commit it.
 **Challenge** — *the next player may challenge the word*. A wrong challenge costs a turn. Legality
 hints are off: the risk runs both ways, as at a table with real tiles.
 
+### Which dictionary decides
+
+For Polish, you pick one of three word lists when you create a table. The default is **SJP**, the
+sjp.pl list used until now. The other two, **STANDARD** and **BROAD**, we build ourselves: STANDARD
+without archaic forms, BROAD including them. A table keeps its list for the whole game, and bots
+play the same one. The choice is offered only at table creation — nothing in the salon changes.
+
+How our lists were built, and the criteria every word was judged against, is written up on the
+[dictionary project's wiki](https://github.com/robmar-net/literaki-slownik/wiki). The licence terms
+are on the [Licenses](Licenses) page.
+
 ## How a game ends, and the final score
 
 A game ends in one of three ways:

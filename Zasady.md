@@ -60,6 +60,17 @@ więc widzisz, czy słowo przejdzie, zanim je zatwierdzisz.
 kosztuje kolejkę. Podpowiedź legalności jest wyłączona: ryzyko jest po obu stronach, jak przy stole
 z prawdziwymi płytkami.
 
+### Który słownik decyduje
+
+Dla polskiego, zakładając stolik, wybierasz jedną z trzech list słów. Domyślna jest **SJP** — lista
+z sjp.pl, używana dotychczas. Dwie pozostałe, **STANDARD** i **BROAD**, budujemy sami: STANDARD bez
+form dawnych, BROAD razem z nimi. Stolik zostaje przy swojej liście do końca gry, a boty grają tą
+samą. Wybór jest tylko przy zakładaniu stolika — w salonie nic się nie zmienia.
+
+Jak powstały nasze listy i według jakich kryteriów oceniane było każde słowo, opisuje
+[wiki projektu słownikowego](https://github.com/robmar-net/literaki-slownik/wiki). Warunki licencji
+są na stronie [Licenses](Licenses).
+
 ## Koniec partii i punktacja końcowa
 
 Partia kończy się na jeden z trzech sposobów:
