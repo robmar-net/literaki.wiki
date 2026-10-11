@@ -7,8 +7,9 @@ summary that discharges the attribution the licences require.*
 
 ## The word lists
 
-The words this game is played with are **not mine**. Four third-party lists, each under its own
-licence, none of them covered by the licence of the game.
+The words this game is played with are **not mine**. Six lists, each under its own licence, none of
+them covered by the licence of the game — four from third parties, and two built by a project of
+ours from third-party sources.
 
 ### polski — SJP.pl
 
@@ -19,6 +20,32 @@ licence, none of them covered by the licence of the game.
   CC BY 4.0.
 - **Used exactly as published.** No entry added, removed or rewritten.
 - ⚠️ **The word *meanings* the game shows are not this list and not CC BY 4.0** — see below.
+
+### polski — STANDARD and BROAD
+
+Two independent Polish lists, built by our own subproject
+[literaki-slownik](https://github.com/robmar-net/literaki-slownik) rather than taken from a
+dictionary site. **How they were built, and the criteria every word was judged against, is written
+up on that project's own wiki: <https://github.com/robmar-net/literaki-slownik/wiki>** — including
+what was deliberately left out and why.
+
+- **Source:** release `v29`, built 2026-10-11. `LL-PL-STANDARD` 3 090 194 entries, `LL-PL-BROAD`
+  3 479 364 entries. STANDARD is BROAD without archaic forms, following 2026 spelling.
+- **Built from:** SGJP, *Słownik gramatyczny języka polskiego* (text export of 2026-08-23), under
+  BSD-2-Clause; and KWJP, under **Creative Commons Attribution 4.0 International** —
+  <https://creativecommons.org/licenses/by/4.0/>.
+- **Licence:** the more demanding of the two sources governs what we must do. CC BY 4.0 requires
+  attribution, and the permissive source does not relieve us of it. The subproject's own code is
+  BSD-2-Clause and its own documentation CC BY 4.0; neither grants rights over the source material.
+- **Attribution:** word lists built by the literaki-slownik project from SGJP (Zygmunt Saloni,
+  Marcin Woliński, Robert Wołosz, Witold Gruszczyński, Danuta Skowrońska, Zbigniew Bronk) and from
+  KWJP. Full provenance, the operations applied and the known limitations travel with the release as
+  `ATTRIBUTIONS.md` and `LIMITATIONS.md`.
+- **Two independent builds produced identical files** (`readiness: VERIFIED`), and the build refuses
+  to write an artefact unless every word of the source list is found in the result.
+- ⚠️ **The word *meanings* the game shows come from sjp.pl whichever list you play on** — see below.
+  A word these lists accept and sjp.pl has no entry for is shown with no explanation, which is a
+  fact about the explanation source and not about whether the word was legal.
 
 ### english — ENABLE1
 
