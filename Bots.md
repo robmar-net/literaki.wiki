@@ -24,6 +24,8 @@ they decide.
 | **Grażyna** | The best move by score plus the value of the tiles she keeps. She never misses one. |
 | **Żubr** | The strongest: the only one that plays each candidate out over many sampled positions and solves the endgame exactly. Below. |
 
+> **Wkrótce, tylko w grze po polsku: jakie słowa zna bot.** Przy stole ze słownikiem STANDARD albo BROAD bot będzie szukał ruchów tylko wśród popularnych słów, żeby grał bardziej jak człowiek. Janko, Gniewko i Jagienka: [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0) (najczęstsze słowa). Bà Triệu, Brynhildr, Thalia i Grażyna: [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP) (słowa częste w tekstach). Żubr: cały słownik stołu. Każde słowo nadal sprawdza słownik stołu ([STANDARD](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-STANDARD), [BROAD](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-BROAD)). Przy słowniku SJP nic się nie zmienia. Ile to kosztuje bota: [Boty na mniejszych słownikach](https://github.com/robmar-net/literaki-slownik/wiki/Boty-na-mniejszych-slownikach).
+
 **Four of them look one move ahead** over the moves they noticed — Gniewko, Jagienka, Brynhildr and
 Grażyna. Janko is left out on cost, Thalia on purpose, and Żubr searches differently.
 
