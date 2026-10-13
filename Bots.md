@@ -36,8 +36,8 @@ they feel completely different across the board.
 
 **The table's word list matters too.** At a Polish table on STANDARD or BROAD every level but Żubr
 knows only common words (the note above), so its figure there is lower: Janko and Gniewko by about
-10 points, because their ceiling bounds them anyway; Brynhildr, Thalia and Grażyna by 30–40; Jagienka
-by about 70. Those figures are measured against a Brynhildr who knows only common words too.
+10 points, because their ceiling bounds them anyway; Jagienka, Brynhildr, Thalia and Grażyna by
+30–40. Those figures are measured against a Brynhildr who knows only common words too.
 
 ## Żubr
 
