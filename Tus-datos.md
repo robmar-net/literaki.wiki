@@ -20,7 +20,7 @@ cualquier caso:
   quitado de su lista. No se envían su dirección de correo, su contraseña, su identificador ni su
   dirección IP;
 - su **derecho a volver** a una mesa caduca a las **48 horas**; las mesas abandonadas se limpian a
-  las **72** (con un aviso 12, 4 y 1 hora antes);
+  los **siete días** (con un aviso 12, 4 y 1 hora antes);
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
   mantiene consultables durante **7 días** y no declara una retención mayor.
 

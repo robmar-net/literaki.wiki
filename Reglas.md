@@ -73,6 +73,16 @@ Cómo se construyeron nuestras listas, y los criterios con los que se juzgó cad
 documentado en la [wiki del proyecto del diccionario](https://github.com/robmar-net/literaki-slownik/wiki).
 Las condiciones de licencia están en la página [Licenses](Licenses).
 
+## Reloj
+
+Una mesa puede tener reloj o no. Si lo tiene, cada jugador recibe un tiempo para toda la partida, y
+el reloj lo descuenta solo durante sus turnos. Quien se queda sin tiempo sale de la partida y no
+puede ganarla: sus puntos se mantienen, pero ya no puede ganar.
+
+Con los relojes más largos hay además un límite aparte para cada jugada, independiente de ese
+tiempo. Las variantes y sus tiempos se ven al crear una mesa y en la ayuda, en el tema «Reloj»: ahí
+siempre están al día.
+
 ## Cómo termina la partida y el recuento final
 
 La partida termina de tres maneras:

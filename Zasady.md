@@ -71,6 +71,15 @@ Jak powstały nasze listy i według jakich kryteriów oceniane było każde sło
 [wiki projektu słownikowego](https://github.com/robmar-net/literaki-slownik/wiki). Warunki licencji
 są na stronie [Licenses](Licenses).
 
+## Zegar
+
+Stolik może mieć zegar albo nie. Jeśli ma, każdy gracz dostaje budżet na całą partię, a zegar
+odlicza go tylko w jego turach. Kto przekroczy czas, odpada z partii i nie może jej wygrać —
+punkty zostają, ale wygrać już nie można.
+
+Przy dłuższych zegarach dochodzi osobny limit na jeden ruch, niezależny od budżetu. Warianty i ich
+czasy widać przy zakładaniu stolika i w Pomocy, w temacie „Zegar" — tam są zawsze aktualne.
+
 ## Koniec partii i punktacja końcowa
 
 Partia kończy się na jeden z trzech sposobów:

@@ -16,8 +16,8 @@ way:
   games against the same bot character is sent too: dates, scores, results and the names of the
   other players in those games; games a player has removed from their list are left out. Your e-mail
   address, password, identifier and IP address are not sent;
-- your **right to return** to a table expires after **48 hours**; abandoned tables are swept after **72**
-  (with a notification 12, 4 and 1 hour before);
+- your **right to return** to a table expires after **48 hours**; abandoned tables are swept after
+  **seven days** (with a notification 12, 4 and 1 hour before);
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and
   states no longer retention.
 

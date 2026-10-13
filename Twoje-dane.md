@@ -16,8 +16,8 @@ Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak
   postacią bota: daty, wyniki, rozstrzygnięcia oraz imiona pozostałych graczy w tych partiach;
   partie, które gracz usunął ze swojej listy, są pomijane. Nie są wysyłane Twój adres e-mail, hasło,
   identyfikator ani adres IP;
-- **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po **72**
-  (powiadomienie przychodzi 12, 4 i 1 godzinę wcześniej);
+- **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po
+  **siedmiu dniach** (powiadomienie przychodzi 12, 4 i 1 godzinę wcześniej);
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez
   **7 dni** i żadnej dłuższej retencji nie deklaruje.
 

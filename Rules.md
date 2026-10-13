@@ -72,6 +72,16 @@ How our lists were built, and the criteria every word was judged against, is wri
 [dictionary project's wiki](https://github.com/robmar-net/literaki-slownik/wiki). The licence terms
 are on the [Licenses](Licenses) page.
 
+## Clock
+
+A table may have a clock or not. If it does, each player gets a budget for the whole game, and the
+clock counts it down only during their own turns. A player who runs out of time drops out of the
+game and cannot win it — their points stay, but they can no longer win.
+
+Longer clocks add a separate limit on a single move, independent of the budget. The variants and
+their times are shown when you set up a table and in Help, under the topic "Clock" — they are always
+up to date there.
+
 ## How a game ends, and the final score
 
 A game ends in one of three ways:
