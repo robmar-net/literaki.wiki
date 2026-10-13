@@ -8,7 +8,8 @@ code is guarded against one.
 
 The eight levels and their figures are on the [start page](English#bots); six of them also carry their
 current figure beside their name in the waiting room, and **that is the source**; Bà Triệu and Żubr
-carry a note instead. This page is how
+carry a note instead. At a Polish table on the STANDARD or BROAD word list the figures are lower,
+because the bots there know fewer words; the [Polish page](Home#osiem-poziomów) has both columns. This page is how
 they decide.
 
 ## What actually separates the levels
@@ -32,6 +33,11 @@ Grażyna. Janko is left out on cost, Thalia on purpose, and Żubr searches diffe
 A weaker level is not always a blinder one: Janko and Gniewko see everything Grażyna sees and
 decline it, while Jagienka and Brynhildr genuinely overlook moves. Both make a weaker opponent, and
 they feel completely different across the board.
+
+**The table's word list matters too.** At a Polish table on STANDARD or BROAD every level but Żubr
+knows only common words (the note above), so its figure there is lower: Janko and Gniewko by about
+10 points, because their ceiling bounds them anyway; Brynhildr, Thalia and Grażyna by 30–40; Jagienka
+by about 70. Those figures are measured against a Brynhildr who knows only common words too.
 
 ## Żubr
 
@@ -78,6 +84,8 @@ scores about as many points as Grażyna, and Brynhildr scores 10 to 14 fewer aga
 (Polish, English, Spanish, Ukrainian), against Grażyna's 89 %, 89 %, 85 % and 89 %. In Ukrainian that
 win-share advantage is small and **not established**; the point advantage holds in every language.
 
+At a Polish table on STANDARD or BROAD she is the only level that knows the table's whole list.
+
 By temperament she is a friendly, fearless soldier, and she talks that way in the bot chat.
 
 ## How the figures are measured
@@ -94,6 +102,9 @@ By temperament she is a friendly, fearless soldier, and she talks that way in th
   interval. The figures on the cards are those readings, rounded.
 - **The rules are fixed before the run**: how many games, when to stop, what counts as better. When
   a result passes on strength and fails on cost, that call is made openly rather than quietly.
+- **A second Polish ladder, on STANDARD,** measured with the common-word lists in force (Brynhildr
+  among them). A BROAD table shows the same figures. Its control is still Brynhildr against Brynhildr
+  on the SJP list.
 - **6000 games per pair** for the ladder, every level against the common opponent, in each of the
   four languages (Żubr in Polish: 1500).
 

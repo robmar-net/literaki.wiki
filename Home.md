@@ -212,7 +212,8 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 
 - **Bot gra tylko przy autowalidacji.** Nie kwestionuje słów i nie da się go posadzić przy stoliku
   z kwestionowaniem.
-- **Ktoś przy stoliku musi być człowiekiem.** Stolik z samych botów się nie zacznie.
+- **Stolik może być z samych botów.** Gospodarz może posadzić bota na każdym miejscu i tylko oglądać partię.
+- **Przy słowniku STANDARD albo BROAD boty znają tylko popularne słowa.** Janko, Gniewko i Jagienka grają słowami z [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0), Bà Triệu, Brynhildr, Thalia i Grażyna słowami z [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP); Żubr zna cały słownik stołu. Każde słowo nadal sprawdza słownik stołu. Przy SJP nic się nie zmienia.
 - **Bot gra w tę samą grę co Ty** — tym samym łączem, na tych samych zasadach i z tym samym
   zegarem. Nie widzi niczego, czego nie widzi gracz.
 - **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
@@ -221,26 +222,28 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 ### Osiem poziomów
 
 Od najsłabszego. Liczby są z partii przeciw Brynhildr przy polskim stoliku, bo wynik bez podanego
-przeciwnika nic nie znaczy. **Aplikacja pokazuje te same liczby przy nazwie bota**; przy Bà Triệu
-i Żubr ma zamiast liczby krótki opis:
+przeciwnika nic nie znaczy. Są dwie kolumny: dla słownika SJP i dla STANDARD lub BROAD, gdzie boty
+znają mniej słów (także Brynhildr). **Aplikacja pokazuje przy nazwie bota liczbę dla słownika
+stołu**; przy Bà Triệu i Żubr ma zamiast liczby krótki opis:
 
-| | poziom | punktów na partię z Brynhildr |
-|---|---|---|
-| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
-| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
-| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 |
-| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 |
-| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 |
-| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 |
-| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
-| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 |
+| | poziom | z Brynhildr, słownik SJP | z Brynhildr, STANDARD lub BROAD |
+|---|---|---|---|
+| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 | ≈ 90 |
+| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 | ≈ 130 |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 | ≈ 180 |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 | nie mierzono |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 | ≈ 330 |
+| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 | ≈ 400 |
+| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 | ≈ 410 |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 | nie mierzono |
 
 **Żubr to ósmy poziom i można ją wybrać.** Jest najmocniejsza i wciąż rozwijana; nad ruchem myśli
 sekundy. Punktów zdobywa tyle co Grażyna, a mimo to jest silniejsza, bo **przeciwnik zdobywa przy
 niej mniej** — Brynhildr około 14 punktów na partię mniej. Dlatego Żubr częściej wygrywa: około
 92 % partii z Brynhildr, Grażyna 89 %. Pozostałe boty wybierają ruch po punktach i co najwyżej
 szybkim spojrzeniu naprzód; Żubr rozgrywa najlepsze ruchy na wielu odgadniętych stojakach
-przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Więcej —
+przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Przy słowniku STANDARD albo BROAD
+tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same popularne słowa. Więcej —
 [How the bots play](Bots) *(po angielsku)*.
 
 > [!WARNING]

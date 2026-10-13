@@ -216,7 +216,8 @@ waiting room, and only the host sees it.
 
 - **A bot only plays with auto-validation.** It does not play the challenge window and cannot be
   seated at a challenge table.
-- **Somebody at the table has to be a person.** A table of nothing but bots will not start.
+- **A table can be all bots.** The host can seat a bot in every seat and just watch.
+- **At a Polish table on the STANDARD or BROAD word list, bots know only common words** ([POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP) or [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0)); Żubr knows the whole list. Their figures there are lower; see [How the bots play](Bots). Nothing changes in English.
 - **It plays the same game you do** — the same connection, the same rules, the same clock. It sees
   nothing a player cannot.
 - **If a bot goes quiet, its turn passes rather than its seat.** After a minute without a move the
