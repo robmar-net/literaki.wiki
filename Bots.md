@@ -6,10 +6,10 @@ Every bot sees exactly what you see: its own rack, the board, the history, and h
 still unseen. It never sees your rack or the order of the bag — a leak would be a defect, and the
 code is guarded against one.
 
-The eight levels and their figures are on the [start page](English#bots); six of them also carry their
+The eight levels and their figures are on [Playing with bots](Playing-bots); six of them also carry their
 current figure beside their name in the waiting room, and **that is the source**; Bà Triệu and Żubr
 carry a note instead. At a Polish table on the STANDARD or BROAD word list the figures are lower,
-because the bots there know fewer words; the [Polish page](Home#osiem-poziomów) has both columns. This page is how
+because the bots there know fewer words; the [Polish page](Boty) has both columns. This page is how
 they decide.
 
 ## What actually separates the levels

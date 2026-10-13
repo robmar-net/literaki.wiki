@@ -15,16 +15,16 @@ Wersja iOS (nie rozpoczęta)
 ---
 
 **Polski**
-[Start](Home) · [Zasady](Zasady) · [Losowanie](Losowanie) · [Kontakt](Kontakt)
+[Start](Home) · [Zasady](Zasady) · [Boty](Boty) · [Losowanie](Losowanie) · [Twoje dane](Twoje-dane) · [Kontakt](Kontakt)
 
 **English**
-[Start](English) · [Rules](Rules) · [Randomness](Randomness) · [Contact](Contact)
+[Start](English) · [Rules](Rules) · [Bots](Playing-bots) · [Randomness](Randomness) · [Your data](Your-data) · [Contact](Contact)
 
 **Español**
-[Inicio](Espanol) · [Reglas](Reglas) · [Sorteo](Sorteo) · [Contacto](Contacto)
+[Inicio](Espanol) · [Reglas](Reglas) · [Bots](Jugar-con-bots) · [Sorteo](Sorteo) · [Sus datos](Tus-datos) · [Contacto](Contacto)
 
 **Українська**
-[Початок](Ukrainska) · [Правила](Pravyla) · [Випадковість](Vypadkovist) · [Контакти](Kontakty)
+[Початок](Ukrainska) · [Правила](Pravyla) · [Боти](Hra-z-botamy) · [Випадковість](Vypadkovist) · [Ваші дані](Vashi-dani) · [Контакти](Kontakty)
 
 ---
 

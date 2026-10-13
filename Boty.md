@@ -1,0 +1,101 @@
+# Boty
+
+← [Start](Home)
+
+Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu bota** — przycisk
+**Dodaj bota** jest w poczekalni i widzi go tylko gospodarz.
+
+- **Bot gra tylko przy autowalidacji.** Nie kwestionuje słów i nie da się go posadzić przy stoliku
+  z kwestionowaniem.
+- **Stolik może być z samych botów.** Gospodarz może posadzić bota na każdym miejscu i tylko oglądać partię.
+- **Przy słowniku STANDARD albo BROAD boty znają tylko popularne słowa.** Janko, Gniewko i Jagienka grają słowami z [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0), Bà Triệu, Brynhildr, Thalia i Grażyna słowami z [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP); Żubr zna cały słownik stołu. Każde słowo nadal sprawdza słownik stołu. Przy SJP nic się nie zmienia.
+- **Bot gra w tę samą grę co Ty** — tym samym łączem, na tych samych zasadach i z tym samym
+  zegarem. Nie widzi niczego, czego nie widzi gracz.
+- **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
+  pasuje za niego; bot zostaje w grze i zachowuje punkty.
+
+## Osiem poziomów
+
+Od najsłabszego. Liczby są z partii przeciw Brynhildr przy polskim stoliku, bo wynik bez podanego
+przeciwnika nic nie znaczy. Są dwie kolumny: dla słownika SJP i dla STANDARD lub BROAD, gdzie boty
+znają mniej słów (także Brynhildr). **Aplikacja pokazuje przy nazwie bota liczbę dla słownika
+stołu**; przy Bà Triệu i Żubr ma zamiast liczby krótki opis:
+
+| | poziom | z Brynhildr, słownik SJP | z Brynhildr, STANDARD lub BROAD |
+|---|---|---|---|
+| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 | ≈ 90 |
+| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 | ≈ 130 |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 | ≈ 180 |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 | nie mierzono |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 | ≈ 330 |
+| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 | ≈ 400 |
+| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 | ≈ 410 |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 | nie mierzono |
+
+**Żubr to ósmy poziom i można ją wybrać.** Jest najmocniejsza i wciąż rozwijana; nad ruchem myśli
+sekundy. Punktów zdobywa tyle co Grażyna, a mimo to jest silniejsza, bo **przeciwnik zdobywa przy
+niej mniej** — Brynhildr około 14 punktów na partię mniej. Dlatego Żubr częściej wygrywa: około
+92 % partii z Brynhildr, Grażyna 89 %. Pozostałe boty wybierają ruch po punktach i co najwyżej
+szybkim spojrzeniu naprzód; Żubr rozgrywa najlepsze ruchy na wielu odgadniętych stojakach
+przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Przy słowniku STANDARD albo BROAD
+tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same popularne słowa. Więcej —
+[How the bots play](Bots) *(po angielsku)*.
+
+> [!WARNING]
+> **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
+> nieaktualna. **Aktualną liczbę sześć botów ma przy swojej nazwie w poczekalni**, i to jest źródło.
+> Bà Triệu i Żubr mają tam zamiast niej krótką notkę, więc dla nich jedyną liczbą jest tabela wyżej.
+
+Ta sama Brynhildr przeciw Jankowi zdobywa **500**, a przeciw Grażynie **330**: ten sam bot, sto
+siedemdziesiąt punktów różnicy. **Poziom nie ma jednej średniej** — silniejszy przeciwnik zabiera
+planszę i płytki.
+
+Cztery rzeczy, których tabela nie powie:
+
+- **Janko i Gniewko są do nauki, a partia z nimi trwa wyraźnie dłużej.** Kładą mniej płytek na
+  turę, więc worek pustoszeje wolniej i ruchów jest sporo więcej. To jedyna zmiana, którą czuć od
+  razu.
+- **Słabszy bot nie zawsze gorzej widzi.** Janko i Gniewko widzą wszystkie ruchy, które widzi
+  Grażyna, i odmawiają tych wysoko punktowanych; Jagienka i Brynhildr naprawdę przegapiają ruchy.
+  Jedno i drugie daje słabszego przeciwnika, ale przy planszy czuć to zupełnie inaczej.
+- **Thalia i Grażyna mają tę samą liczbę i to nie pomyłka.** Grażyna jest odrobinę silniejsza, ale
+  różnica, która naprawdę je dzieli, to zamiar: Thalia **celowo** zostawia otwarte pola premii
+  słownej — mniej więcej trzy razy częściej niż Grażyna — i płaci za to kilka punktów na partię.
+  W aplikacji ma to dopisane przy nazwie.
+- **Bà Triệu to nie poziom, tylko mieszanka.** Przed każdym ruchem losuje jeden z sześciu pozostałych
+  silników i gra jak on, więc dwie partie z nią są do siebie mniej podobne niż dwie partie z
+  kimkolwiek innym, a w aplikacji zamiast liczby ma *Zobacz i oceń samodzielnie*. Widać to też z
+  drugiej strony: Brynhildr zdobywa przeciw niej prawie 20 punktów więcej niż przeciw drugiej
+  Brynhildr, bo mieszanka zostawia na planszy więcej niż jeden równy gracz o tej samej średniej.
+
+> [!NOTE]
+> To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**, a wynik gracza leży gdzieś
+> między tymi wierszami. Każda strona języka podaje liczby ze stolików w swoim języku — te są
+> z polskich.
+
+## Czat z botami (test)
+
+*Eksperymentalny czat z botami AI, bez związku z silnikiem gry ani wynikiem partii.* Domyślnie jest
+wyłączony:
+
+- **Najpierw trzeba się zapisać**, w **Ustawieniach**.
+  Dopiero wtedy przy zakładaniu stolika pojawia się *Rozmowa z botami*. *Rozmowa z botami (AI) jest
+  dostępna dla zalogowanego gospodarza.*
+- **To, czy boty przy stoliku rozmawiają, widać, zanim usiądziesz**, i w poczekalni, a gospodarz może
+  wyłączyć rozmowę w trakcie gry.
+- **Sama gra się nie zmienia.** *Zawsze grają przy użyciu zwykłego silnika gry, bez udziału AI; AI
+  służy tylko do rozmowy.*
+- *Boty to modele językowe, nie rozumne osoby. Mogą się mylić, zmyślać i źle rozumieć sytuację.*
+  *Czat jest tylko dla osób pełnoletnich. Wszyscy przy stole muszą wiedzieć, że rozmawiają z
+  botami, i zgodzić się na ten tryb.*
+- **Jeśli bot wspomni o pogodzie, to o warszawskiej, nigdy o Twojej.** Serwer pobiera prognozę dla
+  stałych współrzędnych Warszawy z MET Norway; nigdy nie pyta, nie zgaduje ani nie zapisuje, gdzie
+  jest gracz. Prognoza starsza niż dwie godziny w ogóle nie trafia do botów. *Dane pogodowe: MET
+  Norway* — źródła są na [stronie licencji](Licenses#weather).
+- **Bot pamięta wasze wcześniejsze partie.** Dla każdego zalogowanego gracza przy stoliku bot
+  dostaje zapis waszych zakończonych partii z tą samą postacią bota, pod jakimkolwiek imieniem wtedy
+  siedziała: ile ich było i od kiedy, ostatnią wspólną partię (datę, wyniki i z kim jeszcze
+  graliście), bilans partii jeden na jeden, rekordy i bieżącą serię. Partie ukryte i te, które
+  usunąłeś ze swojej listy, są pomijane.
+
+Co czat wysyła dostawcy modelu, opisuje [Twoje dane](Twoje-dane).

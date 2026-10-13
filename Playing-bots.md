@@ -1,0 +1,99 @@
+# Playing with bots
+
+← [Start](English)
+
+Short of players? **The host can put a machine on a free seat** — the **Add a bot** button is in the
+waiting room, and only the host sees it.
+
+- **A bot only plays with auto-validation.** It does not play the challenge window and cannot be
+  seated at a challenge table.
+- **A table can be all bots.** The host can seat a bot in every seat and just watch.
+- **At a Polish table on the STANDARD or BROAD word list, bots know only common words** ([POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP) or [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0)); Żubr knows the whole list. Their figures there are lower; see [How the bots play](Bots). Nothing changes in English.
+- **It plays the same game you do** — the same connection, the same rules, the same clock. It sees
+  nothing a player cannot.
+- **If a bot goes quiet, its turn passes rather than its seat.** After a minute without a move the
+  server passes for it; the bot stays in the game and keeps its score.
+
+## Eight levels
+
+Weakest first. The figures come from games against Brynhildr at an English table, because a score
+with no opponent named means nothing. **The app shows the same figures beside a bot's name**; for
+Bà Triệu and Żubr it shows a short note instead:
+
+| | level | points a game against Brynhildr |
+|---|---|---|
+| <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
+| <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 210 |
+| <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 270 |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 300 |
+| <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 370 |
+| <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 380 |
+| <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 380 |
+
+**Żubr is the eighth level, and you can pick her.** She is the strongest and still being
+developed; she thinks for seconds rather than an instant. She scores about as many points as
+Grażyna and is still the stronger player, because **her opponent scores less** — Brynhildr about
+10 points a game less. So Żubr wins more often: about 91 % of her games against Brynhildr, against
+Grażyna's 89 %. The others pick a move by its score and at most a quick look ahead; Żubr plays the
+best candidates out over many guessed opponent racks, and in the endgame calculates to the last
+move. [How the bots play](Bots) has more.
+
+> [!WARNING]
+> **These numbers change from one day to the next** — a lot about the game is still moving, and the
+> table above may already be out of date. **Six of the bots carry their current figure beside their
+> name in the waiting room**, and that is the source. Bà Triệu and Żubr carry a short note instead,
+> so for those two the table above is the only figure.
+
+The same Brynhildr scores **410** against Janko and **280** against Grażyna: one bot, a hundred and
+thirty points apart. **A level has no single average** — a stronger opponent takes the board and
+the tiles.
+
+Four things the table cannot say:
+
+- **Janko and Gniewko are for learning, and a game against them runs noticeably longer.** They
+  place fewer tiles a turn, so the bag empties slowly and there are a good many more moves. It is
+  the one change you feel immediately.
+- **A weaker bot does not always see less.** Janko and Gniewko see every move Grażyna sees and
+  decline the high-scoring ones; Jagienka and Brynhildr genuinely overlook moves. Both make a weaker
+  opponent, and they feel quite different across the board.
+- **Thalia sits only ten points below Grażyna, and that is not a mistake.** What really separates
+  them is intent: Thalia leaves word-bonus squares open **on purpose**, about three times as often
+  as Grażyna does, and pays a few points a game for it. Her card in the app says so beside her
+  name.
+- **Bà Triệu is not a level but a mixture.** Before every move she draws one of the six other
+  engines and plays as that one, so two games against her are less alike than two games against
+  anybody else, and her card says *See and judge for yourself* rather than a figure. It shows from
+  the other side too: Brynhildr scores about 15 points more against her than against another
+  Brynhildr, because a mixture leaves more on the board than one steady player of the same average.
+
+> [!NOTE]
+> These are bots against bots: **nobody has measured a bot against a person**, and a player's score
+> sits somewhere between these rows. Each language page quotes tables in its own language — these
+> are English.
+
+## Bot chat (test)
+
+*An experimental chat with AI bots, unrelated to the game engine or the result of the game.* It is
+off by default:
+
+- **You enrol first**, in **Settings**. After that,
+  *Talking with the bots* appears when you open a table. *Talking with the bots (AI) is available to
+  a signed-in host.*
+- **Whether the bots at a table talk is shown before you sit** and in the waiting room, and the host
+  can turn it off during the game.
+- **The game itself does not change.** *They always play using the normal, non-AI game engine; AI
+  is used only for conversation.*
+- *The bots are language models, not thinking people. They can be wrong, make things up and
+  misread the situation.* *The chat is for adults only. Everyone at the table must know they are
+  talking with bots and agree to this mode.*
+- **If a bot mentions the weather, it is Warsaw's and never yours.** The server fetches a forecast
+  for fixed Warsaw coordinates from MET Norway; it never asks for, guesses or stores where a player
+  is. A forecast more than two hours old is not handed to the bots at all. *Weather data: MET
+  Norway* — the sources are on the [licences page](Licenses#weather).
+- **A bot remembers your earlier games.** For each signed-in player at the table, the bot is given
+  your finished games against the same bot character, whatever name it sat under then: how many and
+  since when, the last one (its date, the scores and who else played), the one-on-one record, the
+  records and the current streak. Hidden games and games you removed from your list are left out.
+
+What the chat sends to the model provider is under [Your data](Your-data).
