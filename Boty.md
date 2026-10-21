@@ -8,7 +8,7 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 - **Bot gra tylko przy autowalidacji.** Nie kwestionuje słów i nie da się go posadzić przy stoliku
   z kwestionowaniem.
 - **Stolik może być z samych botów.** Gospodarz może posadzić bota na każdym miejscu i tylko oglądać partię.
-- **Przy słowniku STANDARD albo BROAD boty znają tylko popularne słowa.** Janko, Gniewko i Jagienka grają słowami z [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0), Bà Triệu, Brynhildr, Thalia i Grażyna słowami z [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP); Żubr zna cały słownik stołu. Każde słowo nadal sprawdza słownik stołu. Przy SJP nic się nie zmienia.
+- **Przy polskim stole boty znają tylko popularne słowa.** Janko, Gniewko i Jagienka grają słowami z [POP00](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP00), Bà Triệu, Brynhildr, Thalia i Grażyna słowami z [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP); Żubr zna cały słownik stołu. Przy SJP boty biorą z tych list tylko słowa, które zna też SJP (POP00/SJP i POP/SJP). Przy starszych stołach STANDARD i BROAD, założonych przed 14 października 2026, słabsze boty grają słowami z [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0). Każde słowo nadal sprawdza słownik stołu.
 - **Bot gra w tę samą grę co Ty** — tym samym łączem, na tych samych zasadach i z tym samym
   zegarem. Nie widzi niczego, czego nie widzi gracz.
 - **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
@@ -17,8 +17,9 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 ## Osiem poziomów
 
 Od najsłabszego. Liczby są z partii przeciw Brynhildr przy polskim stoliku, bo wynik bez podanego
-przeciwnika nic nie znaczy. Są dwie kolumny: dla słownika SJP i dla STANDARD lub BROAD, gdzie boty
-znają mniej słów (także Brynhildr). **Aplikacja pokazuje przy nazwie bota liczbę dla słownika
+przeciwnika nic nie znaczy. Są dwie kolumny: dla słownika SJP i dla STANDARD lub BROAD. Liczby
+zmierzono, zanim boty przeszły na POP00 i zanim przy SJP zaczęły znać tylko popularne słowa;
+czekają na nowy pomiar. **Aplikacja pokazuje przy nazwie bota liczbę dla słownika
 stołu**; przy Bà Triệu i Żubr ma zamiast liczby krótki opis:
 
 | | poziom | z Brynhildr, słownik SJP | z Brynhildr, STANDARD lub BROAD |
@@ -37,8 +38,8 @@ sekundy. Punktów zdobywa tyle co Grażyna, a mimo to jest silniejsza, bo **prze
 niej mniej** — Brynhildr około 14 punktów na partię mniej. Dlatego Żubr częściej wygrywa: około
 92 % partii z Brynhildr, Grażyna 89 %. Pozostałe boty wybierają ruch po punktach i co najwyżej
 szybkim spojrzeniu naprzód; Żubr rozgrywa najlepsze ruchy na wielu odgadniętych stojakach
-przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Przy słowniku STANDARD albo BROAD
-tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same popularne słowa. Więcej —
+przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Przy każdym polskim
+słowniku tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same popularne słowa. Więcej —
 [How the bots play](Bots) *(po angielsku)*.
 
 > [!WARNING]

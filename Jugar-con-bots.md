@@ -8,7 +8,7 @@
 - **Un bot solo juega con validación automática.** No impugna palabras y no se le puede sentar en
   una mesa con impugnación.
 - **Una mesa puede ser solo de bots.** El anfitrión puede sentar un bot en cada asiento y solo mirar.
-- **En una mesa polaca con la lista STANDARD o BROAD, los bots solo conocen palabras comunes** ([POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP) o [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0)); Żubr conoce la lista entera. Allí sus cifras son más bajas; véase [How the bots play](Bots) *(en inglés)*. En español no cambia nada.
+- **En una mesa polaca, los bots solo conocen palabras comunes** ([POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP) o [POP00](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP00); en una mesa SJP, solo las palabras de esas listas que SJP también tiene); Żubr conoce la lista entera. Con STANDARD o BROAD sus cifras son más bajas; véase [How the bots play](Bots) *(en inglés)*. En español no cambia nada.
 - **Juega la misma partida que usted**: la misma conexión, las mismas reglas, el mismo reloj. No ve
   nada que no vea un jugador.
 - **Si un bot se queda callado, se pierde su turno y no su asiento.** Tras un minuto sin jugada el

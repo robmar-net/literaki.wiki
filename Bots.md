@@ -25,7 +25,7 @@ they decide.
 | **Grażyna** | The best move by score plus the value of the tiles she keeps. She never misses one. |
 | **Żubr** | The strongest: the only one that plays each candidate out over many sampled positions and solves the endgame exactly. Below. |
 
-> **Polish tables only: which words a bot knows.** At a Polish table on the STANDARD or BROAD word list, a bot looks for moves only among common words, so it plays more like a person. Janko, Gniewko and Jagienka use [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0) (the most common words). Bà Triệu, Brynhildr, Thalia and Grażyna use [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP) (words common in texts). Żubr knows the table's whole list. The table's list ([STANDARD](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-STANDARD), [BROAD](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-BROAD)) still checks every word, and the figures on the cards at such a table are measured this way. On the SJP list, and in English, Spanish and Ukrainian, nothing changes. What it costs a bot: [Bots on smaller dictionaries](https://github.com/robmar-net/literaki-slownik/wiki/Boty-na-mniejszych-slownikach) (in Polish).
+> **Polish tables only: which words a bot knows.** At a Polish table a bot looks for moves only among common words, so it plays more like a person. Janko, Gniewko and Jagienka use [POP00](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP00) (the most common words, in their usual forms). Bà Triệu, Brynhildr, Thalia and Grażyna use [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP) (words common in texts). Żubr knows the table's whole list. At an SJP table (the sjp.pl list) a bot takes from those lists only the words SJP also has (POP00/SJP and POP/SJP). At an older STANDARD or BROAD table, created before 14 October 2026, Janko, Gniewko and Jagienka use [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0). The table's list ([STANDARD](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-STANDARD), [BROAD](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-BROAD) or SJP) still checks every word. In English, Spanish and Ukrainian nothing changes. What it costs a bot: [Bots on smaller dictionaries](https://github.com/robmar-net/literaki-slownik/wiki/Boty-na-mniejszych-slownikach) (in Polish).
 
 **Four of them look one move ahead** over the moves they noticed — Gniewko, Jagienka, Brynhildr and
 Grażyna. Janko is left out on cost, Thalia on purpose, and Żubr searches differently.
@@ -34,10 +34,13 @@ A weaker level is not always a blinder one: Janko and Gniewko see everything Gra
 decline it, while Jagienka and Brynhildr genuinely overlook moves. Both make a weaker opponent, and
 they feel completely different across the board.
 
-**The table's word list matters too.** At a Polish table on STANDARD or BROAD every level but Żubr
-knows only common words (the note above), so its figure there is lower: Janko and Gniewko by about
-10 points, because their ceiling bounds them anyway; Jagienka, Brynhildr, Thalia and Grażyna by
-30–40. Those figures are measured against a Brynhildr who knows only common words too.
+**The table's word list matters too.** At a Polish table every level but Żubr knows only common
+words (the note above). On STANDARD or BROAD its figure is lower: Janko and Gniewko by about 10
+points, because their ceiling bounds them anyway; Jagienka, Brynhildr, Thalia and Grażyna by 30–40.
+Those figures are measured against a Brynhildr who knows only common words too, and they were
+measured before Janko, Gniewko and Jagienka moved from POP0 to POP00. At an SJP table the cards
+still show the figures measured before the bots there knew only common words. Both are waiting
+for a new measurement.
 
 ## Żubr
 
@@ -84,7 +87,7 @@ scores about as many points as Grażyna, and Brynhildr scores 10 to 14 fewer aga
 (Polish, English, Spanish, Ukrainian), against Grażyna's 89 %, 89 %, 85 % and 89 %. In Ukrainian that
 win-share advantage is small and **not established**; the point advantage holds in every language.
 
-At a Polish table on STANDARD or BROAD she is the only level that knows the table's whole list.
+At any Polish table she is the only level that knows the table's whole list.
 
 By temperament she is a friendly, fearless soldier, and she talks that way in the bot chat.
 
