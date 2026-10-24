@@ -16,11 +16,13 @@ waiting room, and only the host sees it.
 
 ## Eight levels
 
-Weakest first. The figures come from games against Brynhildr at an English table, because a score
-with no opponent named means nothing. **The app shows the same figures beside a bot's name**; for
+Weakest first. The figures come from games against **the reference bot** at an English table,
+because a score with no opponent named means nothing. The reference bot is the old Brynhildr,
+frozen on 24 October 2026 with her old word list: it never takes a seat, it exists only to measure
+against, and it no longer changes. At an English table Brynhildr still plays exactly like it. **The app shows the same figures beside a bot's name**; for
 Bà Triệu and Żubr it shows a short note instead:
 
-| | level | points a game against Brynhildr |
+| | level | points a game against the reference bot |
 |---|---|---|
 | <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 |
 | <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 |
@@ -33,8 +35,8 @@ Bà Triệu and Żubr it shows a short note instead:
 
 **Żubr is the eighth level, and you can pick her.** She is the strongest and still being
 developed; she thinks for seconds rather than an instant. She scores about as many points as
-Grażyna and is still the stronger player, because **her opponent scores less** — Brynhildr about
-10 points a game less. So Żubr wins more often: about 91 % of her games against Brynhildr, against
+Grażyna and is still the stronger player, because **her opponent scores less** — the reference bot
+about 10 points a game less. So Żubr wins more often: about 91 % of her games against the reference bot, against
 Grażyna's 89 %. The others pick a move by its score and at most a quick look ahead; Żubr plays the
 best candidates out over many guessed opponent racks, and in the endgame calculates to the last
 move. [How the bots play](Bots) has more.
@@ -45,7 +47,7 @@ move. [How the bots play](Bots) has more.
 > name in the waiting room**, and that is the source. Bà Triệu and Żubr carry a short note instead,
 > so for those two the table above is the only figure.
 
-The same Brynhildr scores **410** against Janko and **280** against Grażyna: one bot, a hundred and
+The same reference bot scores **410** against Janko and **280** against Grażyna: one bot, a hundred and
 thirty points apart. **A level has no single average** — a stronger opponent takes the board and
 the tiles.
 
@@ -64,8 +66,8 @@ Four things the table cannot say:
 - **Bà Triệu is not a level but a mixture.** Before every move she draws one of the six other
   engines and plays as that one, so two games against her are less alike than two games against
   anybody else, and her card says *See and judge for yourself* rather than a figure. It shows from
-  the other side too: Brynhildr scores about 15 points more against her than against another
-  Brynhildr, because a mixture leaves more on the board than one steady player of the same average.
+  the other side too: the reference bot scores about 15 points more against her than against
+  itself, because a mixture leaves more on the board than one steady player of the same average.
 
 > [!NOTE]
 > These are bots against bots: **nobody has measured a bot against a person**, and a player's score

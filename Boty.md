@@ -8,7 +8,7 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 - **Bot gra tylko przy autowalidacji.** Nie kwestionuje słów i nie da się go posadzić przy stoliku
   z kwestionowaniem.
 - **Stolik może być z samych botów.** Gospodarz może posadzić bota na każdym miejscu i tylko oglądać partię.
-- **Przy polskim stole boty znają tylko popularne słowa.** Janko, Gniewko i Jagienka grają słowami z [POP00](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP00), Bà Triệu, Brynhildr, Thalia i Grażyna słowami z [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP); Żubr zna cały słownik stołu. Przy SJP boty biorą z tych list tylko słowa, które zna też SJP (POP00/SJP i POP/SJP). Przy starszych stołach STANDARD i BROAD, założonych przed 14 października 2026, słabsze boty grają słowami z [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0). Każde słowo nadal sprawdza słownik stołu.
+- **Przy polskim stole boty znają tylko popularne słowa.** Janko, Gniewko, Jagienka i Brynhildr grają słowami z [POP00](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP00), Bà Triệu, Thalia i Grażyna słowami z [POP](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP); Żubr zna cały słownik stołu. Przy SJP boty biorą z tych list tylko słowa, które zna też SJP (POP00/SJP i POP/SJP). Przy starszych stołach STANDARD i BROAD, założonych przed 14 października 2026, słabsze boty grają słowami z [POP0](https://github.com/robmar-net/literaki-slownik/wiki/Slownik-POP0). Każde słowo nadal sprawdza słownik stołu.
 - **Bot gra w tę samą grę co Ty** — tym samym łączem, na tych samych zasadach i z tym samym
   zegarem. Nie widzi niczego, czego nie widzi gracz.
 - **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
@@ -16,27 +16,29 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 
 ## Osiem poziomów
 
-Od najsłabszego. Liczby są z partii przeciw Brynhildr przy polskim stoliku, bo wynik bez podanego
-przeciwnika nic nie znaczy. Są dwie kolumny: dla słownika SJP i dla STANDARD lub BROAD. Liczby
+Od najsłabszego. Liczby są z partii przeciw **botowi wzorcowemu** przy polskim stoliku, bo wynik
+bez podanego przeciwnika nic nie znaczy. Bot wzorcowy to dawna Brynhildr, zamrożona 24 października
+2026 razem z dawną listą słów (POP): nie siada przy stoliku, służy tylko do pomiarów i już się nie
+zmienia. Sam ze sobą zdobywa ≈ 360 przy SJP i ≈ 330 przy STANDARD. Są dwie kolumny: dla słownika SJP i dla STANDARD lub BROAD. Liczby
 zmierzono, zanim boty przeszły na POP00 i zanim przy SJP zaczęły znać tylko popularne słowa;
 czekają na nowy pomiar. **Aplikacja pokazuje przy nazwie bota liczbę dla słownika
 stołu**; przy Bà Triệu i Żubr ma zamiast liczby krótki opis:
 
-| | poziom | z Brynhildr, słownik SJP | z Brynhildr, STANDARD lub BROAD |
+| | poziom | z botem wzorcowym, słownik SJP | z botem wzorcowym, STANDARD lub BROAD |
 |---|---|---|---|
 | <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 | ≈ 90 |
 | <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 | ≈ 130 |
 | <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 | ≈ 220 |
 | <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 | nie mierzono |
-| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 360 | ≈ 330 |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 310 | ≈ 310 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 | ≈ 400 |
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 | ≈ 410 |
 | <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 | nie mierzono |
 
 **Żubr to ósmy poziom i można ją wybrać.** Jest najmocniejsza i wciąż rozwijana; nad ruchem myśli
 sekundy. Punktów zdobywa tyle co Grażyna, a mimo to jest silniejsza, bo **przeciwnik zdobywa przy
-niej mniej** — Brynhildr około 14 punktów na partię mniej. Dlatego Żubr częściej wygrywa: około
-92 % partii z Brynhildr, Grażyna 89 %. Pozostałe boty wybierają ruch po punktach i co najwyżej
+niej mniej** — bot wzorcowy około 14 punktów na partię mniej. Dlatego Żubr częściej wygrywa: około
+92 % partii z botem wzorcowym, Grażyna 89 %. Pozostałe boty wybierają ruch po punktach i co najwyżej
 szybkim spojrzeniu naprzód; Żubr rozgrywa najlepsze ruchy na wielu odgadniętych stojakach
 przeciwnika, a w końcówce liczy partię do ostatniego ruchu. Przy każdym polskim
 słowniku tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same popularne słowa. Więcej —
@@ -44,10 +46,11 @@ słowniku tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same
 
 > [!WARNING]
 > **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
-> nieaktualna. **Aktualną liczbę sześć botów ma przy swojej nazwie w poczekalni**, i to jest źródło.
-> Bà Triệu i Żubr mają tam zamiast niej krótką notkę, więc dla nich jedyną liczbą jest tabela wyżej.
+> nieaktualna. **Aktualną liczbę pięć botów ma przy swojej nazwie w poczekalni**, i to jest źródło.
+> Bà Triệu i Żubr mają tam zamiast niej krótką notkę, a Brynhildr przy polskim stole na razie nie
+> ma żadnej, więc dla tych trzech jedyną liczbą jest tabela wyżej.
 
-Ta sama Brynhildr przeciw Jankowi zdobywa **500**, a przeciw Grażynie **330**: ten sam bot, sto
+Ten sam bot wzorcowy przeciw Jankowi zdobywa **500**, a przeciw Grażynie **330**: ten sam bot, sto
 siedemdziesiąt punktów różnicy. **Poziom nie ma jednej średniej** — silniejszy przeciwnik zabiera
 planszę i płytki.
 
@@ -66,8 +69,8 @@ Cztery rzeczy, których tabela nie powie:
 - **Bà Triệu to nie poziom, tylko mieszanka.** Przed każdym ruchem losuje jeden z sześciu pozostałych
   silników i gra jak on, więc dwie partie z nią są do siebie mniej podobne niż dwie partie z
   kimkolwiek innym, a w aplikacji zamiast liczby ma *Zobacz i oceń samodzielnie*. Widać to też z
-  drugiej strony: Brynhildr zdobywa przeciw niej prawie 20 punktów więcej niż przeciw drugiej
-  Brynhildr, bo mieszanka zostawia na planszy więcej niż jeden równy gracz o tej samej średniej.
+  drugiej strony: bot wzorcowy zdobywa przeciw niej prawie 20 punktów więcej niż przeciw drugiemu
+  botowi wzorcowemu, bo mieszanka zostawia na planszy więcej niż jeden równy gracz o tej samej średniej.
 
 > [!NOTE]
 > To boty przeciw botom: **nikt nie zmierzył bota przeciw człowiekowi**, a wynik gracza leży gdzieś

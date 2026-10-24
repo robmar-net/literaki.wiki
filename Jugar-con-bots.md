@@ -16,11 +16,14 @@
 
 ## Ocho niveles
 
-De más flojo a más fuerte. Las cifras son de partidas contra Brynhildr en una mesa en español,
-porque una puntuación sin rival nombrado no dice nada. **La aplicación muestra las mismas cifras
+De más flojo a más fuerte. Las cifras son de partidas contra **el bot de referencia** en una mesa
+en español, porque una puntuación sin rival nombrado no dice nada. El bot de referencia es la
+antigua Brynhildr, congelada el 24 de octubre de 2026 con su antigua lista de palabras: nunca se
+sienta a una mesa, solo sirve para medir y ya no cambia. En una mesa en español Brynhildr sigue
+jugando exactamente como él. **La aplicación muestra las mismas cifras
 junto al nombre del bot**; para Bà Triệu y Żubr pone en su lugar una nota breve:
 
-| | nivel | puntos por partida contra Brynhildr |
+| | nivel | puntos por partida contra el bot de referencia |
 |---|---|---|
 | <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 90 |
 | <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 120 |
@@ -33,8 +36,8 @@ junto al nombre del bot**; para Bà Triệu y Żubr pone en su lugar una nota br
 
 **Żubr es el octavo nivel y ya se puede elegir.** Es el más fuerte y sigue en desarrollo; piensa
 segundos en vez de un instante. Hace tantos puntos como Grażyna y aun así es más fuerte, porque
-**su rival hace menos**: Brynhildr, unos 12 puntos menos por partida. Por eso Żubr gana más a
-menudo: cerca del 88 % de sus partidas contra Brynhildr, frente al 85 % de Grażyna. Los demás eligen
+**su rival hace menos**: el bot de referencia, unos 12 puntos menos por partida. Por eso Żubr gana más a
+menudo: cerca del 88 % de sus partidas contra el bot de referencia, frente al 85 % de Grażyna. Los demás eligen
 la jugada por sus puntos y, como mucho, un vistazo rápido adelante; Żubr juega las mejores
 candidatas sobre muchos atriles del rival adivinados, y en el final calcula hasta la última jugada.
 Más: [How the bots play](Bots) *(en inglés)*.
@@ -45,7 +48,7 @@ Más: [How the bots play](Bots) *(en inglés)*.
 > sala de espera**, y esa es la fuente. Bà Triệu y Żubr llevan en su lugar una nota breve, así que
 > para ellas la única cifra es la de la tabla de arriba.
 
-Esa misma Brynhildr hace **460** contra Janko y **320** contra Grażyna: el mismo bot, ciento cuarenta
+Ese mismo bot de referencia hace **460** contra Janko y **320** contra Grażyna: el mismo bot, ciento cuarenta
 puntos de diferencia. **Un nivel no tiene una media única**: un rival más fuerte se lleva el tablero
 y las fichas.
 
@@ -64,8 +67,8 @@ Cuatro cosas que la tabla no dice:
 - **Bà Triệu no es un nivel, sino una mezcla.** Antes de cada jugada sortea uno de los otros seis
   motores y juega como él, así que dos partidas contra ella se parecen menos que dos partidas contra
   cualquier otro, y su ficha dice *Míralo y decide por tu cuenta* en lugar de una cifra. Se nota
-  también desde el otro lado: Brynhildr saca contra ella unos 15 puntos más que contra otra
-  Brynhildr, porque una mezcla deja más en el tablero que un jugador constante de la misma media.
+  también desde el otro lado: el bot de referencia saca contra ella unos 15 puntos más que contra
+  sí mismo, porque una mezcla deja más en el tablero que un jugador constante de la misma media.
 
 > [!NOTE]
 > Son bots contra bots: **nadie ha medido un bot contra una persona** y la puntuación de un jugador
