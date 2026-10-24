@@ -46,9 +46,9 @@ słowniku tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same
 
 > [!WARNING]
 > **Te liczby zmieniają się z dnia na dzień** — w grze zmienia się dużo i tabela wyżej może już być
-> nieaktualna. **Aktualną liczbę pięć botów ma przy swojej nazwie w poczekalni**, i to jest źródło.
-> Bà Triệu i Żubr mają tam zamiast niej krótką notkę, a Brynhildr przy polskim stole na razie nie
-> ma żadnej, więc dla tych trzech jedyną liczbą jest tabela wyżej.
+> nieaktualna. **Aktualną liczbę sześć botów ma przy swojej nazwie w poczekalni**, i to jest źródło.
+> Bà Triệu i Żubr mają tam zamiast niej krótką notkę, więc dla tych dwóch jedyną liczbą jest
+> tabela wyżej.
 
 Ten sam bot wzorcowy przeciw Jankowi zdobywa **500**, a przeciw Grażynie **330**: ten sam bot, sto
 siedemdziesiąt punktów różnicy. **Poziom nie ma jednej średniej** — silniejszy przeciwnik zabiera
