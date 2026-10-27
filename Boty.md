@@ -30,7 +30,7 @@ stołu**; przy Bà Triệu i Żubr ma zamiast liczby krótki opis:
 | <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 | ≈ 130 |
 | <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 | ≈ 220 |
 | <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 | nie mierzono |
-| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 310 | ≈ 310 |
+| <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 350 | ≈ 340 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 | ≈ 400 |
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 | ≈ 410 |
 | <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 | nie mierzono |
@@ -49,6 +49,12 @@ słowniku tylko Żubr zna cały słownik stołu; pozostałe boty znają tam same
 > nieaktualna. **Aktualną liczbę sześć botów ma przy swojej nazwie w poczekalni**, i to jest źródło.
 > Bà Triệu i Żubr mają tam zamiast niej krótką notkę, więc dla tych dwóch jedyną liczbą jest
 > tabela wyżej.
+
+**Brynhildr dopasowuje siłę do gracza.** Liczba w tabeli to jej siła dla nowego gracza i dla gościa.
+Gdy rozegrasz z nią we dwoje 10 partii, bierze medianę Twoich wyników z ostatnich 10 i gra odrobinę
+mocniej niż Ty: od około 260 do około 450 punktów na partię. Liczą się partie z konta, dokończone,
+bez poddania i bez przekroczenia czasu. Przy stole kilku znanych jej graczy decyduje najwyższa
+mediana.
 
 Ten sam bot wzorcowy przeciw Jankowi zdobywa **500**, a przeciw Grażynie **330**: ten sam bot, sto
 siedemdziesiąt punktów różnicy. **Poziom nie ma jednej średniej** — silniejszy przeciwnik zabiera

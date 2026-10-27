@@ -20,7 +20,7 @@ they decide.
 | **Gniewko** | The same, with the ceiling at 9 points. |
 | **Jagienka** | **Misses moves.** Finds about a fifth of ordinary ones, a sixth of those laid alongside existing tiles, and less of a word with every letter past the second. |
 | **Bà Triệu** | Draws one of the six other engines anew **before every move**. |
-| **Brynhildr** | Finds about half the ordinary moves. At a Polish table, since 23 October 2026, she plays differently: she recalls words much as a person does and notices a move by where it lies on the board, about 19 points a game weaker than before. Her old self is frozen as **the reference bot** (below). |
+| **Brynhildr** | Finds about half the ordinary moves. At a Polish table, since 23 October 2026, she plays differently: she recalls words much as a person does and notices a move by where it lies on the board, about 19 points a game weaker than before. Since 27 October 2026 she also matches her strength to the player there (below). Her old self is frozen as **the reference bot** (below). |
 | **Thalia** | Grażyna's evaluation **without the lookahead**, and one concession: inside a narrow window she takes the first move that **opens two word premiums**, deliberately, and pays a few points a game for it. |
 | **Grażyna** | The best move by score plus the value of the tiles she keeps. She never misses one. |
 | **Żubr** | The strongest: the only one that plays each candidate out over many sampled positions and solves the endgame exactly. Below. |
@@ -42,6 +42,14 @@ measured before Janko, Gniewko and Jagienka moved from POP0 to POP00. At an SJP 
 still show the figures measured before the bots there knew only common words. Both are waiting
 for a new measurement. Brynhildr herself was re-measured on 24 October 2026: about 310 points a
 game against the reference bot, at a STANDARD and at an SJP table alike.
+
+**Brynhildr's strength is set per game at a Polish table** (since 27 October 2026). A new player
+or a guest meets her at about 340 points a game against the reference bot on STANDARD or BROAD and
+about 350 on SJP: the figure on her card. Once a player has finished 10 games with her, just the
+two of them, from an account and without resigning or running out of time, she takes the median of
+that player's scores over the last 10 (the middle score, not the average) and plays one measured
+step above it: from about 260 to about 450 points a game. With
+several such players at the table the highest median decides. She never shows anyone the figure.
 
 ## Żubr
 

@@ -33,6 +33,11 @@ Bà Triệu and Żubr it shows a short note instead:
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 380 |
 | <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 380 |
 
+**At a Polish table Brynhildr matches her strength to the player.** Once you have played 10 games
+with her, just the two of you, she takes the median of your scores over the last 10 and plays a
+little stronger than you: from about 260 to about 450 points a game. At an English table she plays
+as in the table above.
+
 **Żubr is the eighth level, and you can pick her.** She is the strongest and still being
 developed; she thinks for seconds rather than an instant. She scores about as many points as
 Grażyna and is still the stronger player, because **her opponent scores less** — the reference bot

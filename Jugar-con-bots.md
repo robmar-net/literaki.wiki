@@ -34,6 +34,10 @@ junto al nombre del bot**; para Bà Triệu y Żubr pone en su lugar una nota br
 | <img src="images/bot-strong.png" width="48" alt=""> | **Grażyna** | ≈ 440 |
 | <img src="images/bot-zubr.png" width="48" alt=""> | **Żubr** | ≈ 440 |
 
+**En una mesa polaca, Brynhildr ajusta su fuerza al jugador.** Cuando hayas jugado con ella 10
+partidas a solas, toma la mediana de tus resultados en las últimas 10 y juega un poco más fuerte que
+tú: de unos 260 a unos 450 puntos por partida. En una mesa en español juega como en la tabla.
+
 **Żubr es el octavo nivel y ya se puede elegir.** Es el más fuerte y sigue en desarrollo; piensa
 segundos en vez de un instante. Hace tantos puntos como Grażyna y aun así es más fuerte, porque
 **su rival hace menos**: el bot de referencia, unos 12 puntos menos por partida. Por eso Żubr gana más a
