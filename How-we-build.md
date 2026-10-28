@@ -77,6 +77,35 @@ and `development` after.
 6. **Decisions are written down.** Anything not obvious gets a short decision record, so the next
    agent — or person — can read why the code is the way it is.
 
+## How big it is
+
+*Measured on 2026-10-28 with the project's own line counter. The project grows every day, so these
+figures are a snapshot.*
+
+**Code**, in lines, not counting blank lines and comments:
+
+| Part | Code | Tests |
+|---|---:|---:|
+| Server (Go) | 179,000 | 328,000 |
+| Web client (TypeScript, Svelte) | 86,000 | 151,000 |
+| Android client (Kotlin) | 21,000 | 19,000 |
+| Helper tools (Python): the dictionary builder, the table photos | 20,000 | 14,500 |
+| **Total** | **306,000** | **512,000** |
+
+About 3,000 files. There are more lines of tests than of code.
+
+**Documentation**, in words of prose:
+
+| Kind | Documents | Words |
+|---|---:|---:|
+| Decision records | 700 | 1.5 million |
+| Standards | 300 | 1.0 million |
+| Specifications, plans and research, one set per task | 4,000 | 9.0 million |
+| Everything else: vision, READMEs, tool docs, this wiki | 160 | 0.3 million |
+| **Total** | **5,160** | **11.8 million** |
+
+For scale: a long novel is about 100,000 words.
+
 ## Why so much is written down
 
 The standards, the decision records and the tests are the project's memory. An agent starting a new
