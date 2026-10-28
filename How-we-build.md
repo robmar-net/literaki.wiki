@@ -104,7 +104,8 @@ About 3,000 files. There are more lines of tests than of code.
 | Everything else: vision, READMEs, tool docs, this wiki | 160 | 0.3 million |
 | **Total** | **5,160** | **11.8 million** |
 
-For scale: a long novel is about 100,000 words.
+For scale: The Lord of the Rings, all three volumes, is about half a million words, and **all** of
+Agatha Christie's books together come to between 5 and 6 million.
 
 ## Why so much is written down
 
