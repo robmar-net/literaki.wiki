@@ -87,6 +87,12 @@ off by default:
 - **You enrol first**, in **Settings**. After that,
   *Talking with the bots* appears when you open a table. *Talking with the bots (AI) is available to
   a signed-in host.*
+- **Enrolling is the consent.** Once you are enrolled, a new table starts with the bots **talking**,
+  with no separate box to tick; the full warning unfolds from a link in the note. You can switch the
+  talk off before you create the table.
+- **Only enrolled players can sit at a table where the bots talk.** Guests and players who have not
+  enrolled do not see it on the list in the browser and cannot take a seat, even after the host
+  quiets the bots mid-game.
 - **Whether the bots at a table talk is shown before you sit** and in the waiting room, and the host
   can turn it off during the game.
 - **The game itself does not change.** *They always play using the normal, non-AI game engine; AI

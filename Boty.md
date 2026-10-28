@@ -91,6 +91,11 @@ wyłączony:
 - **Najpierw trzeba się zapisać**, w **Ustawieniach**.
   Dopiero wtedy przy zakładaniu stolika pojawia się *Rozmowa z botami*. *Rozmowa z botami (AI) jest
   dostępna dla zalogowanego gospodarza.*
+- **Zapis wystarcza za zgodę.** Kto jest zapisany, przy zakładaniu stolika ma rozmowę z botami
+  **od razu włączoną**, bez osobnego pola do zaznaczenia; pełne ostrzeżenie rozwija się pod linkiem
+  w notce. Rozmowę można wyłączyć przed utworzeniem stolika.
+- **Przy stoliku z rozmową usiądą tylko osoby zapisane do testu.** Goście i niezapisani nie widzą go
+  na liście w przeglądarce i nie zajmą miejsca, także wtedy, gdy gospodarz wyciszy boty w trakcie gry.
 - **To, czy boty przy stoliku rozmawiają, widać, zanim usiądziesz**, i w poczekalni, a gospodarz może
   wyłączyć rozmowę w trakcie gry.
 - **Sama gra się nie zmienia.** *Zawsze grają przy użyciu zwykłego silnika gry, bez udziału AI; AI

@@ -87,6 +87,12 @@ partida.* Está desactivado por defecto:
 - **Primero hay que inscribirse**, en **Ajustes**.
   Solo entonces aparece *Conversación con los bots* al abrir una mesa. *La conversación con los
   bots (IA) está disponible para un anfitrión con sesión iniciada.*
+- **La inscripción es el consentimiento.** Con la inscripción hecha, una mesa nueva empieza con los
+  bots **conversando**, sin una casilla aparte; el aviso completo se despliega desde un enlace en la
+  nota. Se puede apagar la conversación antes de crear la mesa.
+- **En una mesa con conversación solo se sientan personas inscritas.** Los invitados y quienes no se
+  han inscrito no la ven en la lista del navegador ni pueden ocupar un asiento, tampoco después de
+  que el anfitrión silencie a los bots durante la partida.
 - **Si los bots de una mesa hablan se muestra antes de sentarse** y en la sala de espera, y el
   anfitrión puede apagarlo durante la partida.
 - **El juego en sí no cambia.** *Siempre juegan con el motor de juego normal, sin IA; la IA solo se
