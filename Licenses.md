@@ -141,9 +141,9 @@ which the list of everyone who wrote it is one click away. Nobody at Wikimedia e
 
 ## The table photographs
 
-A table outside the Salons can be shown with a photograph. There are **212** of them, all from
-[Wikimedia Commons](https://commons.wikimedia.org/), by **151** photographers: **120** under
-**Creative Commons Attribution 4.0 International** (<https://creativecommons.org/licenses/by/4.0/>) and **92**
+A table outside the Salons can be shown with a photograph. There are **329** of them, all from
+[Wikimedia Commons](https://commons.wikimedia.org/), by **239** photographers: **199** under
+**Creative Commons Attribution 4.0 International** (<https://creativecommons.org/licenses/by/4.0/>) and **130**
 dedicated to the public domain under **CC0 1.0** (<https://creativecommons.org/publicdomain/zero/1.0/>).
 None of them is covered by the licence of the game.
 
@@ -153,7 +153,7 @@ None of them is covered by the licence of the game.
 - **Modified — every one of them.** Each was cropped to a square, scaled down to 1024 × 1024 and
   256 × 256 pixels, converted to sRGB and saved as WebP with its metadata removed. Nothing was
   painted over, combined or added.
-- **Release:** `full-v1` of our photo catalogue, chosen by hand after its licence was checked
+- **Release:** `full-v2` of our photo catalogue, chosen by hand after its licence was checked
   automatically: a photograph whose page asks for a credit text of its own, carries a deletion or
   copyright-dispute notice, or names restrictions beyond its licence was not taken.
 - No photographer endorses this game.

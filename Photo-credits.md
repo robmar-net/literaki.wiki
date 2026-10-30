@@ -1,7 +1,7 @@
 # Table photograph credits
 
-*The **212** table photographs all come from [Wikimedia Commons](https://commons.wikimedia.org/):
-**120** under **CC BY 4.0** and **92** under **CC0 1.0**. What was changed in them, and how they
+*The **329** table photographs all come from [Wikimedia Commons](https://commons.wikimedia.org/):
+**199** under **CC BY 4.0** and **130** under **CC0 1.0**. What was changed in them, and how they
 were chosen, is on the [licences page](Licenses#photos). No photographer endorses this game.*
 
 ## Cities
@@ -197,19 +197,44 @@ were chosen, is on the [licences page](Licenses#photos). No photographer endorse
 | Czapla paryska | Marie-Lan Taÿ Pamart | [Ardea cinerea Jardin des Plantes 20260101.jpg](https://commons.wikimedia.org/wiki/File:Ardea_cinerea_Jardin_des_Plantes_20260101.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Czapla siwa | Alexis Lours | [Ardea cinerea 2022 04 17 01.jpg](https://commons.wikimedia.org/wiki/File:Ardea_cinerea_2022_04_17_01.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Czapla zielona | Serebit | [Perched Green Heron.jpg](https://commons.wikimedia.org/wiki/File:Perched_Green_Heron.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Czub dudka | Vengolis | [Upupa epops 03562.jpg](https://commons.wikimedia.org/wiki/File:Upupa_epops_03562.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Dudek | Jaana Siitonen | [Upupa epops DSCN9771-01.jpg](https://commons.wikimedia.org/wiki/File:Upupa_epops_DSCN9771-01.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Dwie ary | Julio-César Chávez | [Scarlet Macaw pair.jpg](https://commons.wikimedia.org/wiki/File:Scarlet_Macaw_pair.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Dzierzba długoogonowa | Hansatanu Roy | [Long-tailed Shrike (Lanius schach) perched on Saccharum.jpg](https://commons.wikimedia.org/wiki/File:Long-tailed_Shrike_%28Lanius_schach%29_perched_on_Saccharum.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Dzięcioł duży | Hobbyfotowiki | [Dendrocopos major (feeding).jpg](https://commons.wikimedia.org/wiki/File:Dendrocopos_major_%28feeding%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Fibik czarny | Saiquaticlifeform | [Molting Black Phoebe (Sayornis nigricans) perched on a branch.jpg](https://commons.wikimedia.org/wiki/File:Molting_Black_Phoebe_%28Sayornis_nigricans%29_perched_on_a_branch.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Flaming czerwony | E bailey | [American flamingo in Galápagos (Phoenicopterus ruber).jpg](https://commons.wikimedia.org/wiki/File:American_flamingo_in_Gal%C3%A1pagos_%28Phoenicopterus_ruber%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Flamingi | Christian Ferrer | [Phoenicopterus roseus - Frontignan.jpg](https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_-_Frontignan.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Gil | Estormiz | [Pyrrhula Pyrrhula Kittilä 20170408 01.jpg](https://commons.wikimedia.org/wiki/File:Pyrrhula_Pyrrhula_Kittil%C3%A4_20170408_01.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Gniazdo łabędzia | Kahvilokki | [20200603 Cygnus olor 02.jpg](https://commons.wikimedia.org/wiki/File:20200603_Cygnus_olor_02.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Jemiołuszka | Аимаина хикари | [Bombycilla garrulus Kiev2.jpg](https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus_Kiev2.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Karmienie żołn | Петро Катеринич | [Бджолоїдка звичайна або щурка європейська.jpg](https://commons.wikimedia.org/wiki/File:%D0%91%D0%B4%D0%B6%D0%BE%D0%BB%D0%BE%D1%97%D0%B4%D0%BA%D0%B0_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B0_%D0%B0%D0%B1%D0%BE_%D1%89%D1%83%D1%80%D0%BA%D0%B0_%D1%94%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%B0.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Kraska | Mahmadanesh | [European roller - Khijadiya Bird Sanctuary 2021-10-23.jpg](https://commons.wikimedia.org/wiki/File:European_roller_-_Khijadiya_Bird_Sanctuary_2021-10-23.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lecąca ara | ImagePerson | [Scarlet Macaw (Ara macao) Costa Rica 8598.jpg](https://commons.wikimedia.org/wiki/File:Scarlet_Macaw_%28Ara_macao%29_Costa_Rica_8598.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lecąca kraska | Waseem Dawwas | [الشقراق الأوروبي.jpg](https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B4%D9%82%D8%B1%D8%A7%D9%82_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Lecący bielik | Christoph Müller (http://www.christophmueller.org) | [White tailed eagle raftsund square crop.jpg](https://commons.wikimedia.org/wiki/File:White_tailed_eagle_raftsund_square_crop.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lecący sokół | Shiv's fotografia | [The Peregrine Falcon a Living Missile and Fastest Bird on Earth 01.jpg](https://commons.wikimedia.org/wiki/File:The_Peregrine_Falcon_a_Living_Missile_and_Fastest_Bird_on_Earth_01.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lecący żuraw | Diego González Dopico | [Grus grus 457156946.jpg](https://commons.wikimedia.org/wiki/File:Grus_grus_457156946.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Maskonur zwyczajny | Bouke ten Cate | [Papegaaiduiker - Atlantic puffin - Fratercula arctica 2.jpg](https://commons.wikimedia.org/wiki/File:Papegaaiduiker_-_Atlantic_puffin_-_Fratercula_arctica_2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Modraszka | Romzig | [Blaumeise (April 2026) 1.jpg](https://commons.wikimedia.org/wiki/File:Blaumeise_%28April_2026%29_1.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Para żołn | Sven Damerow | [Bienenfresser Paarung copia.jpg](https://commons.wikimedia.org/wiki/File:Bienenfresser_Paarung_copia.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Pelikan brunatny | Hobbyfotowiki | [Brown pelican (Pelecanus occidentalis) in flight, Costa Rica.jpg](https://commons.wikimedia.org/wiki/File:Brown_pelican_%28Pelecanus_occidentalis%29_in_flight,_Costa_Rica.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Pingwiny królewskie | Hannes Grobe | [Pinguine gold-harbour hg.jpg](https://commons.wikimedia.org/wiki/File:Pinguine_gold-harbour_hg.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Pomurnik | Ian Dugdale | [Tichodroma muraria - Ian Dugdale - 547329333.jpeg](https://commons.wikimedia.org/wiki/File:Tichodroma_muraria_-_Ian_Dugdale_-_547329333.jpeg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Portret bielika | Magdalena Smyczek | [White-tailed Eagle near a lake.jpg](https://commons.wikimedia.org/wiki/File:White-tailed_Eagle_near_a_lake.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Rudzik | Alexis Lours | [European robin Créteil 2.jpg](https://commons.wikimedia.org/wiki/File:European_robin_Cr%C3%A9teil_2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Sokół wędrowny | Jonathan Eisen | [Falco peregrinus 110880022.jpg](https://commons.wikimedia.org/wiki/File:Falco_peregrinus_110880022.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Sowa | Roger Heslop | [Owl perched on branch.jpg](https://commons.wikimedia.org/wiki/File:Owl_perched_on_branch.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Sójka | Codrin Bucur | [Garrulus glandarius 112995662.jpg](https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_112995662.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Tukan | Anthony Batista | [Ramphastos sulfuratus, Cerro Ancon Reserve, Panama City 395958583.jpg](https://commons.wikimedia.org/wiki/File:Ramphastos_sulfuratus,_Cerro_Ancon_Reserve,_Panama_City_395958583.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Tukan czarnodzioby | Christoph Moning | [Ramphastos brevis 104817623.jpg](https://commons.wikimedia.org/wiki/File:Ramphastos_brevis_104817623.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wilga czerwona | 許慶棠Ray | [Oriolus traillii 433369905.jpg](https://commons.wikimedia.org/wiki/File:Oriolus_traillii_433369905.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wilga zielona | Andrew Allen | [Oriolus flavocinctus 52277075.jpg](https://commons.wikimedia.org/wiki/File:Oriolus_flavocinctus_52277075.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Wrona czarna | Alexis Lours | [Carrion crow perched on a branch 01.jpg](https://commons.wikimedia.org/wiki/File:Carrion_crow_perched_on_a_branch_01.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Wężówka | Serebit | [Perched Sunning Anhinga.jpg](https://commons.wikimedia.org/wiki/File:Perched_Sunning_Anhinga.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Zimorodek | Alexis Lours | [Common Kingfisher 2025 09 28 03.jpg](https://commons.wikimedia.org/wiki/File:Common_Kingfisher_2025_09_28_03.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Zimorodek zwyczajny | Frank-2.0 | [Eisvogel kingfisher.jpg](https://commons.wikimedia.org/wiki/File:Eisvogel_kingfisher.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Zimowy rudzik | Alexis Lours | [European Robin 2026 01 06 02.jpg](https://commons.wikimedia.org/wiki/File:European_Robin_2026_01_06_02.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Złote żołny | Rusho127 (as part of Dhakar Pakhi: Choto Hoye Ashche Akash) | [Green Bee-eater in golden light.jpg](https://commons.wikimedia.org/wiki/File:Green_Bee-eater_in_golden_light.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Łabędź lecący | Flocci Nivis | [20200820 Cygnus olor 04.jpg](https://commons.wikimedia.org/wiki/File:20200820_Cygnus_olor_04.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Łabędź niemy | Peulle | [Mute swan drinking (4).jpg](https://commons.wikimedia.org/wiki/File:Mute_swan_drinking_%284%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
@@ -270,3 +295,135 @@ were chosen, is on the [licences page](Licenses#photos). No photographer endorse
 | Sklepienie | Zairon | [Dublin John's Lane Church Interior Nave Vault.jpg](https://commons.wikimedia.org/wiki/File:Dublin_John%27s_Lane_Church_Interior_Nave_Vault.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Stara sala | Sergej Majboroda | [Backplate – Old Hall DSC 4196 RAW-Export (Sergej Majboroda via Poly Haven).png](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Old_Hall_DSC_4196_RAW-Export_%28Sergej_Majboroda_via_Poly_Haven%29.png) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Zamek Vianden | Dguendel | [Vianden, die Burg, Speiseraum mit Kamin.jpg](https://commons.wikimedia.org/wiki/File:Vianden,_die_Burg,_Speiseraum_mit_Kamin.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Amphibians
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Chwytnica | Bernard Gagnon | [Red-eyed tree frog in Costa Rica 01.jpg](https://commons.wikimedia.org/wiki/File:Red-eyed_tree_frog_in_Costa_Rica_01.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Czerwonooka | Fernan bth | [Rana arborícola de ojos rojos.jpg](https://commons.wikimedia.org/wiki/File:Rana_arbor%C3%ADcola_de_ojos_rojos.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Drzewołaz | Celloc85 | [Golfo Dulce Poison Dart Frog.jpg](https://commons.wikimedia.org/wiki/File:Golfo_Dulce_Poison_Dart_Frog.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Drzewołaz truskawkowy | Scott Loarie | [Oophaga pumilio 263283848.jpg](https://commons.wikimedia.org/wiki/File:Oophaga_pumilio_263283848.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Jesienna salamandra | Bouke ten Cate | [Vuursalamander - fire salamander - Salamandra salamandra gigliolii.jpg](https://commons.wikimedia.org/wiki/File:Vuursalamander_-_fire_salamander_-_Salamandra_salamandra_gigliolii.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Kumak nizinny | Henderl | [Bombina bombina in Austria.jpg](https://commons.wikimedia.org/wiki/File:Bombina_bombina_in_Austria.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Paskówka | Andreas Meyer | [Epidalea calamita CH Bern AMeyer 017.jpg](https://commons.wikimedia.org/wiki/File:Epidalea_calamita_CH_Bern_AMeyer_017.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ropucha nocą | Stephan Sprinz | [Kreuzkröte (Epidalea calamita) bei Nacht auf Norderney.jpg](https://commons.wikimedia.org/wiki/File:Kreuzkr%C3%B6te_%28Epidalea_calamita%29_bei_Nacht_auf_Norderney.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ropucha szara | Fentriss | [Au1200kroetebufobufo2018c85.jpg](https://commons.wikimedia.org/wiki/File:Au1200kroetebufobufo2018c85.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Rzekotka | Holger Krisp | [Europäische Laubfrosch Hyla arborea 1.jpg](https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Laubfrosch_Hyla_arborea_1.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Rzekotka drzewna | IvanHabiprot | [European tree frog (Hyla arborea) 1.jpg](https://commons.wikimedia.org/wiki/File:European_tree_frog_%28Hyla_arborea%29_1.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Salamandra plamista | Vasyl Krasnoshtan | [A fire salamander (Salamandra salamandra).jpg](https://commons.wikimedia.org/wiki/File:A_fire_salamander_%28Salamandra_salamandra%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Samica żaby | Trougnouf (Benoit Brummer) | [Female common frog in Sarek National Park (DSCF2796).jpg](https://commons.wikimedia.org/wiki/File:Female_common_frog_in_Sarek_National_Park_%28DSCF2796%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Traszka zwyczajna | Renée Kools | [Lissotriton vulgaris juvenile 2024-10-23-2.jpg](https://commons.wikimedia.org/wiki/File:Lissotriton_vulgaris_juvenile_2024-10-23-2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Trawna żaba | Halfpeacee | [Rana temporaria Żaba trawna.jpg](https://commons.wikimedia.org/wiki/File:Rana_temporaria_%C5%BBaba_trawna.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żaba trawna | Stephan Sprinz | [Junger Grasfrosch (Rana temporaria) in Buchenlaub im Naturpark Pfälzerwald.jpg](https://commons.wikimedia.org/wiki/File:Junger_Grasfrosch_%28Rana_temporaria%29_in_Buchenlaub_im_Naturpark_Pf%C3%A4lzerwald.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żaba wodna | Gower | [Pelophylax sp. Katowice 02.jpg](https://commons.wikimedia.org/wiki/File:Pelophylax_sp._Katowice_02.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żaba zielona | Gower | [Pelophylax sp. Katowice 01.jpg](https://commons.wikimedia.org/wiki/File:Pelophylax_sp._Katowice_01.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Turtles
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Dwa żółwie | Dudva | [Testudo hermanni boettgeris.jpg](https://commons.wikimedia.org/wiki/File:Testudo_hermanni_boettgeris.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Karetta | Pierre mkrs | [Loggerhead seat turtle (Caretta caretta).jpg](https://commons.wikimedia.org/wiki/File:Loggerhead_seat_turtle_%28Caretta_caretta%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Płytka woda | agujaceratops | [Eretmochelys imbricata 508305252.jpg](https://commons.wikimedia.org/wiki/File:Eretmochelys_imbricata_508305252.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Pływający żółw | Zygy | [Chelonia mydas 176500049.jpg](https://commons.wikimedia.org/wiki/File:Chelonia_mydas_176500049.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Szylkreta | Jerome Paillet (IFREMER, Laboratoire d'Océanographie Physique et Spatiale, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané) | [Tortue imbriquée (Eretmochelys imbricata) (Ifremer 00618-72961).jpg](https://commons.wikimedia.org/wiki/File:Tortue_imbriqu%C3%A9e_%28Eretmochelys_imbricata%29_%28Ifremer_00618-72961%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żółw argentyński | veonatura | [Chelonoidis chilensis 103703208.jpg](https://commons.wikimedia.org/wiki/File:Chelonoidis_chilensis_103703208.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żółw grecki | Tiia Monto | [Testudo hermanni in Croatia.jpg](https://commons.wikimedia.org/wiki/File:Testudo_hermanni_in_Croatia.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żółw lądowy | MarsGirl22 | [Χελώνα η ελληνική.jpg](https://commons.wikimedia.org/wiki/File:%CE%A7%CE%B5%CE%BB%CF%8E%CE%BD%CE%B1_%CE%B7_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AE.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żółw olbrzymi | M Lambright | [Chelonoidis vandenburghi 30165605.jpg](https://commons.wikimedia.org/wiki/File:Chelonoidis_vandenburghi_30165605.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żółw rafowy | Anna Varona | [Sea Turtle in Apo Island.jpg](https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żółw słoniowy | Brian Gratwicke | [Chelonoidis vandenburghi 259839.jpg](https://commons.wikimedia.org/wiki/File:Chelonoidis_vandenburghi_259839.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żółw zielony | Marius Burger | [Chelonia mydas 183369043.jpg](https://commons.wikimedia.org/wiki/File:Chelonia_mydas_183369043.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Żółwie błotne | Тітаренко Михайло | [Болотні черепахи європейські (Emys orbicularis) у річці Лопань, Харків.jpg](https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D1%96_%D1%87%D0%B5%D1%80%D0%B5%D0%BF%D0%B0%D1%85%D0%B8_%D1%94%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D1%96_%28Emys_orbicularis%29_%D1%83_%D1%80%D1%96%D1%87%D1%86%D1%96_%D0%9B%D0%BE%D0%BF%D0%B0%D0%BD%D1%8C,_%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Wild cats
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Gepard | Hobbyfotowiki | [Cheetah (Acinonyx jubatus), Maasai Mara.jpg](https://commons.wikimedia.org/wiki/File:Cheetah_%28Acinonyx_jubatus%29,_Maasai_Mara.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Jaguar | Mark Bolnik | [Panthera onca 111593872.jpg](https://commons.wikimedia.org/wiki/File:Panthera_onca_111593872.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Jaguar odpoczywa | Ben P | [Panthera onca 130573519.jpg](https://commons.wikimedia.org/wiki/File:Panthera_onca_130573519.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Karakal | Christiaan Viljoen | [Caracal caracal caracal 109451869.jpg](https://commons.wikimedia.org/wiki/File:Caracal_caracal_caracal_109451869.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Karakal czujny | Christiaan Viljoen | [Caracal caracal caracal 61427348.jpg](https://commons.wikimedia.org/wiki/File:Caracal_caracal_caracal_61427348.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Karakal idzie | Justin Ponder | [Caracal caracal caracal 54847036.jpg](https://commons.wikimedia.org/wiki/File:Caracal_caracal_caracal_54847036.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lampart nocą | Senthiaathavan | [Sri Lankan leopard-Panthera pardus kotiya.jpg](https://commons.wikimedia.org/wiki/File:Sri_Lankan_leopard-Panthera_pardus_kotiya.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lew | Alan Manson | [Panthera leo melanochaita 249381338.jpg](https://commons.wikimedia.org/wiki/File:Panthera_leo_melanochaita_249381338.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Serwal | datadan | [Leptailurus serval 61666728.jpg](https://commons.wikimedia.org/wiki/File:Leptailurus_serval_61666728.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Tygrys bengalski | Asif N Khan | [Tiger - Ranthambore National Park 2012-06-04.jpg](https://commons.wikimedia.org/wiki/File:Tiger_-_Ranthambore_National_Park_2012-06-04.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Tygrys indyjski | Davidvraju | [Tigers-Kanha (9).jpg](https://commons.wikimedia.org/wiki/File:Tigers-Kanha_%289%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Żbik | AlienProduce | [1030Ελληνική αγριόγατα (Felis silvestris).jpg](https://commons.wikimedia.org/wiki/File:1030%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AE_%CE%B1%CE%B3%CF%81%CE%B9%CF%8C%CE%B3%CE%B1%CF%84%CE%B1_%28Felis_silvestris%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Dogs
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Beagle | Trougnouf (Benoit Brummer) | [Beagle in Viroinval (DSC04556).jpg](https://commons.wikimedia.org/wiki/File:Beagle_in_Viroinval_%28DSC04556%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Berneński pies | FriendlyToaster | [2-BerneseMountainDogInGrass.jpg](https://commons.wikimedia.org/wiki/File:2-BerneseMountainDogInGrass.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Border collie | Joselodos | [Border collie lying on the grass.jpg](https://commons.wikimedia.org/wiki/File:Border_collie_lying_on_the_grass.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Dalmatyńczyk | Biel1973 | [Dalmatasaltando.JPG](https://commons.wikimedia.org/wiki/File:Dalmatasaltando.JPG) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Dalmatyńczyk siedzi | Banderas | [Lemon Dalmatian.JPG](https://commons.wikimedia.org/wiki/File:Lemon_Dalmatian.JPG) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Golden retriever | Cheetyuh | [Golden Retriever Chewing A Stick.jpg](https://commons.wikimedia.org/wiki/File:Golden_Retriever_Chewing_A_Stick.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Husky | Olga1969 | [Portrait of husky.jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_husky.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Leśny pies | Hamoma30 | [Cute dog sitting in forest.jpg](https://commons.wikimedia.org/wiki/File:Cute_dog_sitting_in_forest.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Mokry retriever | W.carter | [Golden Retriever shaking off water.jpg](https://commons.wikimedia.org/wiki/File:Golden_Retriever_shaking_off_water.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Owczarek | Mostafameraji | [German Shepherd In Iran - Mashhad City 07.jpg](https://commons.wikimedia.org/wiki/File:German_Shepherd_In_Iran_-_Mashhad_City_07.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Owczarek niemiecki | Hans Kemperman , Pixabay | [German-shepherd-4040871920. (2).jpg](https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920._%282%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Retriever | Johan Spaedtke | [Golden Retriever adult.jpg](https://commons.wikimedia.org/wiki/File:Golden_Retriever_adult.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Samojed | PeCeT\_full | [Samoyed in the woods (54052050412).jpg](https://commons.wikimedia.org/wiki/File:Samoyed_in_the_woods_%2854052050412%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Ziewający pies | Picography | [Picography-dog-yawning-1.jpg](https://commons.wikimedia.org/wiki/File:Picography-dog-yawning-1.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Zimowy beagle | Mustang Joe | [Beagle Bailey.jpg](https://commons.wikimedia.org/wiki/File:Beagle_Bailey.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Zimowy pies | Dreamy Pixel | [Dog at Pokljuka.jpg](https://commons.wikimedia.org/wiki/File:Dog_at_Pokljuka.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Wolves
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Spojrzenie wilka | Nilesh Patel | [Wolf at Denali National Park.jpg](https://commons.wikimedia.org/wiki/File:Wolf_at_Denali_National_Park.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Wilk etiopski | Forest Botial-Jarvis | [Canis simensis - Forest Botial-Jarvis - 50013188.jpeg](https://commons.wikimedia.org/wiki/File:Canis_simensis_-_Forest_Botial-Jarvis_-_50013188.jpeg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wilk polarny | Stephan Sprinz | [Arctic Wolf in Aulavik National Park 04.jpg](https://commons.wikimedia.org/wiki/File:Arctic_Wolf_in_Aulavik_National_Park_04.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wilk szary | (c) Rob Foster, some rights reserved (CC BY) | [Gray Wolf imported from iNaturalist photo 130249023 on 10 September 2022.jpg](https://commons.wikimedia.org/wiki/File:Gray_Wolf_imported_from_iNaturalist_photo_130249023_on_10_September_2022.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wilk włoski | (c) Nicholas Moray Williams, some rights reserved (CC BY) | [Italian Wolf imported from iNaturalist photo 179960480 on 10 September 2022.jpg](https://commons.wikimedia.org/wiki/File:Italian_Wolf_imported_from_iNaturalist_photo_179960480_on_10_September_2022.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Marine mammals
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Delfin pręgoboki | Don Loarie | [Stenella coeruleoalba 7883078.jpg](https://commons.wikimedia.org/wiki/File:Stenella_coeruleoalba_7883078.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Delfiny | safaritravelplus | [Dolphin Ocean.jpg](https://commons.wikimedia.org/wiki/File:Dolphin_Ocean.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Delfiny długoszczękie | Jerome Paillet | [Dauphins à long bec (Stenella longirostris) (Ifremer 00627-73938 - 29353).jpg](https://commons.wikimedia.org/wiki/File:Dauphins_%C3%A0_long_bec_%28Stenella_longirostris%29_%28Ifremer_00627-73938_-_29353%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Foka podwodna | Jerome Paillet (IFREMER, Laboratoire d'Océanographie Physique et Spatiale, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané) | [Phoques gris (Halichoerus grypus) (Ifremer 00791-90313 - 51061).jpg](https://commons.wikimedia.org/wiki/File:Phoques_gris_%28Halichoerus_grypus%29_%28Ifremer_00791-90313_-_51061%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Foka pospolita | Mrkoww | [Harbor Seal (Phoca Vitulina) in Puget Sound Washington.jpg](https://commons.wikimedia.org/wiki/File:Harbor_Seal_%28Phoca_Vitulina%29_in_Puget_Sound_Washington.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Foka pływa | Mrkoww | [Harbor Seal (Phoca Vitulina) in Puget Sound Washington 3.jpg](https://commons.wikimedia.org/wiki/File:Harbor_Seal_%28Phoca_Vitulina%29_in_Puget_Sound_Washington_3.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Foka szara | Jerome Paillet (IFREMER, Laboratoire d'Océanographie Physique et Spatiale, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané) | [Phoques gris (Halichoerus grypus) (Ifremer 00791-90313 - 51056).jpg](https://commons.wikimedia.org/wiki/File:Phoques_gris_%28Halichoerus_grypus%29_%28Ifremer_00791-90313_-_51056%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Foki pospolite | Mrkoww | [Harbor Seal (Phoca Vitulina) in Puget Sound Washington 2.jpg](https://commons.wikimedia.org/wiki/File:Harbor_Seal_%28Phoca_Vitulina%29_in_Puget_Sound_Washington_2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Morsy | no rights reserved | [Atlantic Walrus imported from iNaturalist photo 310469583 on 1 January 2024.jpg](https://commons.wikimedia.org/wiki/File:Atlantic_Walrus_imported_from_iNaturalist_photo_310469583_on_1_January_2024.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Orka | steve b | [Orcinus orca 282691010.jpg](https://commons.wikimedia.org/wiki/File:Orcinus_orca_282691010.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Podwodny humbak | Stanislav Stelmakhovich | [A massive humpback whale glides directly beneath the camera.jpg](https://commons.wikimedia.org/wiki/File:A_massive_humpback_whale_glides_directly_beneath_the_camera.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Słonie morskie | Sarah Stierch | [Elephant Seals in California - Sarah Stierch.jpg](https://commons.wikimedia.org/wiki/File:Elephant_Seals_in_California_-_Sarah_Stierch.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Sharks
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Czarnopłetwy | Kai Squires | [Carcharhinus melanopterus 59687195.jpg](https://commons.wikimedia.org/wiki/File:Carcharhinus_melanopterus_59687195.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Głowa rekina | Dennis Hipp (Zepto) | [Head close-up of a Caribbean Reef Shark at Tiger Beach, Bahamas.jpg](https://commons.wikimedia.org/wiki/File:Head_close-up_of_a_Caribbean_Reef_Shark_at_Tiger_Beach,_Bahamas.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Odpoczywające rekiny | Alicia Christman | [Triaenodon obesus 459433809.jpg](https://commons.wikimedia.org/wiki/File:Triaenodon_obesus_459433809.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Rekin czarnopłetwy | Darren Obbard | [Carcharhinus melanopterus 261420865.jpg](https://commons.wikimedia.org/wiki/File:Carcharhinus_melanopterus_261420865.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Rekin rafowy | Dennis Hipp (Zepto) | [Full Shot of a Caribbean Reef Shark at Tiger Beach Bahamas.jpg](https://commons.wikimedia.org/wiki/File:Full_Shot_of_a_Caribbean_Reef_Shark_at_Tiger_Beach_Bahamas.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Rekin wąsaty | Jerome Paillet (IFREMER, Laboratoire d'Océanographie Physique et Spatiale, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané) | [Requin-nourrice atlantique (Ginglymostoma cirratum) (Ifremer 00618-73010 - 28878).jpg](https://commons.wikimedia.org/wiki/File:Requin-nourrice_atlantique_%28Ginglymostoma_cirratum%29_%28Ifremer_00618-73010_-_28878%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Stado rekinów | Dennis Hipp (Zepto) | [Caribbean Reef Shark School Tiger Beach Bahamas.jpg](https://commons.wikimedia.org/wiki/File:Caribbean_Reef_Shark_School_Tiger_Beach_Bahamas.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Żarłacz biały | GregAmptman | [Great White Shark Displaying a Bite Wound from Another Shark.jpg](https://commons.wikimedia.org/wiki/File:Great_White_Shark_Displaying_a_Bite_Wound_from_Another_Shark.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Żarłacz rafowy | Debra Baker | [Carcharhinus amblyrhynchos 367006665.jpg](https://commons.wikimedia.org/wiki/File:Carcharhinus_amblyrhynchos_367006665.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Octopuses
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Błękitne kręgi | Shaymary | [Blue-ringed octopus.jpg](https://commons.wikimedia.org/wiki/File:Blue-ringed_octopus.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Gwiaździsta ośmiornica | Semuasiji | [Agitated Starry Night Octopus.jpg](https://commons.wikimedia.org/wiki/File:Agitated_Starry_Night_Octopus.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Niebieskie pierścienie | Julian Finn | [Hapalochlaena maculosa side.jpg](https://commons.wikimedia.org/wiki/File:Hapalochlaena_maculosa_side.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ośmiornica brunatna | Xavier Caisey | [Poulpe commun (Octopus vulgaris) (Ifremer 00679-79134 - 31990).jpg](https://commons.wikimedia.org/wiki/File:Poulpe_commun_%28Octopus_vulgaris%29_%28Ifremer_00679-79134_-_31990%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ośmiornica dzienna | klukoff | [Octopus cyanea 138900133.jpg](https://commons.wikimedia.org/wiki/File:Octopus_cyanea_138900133.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ośmiornica piżmowa | libbykeatley | [Eledone cirrhosa Ireland 01.jpg](https://commons.wikimedia.org/wiki/File:Eledone_cirrhosa_Ireland_01.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ośmiornica zwyczajna | Matthias Huber | [Poulpe commun (Octopus vulgaris) (Ifremer 00618-73030 - 28930).jpg](https://commons.wikimedia.org/wiki/File:Poulpe_commun_%28Octopus_vulgaris%29_%28Ifremer_00618-73030_-_28930%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
