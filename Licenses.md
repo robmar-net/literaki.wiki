@@ -11,6 +11,8 @@ The words this game is played with are **not mine**. Six lists, each under its o
 them covered by the licence of the game — four from third parties, and two built by a project of
 ours from third-party sources.
 
+<a id="sjp"></a>
+
 ### polski — SJP.pl
 
 - **Source:** <https://sjp.pl/sl/growy/>, list version `20260820`, 3 240 471 entries
@@ -47,6 +49,8 @@ what was deliberately left out and why.
   A word these lists accept and sjp.pl has no entry for is shown with no explanation, which is a
   fact about the explanation source and not about whether the word was legal.
 
+<a id="enable1"></a>
+
 ### english — ENABLE1
 
 - **Source:** ENABLE (Enhanced North American Benchmark LExicon), by Alan Beale and M. Cooper —
@@ -56,6 +60,8 @@ what was deliberately left out and why.
 - **Attribution:** not required. Named here because a list nobody can name is a list nobody can check.
 - **Used exactly as published.**
 
+<a id="rla"></a>
+
 ### español — RLA-ES
 
 - **Source:** the free Spanish dictionaries of Santiago Bosio — <https://github.com/sbosio/rla-es>,
@@ -64,6 +70,8 @@ what was deliberately left out and why.
   <https://www.gnu.org/licenses/lgpl-3.0.en.html>. This project relies on the LGPL v3+.
 - **Attribution:** Spanish dictionaries by the RLA-ES project, © Santiago Bosio and contributors.
 - ⚠️ **Modified — see below.**
+
+<a id="spelluk"></a>
 
 ### українська — spell-uk
 
