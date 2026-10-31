@@ -1,7 +1,7 @@
 # Table photograph credits
 
-*The **329** table photographs all come from [Wikimedia Commons](https://commons.wikimedia.org/):
-**199** under **CC BY 4.0** and **130** under **CC0 1.0**. What was changed in them, and how they
+*The **379** table photographs all come from [Wikimedia Commons](https://commons.wikimedia.org/):
+**236** under **CC BY 4.0** and **143** under **CC0 1.0**. What was changed in them, and how they
 were chosen, is on the [licences page](Licenses#photos). No photographer endorses this game.*
 
 ## Cities
@@ -427,3 +427,78 @@ were chosen, is on the [licences page](Licenses#photos). No photographer endorse
 | Ośmiornica dzienna | klukoff | [Octopus cyanea 138900133.jpg](https://commons.wikimedia.org/wiki/File:Octopus_cyanea_138900133.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ośmiornica piżmowa | libbykeatley | [Eledone cirrhosa Ireland 01.jpg](https://commons.wikimedia.org/wiki/File:Eledone_cirrhosa_Ireland_01.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ośmiornica zwyczajna | Matthias Huber | [Poulpe commun (Octopus vulgaris) (Ifremer 00618-73030 - 28930).jpg](https://commons.wikimedia.org/wiki/File:Poulpe_commun_%28Octopus_vulgaris%29_%28Ifremer_00618-73030_-_28930%29.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Meerkats
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Czujna surykatka | Christiaan Viljoen | [Suricata suricatta suricatta 158786451.jpg](https://commons.wikimedia.org/wiki/File:Suricata_suricatta_suricatta_158786451.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Portret surykatki | RubenVanKuik | [Close-up of a meerkat.jpg](https://commons.wikimedia.org/wiki/File:Close-up_of_a_meerkat.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Rodzina surykatek | Christiaan Viljoen | [Suricata suricatta suricatta 146855709.jpg](https://commons.wikimedia.org/wiki/File:Suricata_suricatta_suricatta_146855709.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Surykatka | Dave Brown | [Suricata suricatta suricatta 97088339.jpg](https://commons.wikimedia.org/wiki/File:Suricata_suricatta_suricatta_97088339.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Surykatka wartownik | Christiaan Viljoen | [Suricata suricatta suricatta 122701905.jpg](https://commons.wikimedia.org/wiki/File:Suricata_suricatta_suricatta_122701905.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Surykatki razem | safaritravelplus | [Meerkats Africa.jpg](https://commons.wikimedia.org/wiki/File:Meerkats_Africa.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Słoneczna surykatka | Falado60 | [Meerkat on a Sunny Day.jpg](https://commons.wikimedia.org/wiki/File:Meerkat_on_a_Sunny_Day.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Trzy surykatki | Patrick Delhalt | [Suricata suricatta 50879489.jpg](https://commons.wikimedia.org/wiki/File:Suricata_suricatta_50879489.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wyprostowana surykatka | Candramawa99 | [Meerkat Solo Safari.jpg](https://commons.wikimedia.org/wiki/File:Meerkat_Solo_Safari.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+## Giant pandas
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Bambusowy obiad | MspreilsCN | [Panda eating Bamboo leaves.jpg](https://commons.wikimedia.org/wiki/File:Panda_eating_Bamboo_leaves.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Leśna panda | Mailvincelai | [Panda géant- Panda valley, Doujianyan, China.jpg](https://commons.wikimedia.org/wiki/File:Panda_g%C3%A9ant-_Panda_valley,_Doujianyan,_China.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Panda Qinling | no rights reserved | [Qinling Giant Panda, Shaanxi, China.jpg](https://commons.wikimedia.org/wiki/File:Qinling_Giant_Panda,_Shaanxi,_China.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Panda wypoczywa | Funmoring46 | [Pandas Chengdu March 2024.jpg](https://commons.wikimedia.org/wiki/File:Pandas_Chengdu_March_2024.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wesoła panda | Ashley98lee | [A Happy Panda.jpg](https://commons.wikimedia.org/wiki/File:A_Happy_Panda.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Red pandas
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Głodna ruda | Dinkum | [Ailurus fulgens eating.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_eating.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Panda himalajska | Mayankranjan486 | [Red Panda in Singalila National Park (West Bengal) 0Y7A8042.jpg](https://commons.wikimedia.org/wiki/File:Red_Panda_in_Singalila_National_Park_%28West_Bengal%29_0Y7A8042.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ruda figlarka | Supradai | [Red Panda DSC 3253 copy.jpg](https://commons.wikimedia.org/wiki/File:Red_Panda_DSC_3253_copy.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Ukryta panda | Marie Chappell | [Ailurus fulgens styani 59714096.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_styani_59714096.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Apes
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Ciemny gibon | Ian Dugdale | [Hylobates agilis 544306096.jpg](https://commons.wikimedia.org/wiki/File:Hylobates_agilis_544306096.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Dwa szympansy | Ben Costamagna | [Pan troglodytes verus 358759110.jpg](https://commons.wikimedia.org/wiki/File:Pan_troglodytes_verus_358759110.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Gibon białoręki | datadan | [Hylobates lar 56949039.jpg](https://commons.wikimedia.org/wiki/File:Hylobates_lar_56949039.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Gibon lar | Philipp | [Hylobates lar vestitus 144043153.jpg](https://commons.wikimedia.org/wiki/File:Hylobates_lar_vestitus_144043153.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Goryl górski | (c) Kai Squires, some rights reserved (CC BY) | [Mountain Gorilla imported from iNaturalist photo 61538782 on 21 May 2023.jpg](https://commons.wikimedia.org/wiki/File:Mountain_Gorilla_imported_from_iNaturalist_photo_61538782_on_21_May_2023.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Goryl nizinny | Tony King | [Gorilla gorilla gorilla 327975185.jpg](https://commons.wikimedia.org/wiki/File:Gorilla_gorilla_gorilla_327975185.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Hulok | কুমুদ ঘোষ | [A male Western Hoolock Gibbon from Hoollongapar Gibbon Sanctuary, Jorhat - Assam.jpg](https://commons.wikimedia.org/wiki/File:A_male_Western_Hoolock_Gibbon_from_Hoollongapar_Gibbon_Sanctuary,_Jorhat_-_Assam.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Orangutany | Hagai Aginta Ginting | [Kecupan untuk Ratna si Induk Orangutan.jpg](https://commons.wikimedia.org/wiki/File:Kecupan_untuk_Ratna_si_Induk_Orangutan.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Rodzina goryli | (c) Kai Squires, some rights reserved (CC BY) | [Mountain Gorilla imported from iNaturalist photo 61538780 on 21 May 2023.jpg](https://commons.wikimedia.org/wiki/File:Mountain_Gorilla_imported_from_iNaturalist_photo_61538780_on_21_May_2023.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Siamang | Cheongweei Gan | [Symphalangus syndactylus 252099208.jpg](https://commons.wikimedia.org/wiki/File:Symphalangus_syndactylus_252099208.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Szympans | Ben Costamagna | [Pan troglodytes verus 351293856.jpg](https://commons.wikimedia.org/wiki/File:Pan_troglodytes_verus_351293856.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Monkeys
+
+| Photo | Author | Source | Licence |
+|---|---|---|---|
+| Czepiak | Thomas Hirsch | [Ateles geoffroyi 210986461.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_210986461.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Dżelada | Leonard A. Floyd | [Gelada Baboon, Simien Mountains National Park, Ethiopian Highlands (32747669150).jpg](https://commons.wikimedia.org/wiki/File:Gelada_Baboon,_Simien_Mountains_National_Park,_Ethiopian_Highlands_%2832747669150%29.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Gereza | Tommy Andriollo | [Colobus guereza occidentalis 242498008.jpg](https://commons.wikimedia.org/wiki/File:Colobus_guereza_occidentalis_242498008.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Hulman | Renjith Jacob Mathews | [Semnopithecus priam 425214221.jpg](https://commons.wikimedia.org/wiki/File:Semnopithecus_priam_425214221.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Kapucynka | Dario Taraborelli | [Cebus capucinus 241523285.jpg](https://commons.wikimedia.org/wiki/File:Cebus_capucinus_241523285.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Koczkodan | Jeremiah Degenhardt | [Chlorocebus sabaeus 347165693.jpg](https://commons.wikimedia.org/wiki/File:Chlorocebus_sabaeus_347165693.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Koczkodan diadem | Darren Obbard | [Cercopithecus mitis manyaraensis 261673766.jpg](https://commons.wikimedia.org/wiki/File:Cercopithecus_mitis_manyaraensis_261673766.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Koczkodan zielony | Josefito123 | [Cercopiteco Verde (Chlorocebus pygerythrus) 2.jpg](https://commons.wikimedia.org/wiki/File:Cercopiteco_Verde_%28Chlorocebus_pygerythrus%29_2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lutung | Rejoice Gassah | [Trachypithecus phayrei 97885021.jpg](https://commons.wikimedia.org/wiki/File:Trachypithecus_phayrei_97885021.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lutung złoty | kalyanvarma | [Trachypithecus geei 348837004.jpg](https://commons.wikimedia.org/wiki/File:Trachypithecus_geei_348837004.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lutungi | Rejoice Gassah | [Trachypithecus phayrei 534315039.jpg](https://commons.wikimedia.org/wiki/File:Trachypithecus_phayrei_534315039.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Magot | Jakub Hałun | [Macaca sylvanus, Ouzoud Falls, Morocco, 20250126 1128 7323.jpg](https://commons.wikimedia.org/wiki/File:Macaca_sylvanus,_Ouzoud_Falls,_Morocco,_20250126_1128_7323.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Magoty | Jakub Hałun | [Macaca sylvanus, Ouzoud Falls, Morocco, 20250126 1436 7533.jpg](https://commons.wikimedia.org/wiki/File:Macaca_sylvanus,_Ouzoud_Falls,_Morocco,_20250126_1436_7533.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mona | martin ingemansson | [Cercopithecus mona 469766723.jpg](https://commons.wikimedia.org/wiki/File:Cercopithecus_mona_469766723.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Pawiany | Peter Archdale | [Papio papio 358586753.jpg](https://commons.wikimedia.org/wiki/File:Papio_papio_358586753.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Rezusy | Philip Nalangan | [Rhesus Macaque Shimla 1.jpg](https://commons.wikimedia.org/wiki/File:Rhesus_Macaque_Shimla_1.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Sajmiri | (c) Paul Hoekman, some rights reserved (CC BY) | [Humboldt’s Squirrel Monkey imported from iNaturalist photo 219111904 on 15 March 2024.jpg](https://commons.wikimedia.org/wiki/File:Humboldt%E2%80%99s_Squirrel_Monkey_imported_from_iNaturalist_photo_219111904_on_15_March_2024.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Skaczące dżelady | Ryan J. Burke (University of Oxford) | [Geladas in Ethopian Highlands.jpeg](https://commons.wikimedia.org/wiki/File:Geladas_in_Ethopian_Highlands.jpeg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Uistiti | Wilfredor | [Callithrix jacchus in Parque Bondinho Pão de Açúcar, Rio de Janeiro.jpg](https://commons.wikimedia.org/wiki/File:Callithrix_jacchus_in_Parque_Bondinho_P%C3%A3o_de_A%C3%A7%C3%BAcar,_Rio_de_Janeiro.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Wyjec | Irene | [Alouatta palliata 331232208.jpg](https://commons.wikimedia.org/wiki/File:Alouatta_palliata_331232208.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Śnieżny makak | Mark Bolnik | [Macaca fuscata 166252187.jpg](https://commons.wikimedia.org/wiki/File:Macaca_fuscata_166252187.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
