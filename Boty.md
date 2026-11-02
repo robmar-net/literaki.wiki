@@ -21,7 +21,8 @@ bez podanego przeciwnika nic nie znaczy. Bot wzorcowy to dawna Brynhildr, zamro�
 2026 razem z dawną listą słów (POP): nie siada przy stoliku, służy tylko do pomiarów i już się nie
 zmienia. Sam ze sobą zdobywa ≈ 360 przy SJP i ≈ 330 przy STANDARD. Są dwie kolumny: dla słownika SJP i dla STANDARD lub BROAD. Liczby
 zmierzono, zanim boty przeszły na POP00 i zanim przy SJP zaczęły znać tylko popularne słowa;
-czekają na nowy pomiar. **Aplikacja pokazuje przy nazwie bota liczbę dla słownika
+czekają na nowy pomiar. Wyjątkiem jest Jagienka: jej liczby zmierzono na nowo 31 października
+2026. **Aplikacja pokazuje przy nazwie bota liczbę dla słownika
 stołu**; przy Bà Triệu i Żubr ma zamiast liczby krótki opis:
 
 | | poziom | z botem wzorcowym, słownik SJP | z botem wzorcowym, STANDARD lub BROAD |

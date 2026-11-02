@@ -16,8 +16,8 @@ they decide.
 
 | level | how it chooses a move |
 |---|---|
-| **Janko** | Sees every move and **will not play one worth more than 6 points**. Refusal, not blindness. When nothing is cheap enough it passes — 7.4 % of its turns. |
-| **Gniewko** | The same, with the ceiling at 9 points. |
+| **Janko** | Sees every move and **draws a ceiling on each one that he will not go past**: mostly about 4 points (5 at a Polish table), now and then far more, so a big move is sometimes within reach. Refusal, not blindness. When nothing is under the ceiling he passes. |
+| **Gniewko** | The same, with the ceiling from 5 points (6 at a Polish table). When nothing is under it he plays his cheapest move instead of passing. |
 | **Jagienka** | **Misses moves.** Finds about a fifth of ordinary ones, a sixth of those laid alongside existing tiles, and less of a word with every letter past the second. At a Polish table, since 1 November 2026, she sees every move instead and draws a ceiling on each one, never under 100 points. |
 | **Bà Triệu** | Draws one of the six other engines anew **before every move**. |
 | **Brynhildr** | Finds about half the ordinary moves. At a Polish table, since 23 October 2026, she plays differently: she recalls words much as a person does and notices a move by where it lies on the board, about 19 points a game weaker than before. Since 27 October 2026 she also matches her strength to the player there (below). Her old self is frozen as **the reference bot** (below). |
@@ -40,7 +40,8 @@ points, because their ceiling bounds them anyway; Jagienka, Thalia and Grażyna 
 Those figures are measured against the reference bot, which knows only common words too (POP), and they were
 measured before Janko, Gniewko and Jagienka moved from POP0 to POP00. At an SJP table the cards
 still show the figures measured before the bots there knew only common words. Both are waiting
-for a new measurement. Brynhildr herself was re-measured on 24 October 2026: about 310 points a
+for a new measurement, except Jagienka's: re-measured on 31 October 2026, about 230 points a game
+against the reference bot at a STANDARD and at an SJP table alike. Brynhildr herself was re-measured on 24 October 2026: about 310 points a
 game against the reference bot, at a STANDARD and at an SJP table alike.
 
 **Brynhildr's strength is set per game at a Polish table** (since 27 October 2026). A new player
