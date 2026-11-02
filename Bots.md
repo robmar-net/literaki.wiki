@@ -18,7 +18,7 @@ they decide.
 |---|---|
 | **Janko** | Sees every move and **will not play one worth more than 6 points**. Refusal, not blindness. When nothing is cheap enough it passes — 7.4 % of its turns. |
 | **Gniewko** | The same, with the ceiling at 9 points. |
-| **Jagienka** | **Misses moves.** Finds about a fifth of ordinary ones, a sixth of those laid alongside existing tiles, and less of a word with every letter past the second. |
+| **Jagienka** | **Misses moves.** Finds about a fifth of ordinary ones, a sixth of those laid alongside existing tiles, and less of a word with every letter past the second. At a Polish table, since 1 November 2026, she sees every move instead and draws a ceiling on each one, never under 100 points. |
 | **Bà Triệu** | Draws one of the six other engines anew **before every move**. |
 | **Brynhildr** | Finds about half the ordinary moves. At a Polish table, since 23 October 2026, she plays differently: she recalls words much as a person does and notices a move by where it lies on the board, about 19 points a game weaker than before. Since 27 October 2026 she also matches her strength to the player there (below). Her old self is frozen as **the reference bot** (below). |
 | **Thalia** | Grażyna's evaluation **without the lookahead**, and one concession: inside a narrow window she takes the first move that **opens two word premiums**, deliberately, and pays a few points a game for it. |
@@ -31,7 +31,7 @@ they decide.
 Grażyna. Janko is left out on cost, Thalia on purpose, and Żubr searches differently.
 
 A weaker level is not always a blinder one: Janko and Gniewko see everything Grażyna sees and
-decline it, while Jagienka and Brynhildr genuinely overlook moves. Both make a weaker opponent, and
+decline it, while Brynhildr, and Jagienka away from a Polish table, genuinely overlook moves. Both make a weaker opponent, and
 they feel completely different across the board.
 
 **The table's word list matters too.** At a Polish table every level but Żubr knows only common

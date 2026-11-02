@@ -28,7 +28,7 @@ stołu**; przy Bà Triệu i Żubr ma zamiast liczby krótki opis:
 |---|---|---|---|
 | <img src="images/bot-janko.png" width="48" alt=""> | **Janko** | ≈ 100 | ≈ 90 |
 | <img src="images/bot-gniewko.png" width="48" alt=""> | **Gniewko** | ≈ 140 | ≈ 130 |
-| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 250 | ≈ 220 |
+| <img src="images/bot-novice.png" width="48" alt=""> | **Jagienka** | ≈ 230 | ≈ 230 |
 | <img src="images/bot-weird.png" width="48" alt=""> | **Bà Triệu** | ≈ 320 | nie mierzono |
 | <img src="images/bot-calm.png" width="48" alt=""> | **Brynhildr** | ≈ 350 | ≈ 340 |
 | <img src="images/bot-thalia.png" width="48" alt=""> | **Thalia** | ≈ 440 | ≈ 400 |
@@ -66,7 +66,9 @@ Cztery rzeczy, których tabela nie powie:
   turę, więc worek pustoszeje wolniej i ruchów jest sporo więcej. To jedyna zmiana, którą czuć od
   razu.
 - **Słabszy bot nie zawsze gorzej widzi.** Janko i Gniewko widzą wszystkie ruchy, które widzi
-  Grażyna, i odmawiają tych wysoko punktowanych; Jagienka i Brynhildr naprawdę przegapiają ruchy.
+  Grażyna, i odmawiają tych wysoko punktowanych; Brynhildr naprawdę przegapia ruchy.
+  Jagienka od 1 listopada 2026 widzi przy polskim stole wszystkie ruchy, ale co ruch losuje próg
+  (co najmniej 100 punktów), którego nie przekroczy.
   Jedno i drugie daje słabszego przeciwnika, ale przy planszy czuć to zupełnie inaczej.
 - **Thalia i Grażyna mają tę samą liczbę i to nie pomyłka.** Grażyna jest odrobinę silniejsza, ale
   różnica, która naprawdę je dzieli, to zamiar: Thalia **celowo** zostawia otwarte pola premii
