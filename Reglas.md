@@ -64,10 +64,11 @@ mesa con fichas de verdad.
 ### Qué diccionario decide
 
 Para el polaco, al crear una mesa eliges una de tres listas de palabras. La predeterminada es
-**SJP**, la lista de sjp.pl usada hasta ahora. Las otras dos, **STANDARD** y **BROAD**, las
-construimos nosotros: STANDARD sin formas arcaicas, BROAD con ellas. Una mesa conserva su lista
-durante toda la partida, y los bots juegan con la misma. La elección se ofrece solo al crear la
-mesa: en el salón no cambia nada.
+**STANDARD**, junto a **BROAD**; las dos las construimos nosotros: STANDARD sin formas arcaicas,
+BROAD con ellas. La tercera es **SJP**, la lista de sjp.pl, y sigue disponible. La pantalla de crear
+mesa recuerda la lista de su última mesa, y los Salones juegan con STANDARD. Una mesa conserva su
+lista durante toda la partida. Las palabras las comprueba la lista de la mesa; los bots, salvo
+Żubr, solo juegan palabras comunes de ella — [más en la página de los bots](Jugar-con-bots).
 
 Cómo se construyeron nuestras listas, y los criterios con los que se juzgó cada palabra, está
 documentado en la [wiki del proyecto del diccionario](https://github.com/robmar-net/literaki-slownik/wiki).

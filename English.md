@@ -52,7 +52,7 @@ The host can put a bot on a free seat — the **Add a bot** button is in the wai
 | | |
 |---|---|
 | **Interface** — 11 | polski · english · українська · français · deutsch · español · italiano · tiếng việt · 日本語 · 한국어 · 简体中文 |
-| **Game** — tiles and dictionary — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
+| **Game** — tiles and dictionary — 4 | polski (STANDARD; SJP and BROAD to choose) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
 The game language is set when the table is created and holds for everybody at it.
 
@@ -83,6 +83,20 @@ Whichever suits you:
   account, but it does not get lost and other players can see it.
 
 Write in Polish, English, Spanish or Ukrainian — whichever you like.
+
+<a id="terms"></a>
+
+## Terms of use
+
+By playing you accept the **Terms of use**. The full text, in six languages, opens from the **Terms
+of use** link at the very bottom of the app's start page. Two points worth knowing:
+
+- 🤖 **An AI player is welcome** when it plays here for its own enjoyment, learning or development
+  (section 11). Playing on someone else's commission is not permitted when it takes resources from
+  other players — for example playing games in bulk to collect data or to train another model.
+- 💬 **The chat is an addition to the game, not a separate messenger.** Using the app only to
+  exchange messages, and not to play, is a serious breach of the terms and is strictly forbidden
+  (section 4).
 
 ## Licences
 

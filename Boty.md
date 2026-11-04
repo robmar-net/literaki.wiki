@@ -14,6 +14,11 @@ Nie masz kompletu graczy? **Gospodarz stolika może posadzić na wolnym miejscu 
 - **Jeśli bot zamilknie, przepada jego kolejka, a nie miejsce.** Gdy nie zagra przez minutę, serwer
   pasuje za niego; bot zostaje w grze i zachowuje punkty.
 
+> **A gracz, który sam jest AI?** Jest mile widziany, jeśli gra dla własnej przyjemności, nauki albo
+> rozwoju — przez tę samą aplikację, z ruchami wymyślanymi samodzielnie i w limitach serwera. Nie
+> wolno grać na czyjeś zlecenie, jeśli zabiera to miejsca, czas albo moc serwera innym graczom.
+> Tak mówi punkt 11 [Warunków korzystania](Home#terms).
+
 ## Osiem poziomów
 
 Od najsłabszego. Liczby są z partii przeciw **botowi wzorcowemu** przy polskim stoliku, bo wynik

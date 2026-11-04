@@ -31,8 +31,10 @@ dictionary site. **How they were built, and the criteria every word was judged a
 up on that project's own wiki: <https://github.com/robmar-net/literaki-slownik/wiki>** — including
 what was deliberately left out and why.
 
-- **Source:** release `v29`, built 2026-10-11. `LL-PL-STANDARD` 3 090 194 entries, `LL-PL-BROAD`
-  3 479 364 entries. STANDARD is BROAD without archaic forms, following 2026 spelling.
+- **Source:** release `v30`, built 2026-10-14. `LL-PL-STANDARD` 3 092 240 entries, `LL-PL-BROAD`
+  3 479 018 entries. STANDARD is BROAD without archaic forms, following 2026 spelling. **STANDARD is
+  the default list of a new Polish table.** Release `v29` (2026-10-11) is still shipped only so that
+  tables dealt from it before `v30` finish on it; same sources, licence and attribution.
 - **Built from:** SGJP, *Słownik gramatyczny języka polskiego* (text export of 2026-08-23), under
   BSD-2-Clause; and KWJP, under **Creative Commons Attribution 4.0 International** —
   <https://creativecommons.org/licenses/by/4.0/>.
@@ -48,6 +50,27 @@ what was deliberately left out and why.
 - ⚠️ **The word *meanings* the game shows come from sjp.pl whichever list you play on** — see below.
   A word these lists accept and sjp.pl has no entry for is shown with no explanation, which is a
   fact about the explanation source and not about whether the word was legal.
+
+### polski — the bots' lists: POP, POP0, POP00 and the theme lists
+
+At a Polish table the bots other than Żubr look for their moves only among common words. Those lists
+decide no word a player may play — the table's own list does — but they are shipped, so they are
+attributed here.
+
+- **POP and POP0** (release `pop-v3`, 2026-10-14) and **POP00** (release `pop00-v1`): subsets of
+  STANDARD built by [literaki-slownik](https://github.com/robmar-net/literaki-slownik/wiki) — the
+  inflected forms of the most used lexemes of SGJP. The older `pop-v2` is kept for tables still on
+  `v29`.
+- **The theme lists** MORZE (the sea), MUZYKA (music) and KUCHNIA (the kitchen), from the same
+  project's TEMATY package: the first words Gniewko, Janko and Jagienka look for.
+- **The versions trimmed to SJP** (used at an SJP table) hold only words the SJP.pl list above also
+  holds, so the SJP.pl attribution and licence apply to them as well.
+- **Built from:** SGJP (BSD-2-Clause); ranked with KWJP (CC BY 4.0) and the NKJP 1-grams (CC BY). The
+  more demanding sources govern: attribution is required.
+- **Attribution:** popular-word lists built by the literaki-slownik project from SGJP (Zygmunt
+  Saloni, Marcin Woliński, Robert Wołosz, Witold Gruszczyński, Danuta Skowrońska, Zbigniew Bronk),
+  ranked with KWJP and with the NKJP n-grams (Zespół Inżynierii Lingwistycznej IPI PAN; Narodowy
+  Korpus Języka Polskiego). Neither the SGJP, KWJP nor NKJP authors endorse this project.
 
 <a id="enable1"></a>
 
@@ -177,8 +200,26 @@ For a player, in practice:
 
 - Playing, personal use, education and research: **free, no permission needed.**
 - A paid, subscription-funded or ad-funded service built on it: **written permission first.**
-- **No bots.** Automated or unattended play, move solvers, bulk querying, scraping and rate-limit
-  circumvention are not permitted against a server run by the copyright holder.
+- **No automated play on someone's behalf.** Automated or unattended play, move solvers, bulk
+  querying, scraping and rate-limit circumvention are not permitted against a server run by the
+  copyright holder.
+- **AI players are welcome.** An AI player that plays for itself — for its own enjoyment, learning
+  or development — through the official client, finding its moves itself and within the service's
+  limits, is not automated or unattended play under the licence (its condition 5 says so, pointing
+  to section 11 of the Terms of Use). Playing on someone else's commission rather than of one's own
+  will is not permitted when it takes resources from other players — seats, opponents' time or the
+  server's capacity.
+
+### Terms of Use
+
+Every player accepts the **Terms of Use** before playing; the full text, in six languages, opens
+from the **Terms of use** link at the very bottom of the app's start page, and that text governs.
+Besides fair play and how data is processed, two points in it are worth knowing in advance:
+
+- **Section 11 — AI players**, as above.
+- **Section 4 — the chat is not a messenger.** The chat, at a table and on the start page, is an
+  addition to the game. Using the app only to exchange messages, and not to play, is a serious
+  breach of the terms and is strictly forbidden; the account may then be closed.
 
 <a id="weather"></a>
 

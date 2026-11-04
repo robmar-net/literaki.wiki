@@ -2,12 +2,12 @@
 
 ← [Start](Home)
 
-Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak czy inaczej:
+Grać można bez konta. Co jest zapisywane tak czy inaczej:
 
 - **imię, które podasz**, i identyfikator gracza — trzymane w Twojej przeglądarce (`localStorage`);
   imię trafia też na serwer, kiedy siadasz, i zostaje przy Twoim wpisie gracza;
-- **stan stolika i czat** — na serwerze; stan **ginie razem ze stolikiem**, a czat jest usuwany
-  **7 dni** po zakończeniu partii;
+- **stan stolika i czat** — na serwerze; stan znika razem ze stolikiem, ale **zakończone partie zostają na serwerze**,
+  żeby gracze, którzy w nich grali, mogli je przejrzeć; czat jest usuwany **7 dni** po zakończeniu partii;
 - **u dostawcy modeli językowych — tylko przy stoliku, przy którym gospodarz włączył rozmowę z
   botami:** wiadomości czatu tego stolika oraz stan partii potrzebny do rozmowy są wysyłane do
   usługi OpenRouter i do dostawców modeli, do których ona kieruje zapytania, wyłącznie w trybie bez
@@ -19,7 +19,9 @@ Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak
 - **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po
   **siedmiu dniach** (powiadomienie przychodzi 12, 4 i 1 godzinę wcześniej);
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez
-  **7 dni** i żadnej dłuższej retencji nie deklaruje.
+  **7 dni** i żadnej dłuższej retencji nie deklaruje;
+- **codzienna kopia wszystkich danych serwera** — tylko do odtworzenia serwera po awarii, usuwana
+  po **45 dniach**; to, co usunięto w grze, może w kopiach zostać do 45 dni.
 
 **Konto dokłada do tego, na serwerze:**
 
@@ -29,13 +31,24 @@ Grać można bez konta, a bez konta nic tutaj nie przeżywa stolika. Co jest tak
 - **Twój login**, czyli imię, pod którym grasz;
 - **Twoje hasło jako skrót**, nigdy samo hasło;
 - **Twoje zdjęcie**, jeśli je dodasz;
-- język, w którym czytasz, oraz kiedy konto powstało i kiedy było ostatnio używane.
+- język, w którym czytasz, oraz kiedy konto powstało i kiedy było ostatnio używane;
+- **co Żubr wie o tym, jak grasz** — gdy grasz na koncie przy stoliku z Żubrem, serwer zapisuje
+  obserwacje Twoich ruchów (jak długo myślisz, ile płytek kładziesz, jak często wymieniasz albo
+  pasujesz, jak długie są Twoje słowa), także z partii, które oglądać mogą tylko gracze. Żubr używa
+  ich do wyboru ruchów; widzisz je tylko Ty, na karcie Żubra. Są przechowywane, dopóki jest konto;
+  usunięcie partii z Twojej listy usuwa obserwacje z niej, a wyłączenie rozmów z botami ich nie usuwa;
+- **prywatne wiadomości i notatki o innych graczach** — przechowywane, dopóki ich nie usuniesz;
+  **nie są szyfrowane end-to-end**, więc operator i hosting mają techniczną możliwość ich odczytu.
 
 Zalogowanie trzyma się na urządzeniu **30 dni** od ostatniego użycia. **Wyloguj się** kasuje to, co
 trzymała ta przeglądarka — sesję, identyfikator, imię i zapisane partie.
 
 **Usuń zdjęcie** zdejmuje zdjęcie z serwera, kiedy zechcesz. **Nie ma przycisku, który kasuje całe
 konto**; jeśli tego chcesz, napisz — adresy są w [Kontakcie](Kontakt).
+
+**To jest skrót.** Pełna lista — także czat na stronie startowej, nauka i trening, zgłoszenia i
+pamięć botów — jest w **Warunkach korzystania**, punkty 8 i 9 (link na dole strony startowej
+aplikacji). Jeśli coś tu się z nimi nie zgadza, wiążą Warunki.
 
 ### Twoje zdjęcie
 

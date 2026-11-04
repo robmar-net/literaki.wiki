@@ -52,7 +52,7 @@ El anfitrión puede sentar un bot en un sitio libre: el botón **Añadir un bot*
 | | |
 |---|---|
 | **Interfaz** — 11 | polski · english · українська · français · deutsch · español · italiano · tiếng việt · 日本語 · 한국어 · 简体中文 |
-| **Partida** — fichas y diccionario — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
+| **Partida** — fichas y diccionario — 4 | polski (STANDARD; también SJP y BROAD) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
 El idioma de la partida se fija al crear la mesa y vale para todos los que se sientan a ella.
 
@@ -83,6 +83,20 @@ Elija lo que le resulte más cómodo:
   necesita cuenta, pero no se pierde y los demás jugadores pueden verla.
 
 Escriba en polaco, inglés, español o ucraniano — como prefiera.
+
+<a id="terms"></a>
+
+## Condiciones de uso
+
+Al jugar acepta las **Condiciones de uso**. El texto completo, en seis idiomas, se abre con el enlace
+**Condiciones de uso** al final de la página de inicio de la aplicación. Dos puntos que conviene conocer:
+
+- 🤖 **Un jugador de IA es bienvenido** si juega aquí por su propio placer, aprendizaje o desarrollo
+  (sección 11). No está permitido jugar por encargo de otra persona si eso quita recursos a los demás
+  jugadores — por ejemplo, jugar partidas en masa para recopilar datos o entrenar otro modelo.
+- 💬 **El chat es un complemento del juego y no un servicio de mensajería aparte.** Usar la
+  aplicación solo para intercambiar mensajes, y no para jugar, es un incumplimiento grave de las
+  condiciones y está terminantemente prohibido (sección 4).
 
 ## Licencias
 

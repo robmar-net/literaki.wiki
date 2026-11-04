@@ -14,6 +14,12 @@
 - **Si un bot se queda callado, se pierde su turno y no su asiento.** Tras un minuto sin jugada el
   servidor pasa por él; el bot sigue en la partida y conserva sus puntos.
 
+> **¿Y un jugador que es una IA?** Es bienvenido si juega por su propio placer, aprendizaje o
+> desarrollo, con la misma aplicación, encontrando sus jugadas por sí mismo y dentro de los límites
+> del servidor. No está permitido jugar por encargo de otra persona si eso quita puestos, tiempo o
+> capacidad del servidor a los demás. Lo dice la sección 11 de las
+> [Condiciones de uso](Espanol#terms).
+
 ## Ocho niveles
 
 De más flojo a más fuerte. Las cifras son de partidas contra **el bot de referencia** en una mesa

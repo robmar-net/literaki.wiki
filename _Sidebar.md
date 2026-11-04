@@ -8,9 +8,9 @@
 
 **Inne**
 
-Wersja Android (prawie gotowa pierwsza wersja)
+Android: w budowie, jeszcze nie ma w Google Play
 
-Wersja iOS (nie rozpoczęta)
+iPhone: osobnej aplikacji nie planujemy — dodaj literakilounge.com do ekranu początkowego
 
 ---
 

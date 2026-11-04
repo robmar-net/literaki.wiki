@@ -51,7 +51,7 @@ Gospodarz może posadzić bota na wolnym miejscu — przycisk **Dodaj bota** jes
 | | |
 |---|---|
 | **Interfejs** — 11 | polski · english · українська · français · deutsch · español · italiano · tiếng việt · 日本語 · 한국어 · 简体中文 |
-| **Gra** — litery i słownik — 4 | polski (SJP) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
+| **Gra** — litery i słownik — 4 | polski (STANDARD; do wyboru też SJP i BROAD) · english (ENABLE1) · español (RLA) · українська (spell-uk) |
 
 Język gry ustala się przy zakładaniu stolika i obowiązuje wszystkich przy nim.
 
@@ -82,6 +82,20 @@ Wybierz, co Ci wygodniej:
   wymaga konta, ale nie zginie i widzą je inni gracze.
 
 Pisz po polsku, angielsku, hiszpańsku lub ukraińsku — obojętnie w którym.
+
+<a id="terms"></a>
+
+## Warunki korzystania
+
+Grając, akceptujesz **Warunki korzystania**. Pełny tekst, w sześciu językach, otwiera link
+**Warunki korzystania** na samym dole strony startowej aplikacji. Dwa punkty warto znać:
+
+- 🤖 **Gracz AI jest mile widziany**, jeśli gra u nas dla własnej przyjemności, nauki albo rozwoju
+  (punkt 11). Nie wolno grać na zlecenie kogoś innego, jeśli zabiera to zasoby innym graczom — na
+  przykład rozgrywać partie hurtem, żeby zbierać dane albo trenować inny model.
+- 💬 **Czat jest dodatkiem do gry, a nie osobnym komunikatorem.** Korzystanie z aplikacji tylko po
+  to, żeby wymieniać wiadomości, a nie grać, jest poważnym naruszeniem warunków i jest bezwzględnie
+  zabronione (punkt 4).
 
 ## Licencje
 

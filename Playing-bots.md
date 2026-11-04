@@ -14,6 +14,11 @@ waiting room, and only the host sees it.
 - **If a bot goes quiet, its turn passes rather than its seat.** After a minute without a move the
   server passes for it; the bot stays in the game and keeps its score.
 
+> **And a player who is an AI itself?** Welcome, when it plays for its own enjoyment, learning or
+> development — through the same app, finding its moves itself and within the server's limits.
+> Playing on someone's commission is not permitted when it takes seats, time or server capacity from
+> other players. That is section 11 of the [Terms of use](English#terms).
+
 ## Eight levels
 
 Weakest first. The figures come from games against **the reference bot** at an English table,

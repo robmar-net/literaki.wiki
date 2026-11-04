@@ -63,10 +63,12 @@ hints are off: the risk runs both ways, as at a table with real tiles.
 
 ### Which dictionary decides
 
-For Polish, you pick one of three word lists when you create a table. The default is **SJP**, the
-sjp.pl list used until now. The other two, **STANDARD** and **BROAD**, we build ourselves: STANDARD
-without archaic forms, BROAD including them. A table keeps its list for the whole game, and bots
-play the same one. The choice is offered only at table creation — nothing in the salon changes.
+For Polish, you pick one of three word lists when you create a table. The default is **STANDARD**, beside
+**BROAD** — both built by us: STANDARD without archaic forms, BROAD including them. The third is
+**SJP**, the sjp.pl list, and it stays on offer. The create screen remembers the list of your last
+table, and the Parlours play on STANDARD. A table keeps its list for the whole game. The table's list
+checks the words; the bots other than Żubr play only common words from it —
+[more on the bots page](Playing-bots).
 
 How our lists were built, and the criteria every word was judged against, is written up on the
 [dictionary project's wiki](https://github.com/robmar-net/literaki-slownik/wiki). The licence terms

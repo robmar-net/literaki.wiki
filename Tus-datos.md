@@ -2,14 +2,14 @@
 
 ← [Inicio](Espanol)
 
-Se puede jugar sin cuenta, y sin ella nada de lo de aquí sobrevive a la mesa. Lo que existe en
-cualquier caso:
+Se puede jugar sin cuenta. Lo que se guarda en cualquier caso:
 
 - **el nombre que escriba** y un identificador de jugador, guardados en su propio navegador
   (`localStorage`); el nombre llega además al servidor cuando usted se sienta, y se queda en su
   registro de jugador;
-- **el estado de la mesa y el chat**, en el servidor; el estado **desaparece con la mesa**, y el chat
-  se borra **7 días** después de que termine la partida;
+- **el estado de la mesa y el chat**, en el servidor; el estado desaparece con la mesa, pero **las partidas
+  terminadas se quedan en el servidor** para que los jugadores que las jugaron puedan revisarlas; el
+  chat se borra **7 días** después de que termine la partida;
 - **con el proveedor de modelos de lenguaje — solo en una mesa donde el anfitrión activó la
   conversación con bots:** los mensajes del chat de esa mesa y el estado de la partida necesario
   para la conversación se envían al servicio OpenRouter y a los proveedores de modelos a los que
@@ -22,7 +22,9 @@ cualquier caso:
 - su **derecho a volver** a una mesa caduca a las **48 horas**; las mesas abandonadas se limpian a
   los **siete días** (con un aviso 12, 4 y 1 hora antes);
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
-  mantiene consultables durante **7 días** y no declara una retención mayor.
+  mantiene consultables durante **7 días** y no declara una retención mayor;
+- **una copia diaria de todos los datos del servidor**, solo para restaurar el servidor tras un fallo,
+  que se borra a los **45 días**; lo que se borró en el juego puede seguir en esas copias hasta 45 días.
 
 **Una cuenta añade, en el servidor:**
 
@@ -33,7 +35,15 @@ cualquier caso:
 - **su nombre de acceso**, que es el nombre con el que juega;
 - **su contraseña como resumen**, nunca la contraseña;
 - **su foto**, si añade una;
-- el idioma en el que lee, y cuándo se creó la cuenta y cuándo se usó por última vez.
+- el idioma en el que lee, y cuándo se creó la cuenta y cuándo se usó por última vez;
+- **lo que Żubr sabe de cómo juega** — cuando juega con su cuenta en una mesa con Żubr, el servidor
+  guarda observaciones de sus jugadas (cuánto piensa, cuántas fichas coloca, con qué frecuencia
+  cambia o pasa, qué longitud tienen sus palabras), también de partidas que solo pueden ver los
+  jugadores. Żubr las usa para elegir sus jugadas; solo usted las ve, en la tarjeta de Żubr. Se
+  guardan mientras exista la cuenta; quitar una partida de su lista borra sus observaciones, y
+  desactivar la conversación con bots no las borra;
+- **los mensajes privados y las notas sobre otros jugadores** — se guardan hasta que los borre;
+  **no tienen cifrado de extremo a extremo**, así que el operador y el alojamiento pueden técnicamente leerlos.
 
 La sesión iniciada dura **30 días** en un dispositivo desde la última vez que lo usó. **Cerrar
 sesión** borra lo que este navegador guardaba: la sesión, el identificador, el nombre y sus partidas
@@ -41,6 +51,11 @@ guardadas.
 
 **Quitar la foto** retira una foto del servidor cuando usted quiera. **No hay ningún botón que borre
 una cuenta entera**; si es eso lo que quiere, escríbame: las direcciones están en [Contacto](Contacto).
+
+**Esto es un resumen.** La lista completa — también el chat de la página de inicio, el aprendizaje y
+el entrenamiento, los informes y la memoria de los bots — está en las **Condiciones de uso**,
+secciones 8 y 9 (el enlace al final de la página de inicio de la aplicación). Si esta página y ellas
+no coinciden, rigen las Condiciones.
 
 ### Tu foto
 

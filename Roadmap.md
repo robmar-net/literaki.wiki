@@ -8,11 +8,19 @@ Co jest już w grze, co dopracowujemy i co planujemy. Kolejność i szczegóły 
 
 Rzeczy, które są już na [literakilounge.com](https://literakilounge.com) i można ich używać dzisiaj:
 
-- **Żubr — ósmy poziom bota.** Najmocniejszy i wciąż rozwijany. [Jak grają boty](Bots) opisuje, czym różni się od pozostałych *(po angielsku)*.
-- **Siła botów zmierzona w każdym języku.** Liczba przy nazwie bota pochodzi teraz ze stolików w języku gry — polskim, angielskim, hiszpańskim albo ukraińskim.
-- **Objaśnienia słów.** Przytrzymaj literę na planszy przy polskim stoliku, a zobaczysz, co znaczy jej słowo — ze słownika sjp.pl, za zgodą Zespołu SJP.PL.
-- **Rozmowa z botami** — w testach, dla zapisanych kont, włączana świadomie dla konkretnego stołu.
-- Trzy pozycje z tej roadmapy, opisane niżej.
+- **Lounge** — rozmowa na stronie startowej, w pokojach polskim, angielskim, hiszpańskim i ukraińskim, z odpowiedziami, reakcjami i kartami partii.
+- **Wiadomości prywatne** między kontami i prywatne notatki o innych graczach.
+- **Nauka i Trening** — krótka nauka gry na start, a potem zadania: słowa z siedmiu liter i najlepszy ruch w pozycji.
+- **Słownik STANDARD jest domyślny**, a ekran zakładania stolika pamięta listę z ostatniego stolika. SJP zostaje do wyboru.
+- **Ekran Słowniki** i nazwy list słów jako linki do ich opisu.
+- **Boty mają swoje tematy i swój charakter** — Gniewko najpierw szuka słów o morzu, Janko o muzyce, Jagienka o kuchni.
+- **Brynhildr dopasowuje siłę do Ciebie**, a **Żubr poznaje Twój styl gry**; na karcie bota widzisz Wasz bilans i to, co bot o Tobie wie.
+- **Workowy** — postać, która nie gra, tylko komentuje przy stoliku i w Lounge.
+- **Objaśnienia słów** we wszystkich czterech językach gry.
+- **Link do zakończonej partii**, który można komuś wysłać.
+- **Gazetka** — krótkie wiadomości o nowościach, prosto w aplikacji.
+
+Bieżące nowości pokazuje sama aplikacja, w Gazetce — ta lista nie musi być pełna.
 
 ---
 
@@ -95,15 +103,13 @@ Dzięki temu kolejne tworzenie stołu wymaga znacznie mniej klikania.
 
 Zapamiętane ustawienia są powiązane z kontem, a nie z jedną przeglądarką — wracają na każdym urządzeniu, na którym się zalogujesz. Gość ma tę pamięć tylko na swoim urządzeniu.
 
-> **Słownik:** każdy język gry ma dziś dokładnie jeden słownik, więc nie ma z czego wybierać ani czego zapamiętywać — wybór języka od razu daje jego słownik. Pamięć słownika dla danego języka zrobimy w dniu, w którym jakiś język dostanie drugi.
+> **Słownik:** polski ma trzy listy słów, i ekran zakładania stolika pamięta tę z Twojego ostatniego stolika. Pozostałe języki mają po jednej.
 
 ### Rozmowa z botami pozostaje świadomym wyborem
 
 **Już działa.**
 
-Ustawienie **„Boty rozmawiają”** nie jest zapamiętywane.
-
-Nowy stolik zawsze zaczyna z ustawieniem **„Boty milczą”**, a rozmowę z botami trzeba świadomie włączyć dla konkretnego stołu.
+Rozmowa z botami jest testem, do którego trzeba się najpierw zapisać w **Ustawieniach**. Kto jest zapisany, przy zakładaniu stolika ma ją od razu włączoną i może ją wyłączyć, zanim utworzy stolik. Szczegóły: [Boty](Boty#czat-z-botami-test).
 
 ---
 
@@ -115,10 +121,18 @@ Nie oznacza to automatycznego dodania nowych języków samej rozgrywki ani nowyc
 
 ---
 
-## 🔬 W toku
+## 🧭 Dokąd zmierzamy
 
-- **Rozwój Żubra.** Kierunki są wypisane na stronie [Jak grają boty](Bots).
-- **Wersja na Androida.** Pierwsza wersja jest prawie gotowa.
+Kierunki, nie terminy:
+
+- **Android w Google Play.** Aplikacja na Androida jest w budowie i jeszcze jej tam nie ma. Osobnej aplikacji na iPhone'a nie planujemy — wystarczy dodać literakilounge.com do ekranu początkowego.
+- **Boty bliższe człowiekowi** — grające jak ludzie, lepiej dopasowane do przeciwnika i ciekawsze w rozmowie. Jak grają dziś, opisuje strona [Jak grają boty](Bots) *(po angielsku)*.
+- **Słowniki** — dopracowywanie naszych list słów i nowe tematy. Postęp opisuje [wiki słowników](https://github.com/robmar-net/literaki-slownik/wiki).
+- **Nauka i trening** — więcej rodzajów zadań i lekcji.
+- **Lounge i rozmowy** — wygodniejsze spotykanie się, żeby razem zagrać.
+- **Uczciwość, którą da się sprawdzić** — [losowanie płytek](Losowanie) jest jawne i chcemy, żeby takie było wszystko, co wpływa na wynik.
+
+Kolejność i zakres się zmieniają; co już działa, widać w aplikacji.
 
 ---
 

@@ -2,13 +2,13 @@
 
 ← [Start](English)
 
-You can play without an account, and without one nothing here outlives the table. What exists either
-way:
+You can play without an account. What is kept either way:
 
 - **the name you type** and a player id — kept in your own browser (`localStorage`); the name also
   reaches the server when you sit down, and stays on your player row;
-- **the table state and the chat** — on the server; the state **dies with the table**, and the chat
-  is deleted **7 days** after the game ends;
+- **the table state and the chat** — on the server; the state goes with the table, but **finished games stay on the
+  server** so that the players who played them can review them; the chat is deleted **7 days** after
+  the game ends;
 - **with the language-model provider — only at a table where the host turned bot conversation on:**
   that table's chat messages and the game state the conversation needs are sent to the OpenRouter
   service and to the model providers it routes requests to, under a zero-data-retention policy only.
@@ -19,7 +19,9 @@ way:
 - your **right to return** to a table expires after **48 hours**; abandoned tables are swept after
   **seven days** (with a notification 12, 4 and 1 hour before);
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and
-  states no longer retention.
+  states no longer retention;
+- **a daily copy of all the server's data** — only for restoring the server after a failure, deleted
+  after **45 days**; what was deleted in the game can remain in those copies for up to 45 days.
 
 **An account adds, on the server:**
 
@@ -30,13 +32,24 @@ way:
 - **your login**, which is the name you play under;
 - **your password as a hash**, never the password itself;
 - **your photograph**, if you added one;
-- the language you read in, and when the account was made and last used.
+- the language you read in, and when the account was made and last used;
+- **what Żubr knows about how you play** — when you play on your account at a table with Żubr, the
+  server records observations of your moves (how long you think, how many tiles you lay, how often
+  you exchange or pass, how long your words are), also from games only the players may watch. Żubr
+  uses them to choose its moves; only you see them, on Żubr's card. They are kept while the account
+  exists; removing a game from your list removes its observations, and turning bot chat off does not;
+- **private messages and notes about other players** — kept until you delete them; **they are not
+  end-to-end encrypted**, so the operator and the host are technically able to read them.
 
 Staying signed in on a device lasts **30 days** from the last time you used it. **Sign out** erases
 what this browser was keeping — the session, the id, the name, and your saved games.
 
 **Remove the photo** takes a photograph off the server whenever you want. **There is no button that
 deletes a whole account**; if that is what you want, write to me — the addresses are under [Contact](Contact).
+
+**This is a summary.** The full list — the start-page chat, learning and training, reports and the
+bots' memory too — is in the **Terms of use**, sections 8 and 9 (the link at the very bottom of the
+app's start page). Where this page and they disagree, the Terms bind.
 
 ### Your photo
 
