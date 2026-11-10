@@ -31,11 +31,12 @@ dictionary site. **How they were built, and the criteria every word was judged a
 up on that project's own wiki: <https://github.com/robmar-net/literaki-slownik/wiki>** — including
 what was deliberately left out and why.
 
-- **Source:** release `v30`, built 2026-10-14. `LL-PL-STANDARD` 3 092 240 entries, `LL-PL-BROAD`
-  3 479 018 entries. STANDARD is BROAD without archaic forms, following 2026 spelling. **STANDARD is
-  the default list of a new Polish table.** Release `v29` (2026-10-11) is still shipped only so that
-  tables dealt from it before `v30` finish on it; same sources, licence and attribution.
-- **Built from:** SGJP, *Słownik gramatyczny języka polskiego* (text export of 2026-08-23), under
+- **Source:** release `v31`, built 2026-11-09. `LL-PL-STANDARD` 3 092 261 entries, `LL-PL-BROAD`
+  3 479 039 entries. STANDARD is BROAD without archaic forms, following 2026 spelling. **STANDARD is
+  the default list of a new Polish table.** Releases `v30` (2026-10-14) and `v29` (2026-10-11) are
+  still shipped only so that tables dealt from them before `v31` finish on them; same sources,
+  licence and attribution.
+- **Built from:** SGJP, *Słownik gramatyczny języka polskiego* (text export of 2026-10-18), under
   BSD-2-Clause; and KWJP, under **Creative Commons Attribution 4.0 International** —
   <https://creativecommons.org/licenses/by/4.0/>.
 - **Licence:** the more demanding of the two sources governs what we must do. CC BY 4.0 requires
