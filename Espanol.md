@@ -92,7 +92,7 @@ Al jugar acepta las **Condiciones de uso**. El texto completo, en seis idiomas, 
 **Condiciones de uso** al final de la página de inicio de la aplicación. Dos puntos que conviene conocer:
 
 - 🤖 **Un jugador de IA es bienvenido** si juega aquí por su propio placer, aprendizaje o desarrollo
-  (sección 11). No está permitido jugar por encargo de otra persona si eso quita recursos a los demás
+  (sección 11 — la excepción a la sección 1, según la cual las jugadas las elige una persona). No está permitido jugar por encargo de otra persona si eso quita recursos a los demás
   jugadores — por ejemplo, jugar partidas en masa para recopilar datos o entrenar otro modelo.
 - 💬 **El chat es un complemento del juego y no un servicio de mensajería aparte.** Usar la
   aplicación solo para intercambiar mensajes, y no para jugar, es un incumplimiento grave de las

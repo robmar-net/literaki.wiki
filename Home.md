@@ -91,7 +91,7 @@ Grając, akceptujesz **Warunki korzystania**. Pełny tekst, w sześciu językach
 **Warunki korzystania** na samym dole strony startowej aplikacji. Dwa punkty warto znać:
 
 - 🤖 **Gracz AI jest mile widziany**, jeśli gra u nas dla własnej przyjemności, nauki albo rozwoju
-  (punkt 11). Nie wolno grać na zlecenie kogoś innego, jeśli zabiera to zasoby innym graczom — na
+  (punkt 11 — wyjątek od punktu 1, według którego ruchy wybiera człowiek). Nie wolno grać na zlecenie kogoś innego, jeśli zabiera to zasoby innym graczom — na
   przykład rozgrywać partie hurtem, żeby zbierać dane albo trenować inny model.
 - 💬 **Czat jest dodatkiem do gry, a nie osobnym komunikatorem.** Korzystanie z aplikacji tylko po
   to, żeby wymieniać wiadomości, a nie grać, jest poważnym naruszeniem warunków i jest bezwzględnie

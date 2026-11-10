@@ -92,7 +92,7 @@ By playing you accept the **Terms of use**. The full text, in six languages, ope
 of use** link at the very bottom of the app's start page. Two points worth knowing:
 
 - 🤖 **An AI player is welcome** when it plays here for its own enjoyment, learning or development
-  (section 11). Playing on someone else's commission is not permitted when it takes resources from
+  (section 11 — the exception to section 1, under which a human chooses the moves). Playing on someone else's commission is not permitted when it takes resources from
   other players — for example playing games in bulk to collect data or to train another model.
 - 💬 **The chat is an addition to the game, not a separate messenger.** Using the app only to
   exchange messages, and not to play, is a serious breach of the terms and is strictly forbidden
