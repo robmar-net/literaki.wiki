@@ -16,7 +16,8 @@ clock, four playable languages. **No account needed.**
 
 1. Open **[literakilounge.com](https://literakilounge.com)** and click **New table** (on a phone: on the **Tables** tab).
 2. Pick the game language, the number of seats (2–4), the clock and the **word checking** —
-   [auto-validation or challenge](Rules#checking). Every option explains itself on the screen.
+   [auto-validation or challenge](Rules#checking), and whether the next player may
+   accept a word off the list. Every option explains itself on the screen.
 3. Decide **who may join** (by invitation only, or anybody) and **who can watch**.
 4. **Create the table** and invite players: with the link, the six-character code or — if they have
    an account — by name, with the **Invite a player** field in the waiting room.

@@ -16,7 +16,8 @@ cuatro jugadores, reloj de ajedrez y cuatro idiomas jugables. **Sin registro.**
 
 1. Abra **[literakilounge.com](https://literakilounge.com)** y pulse **Mesa nueva** (en el teléfono: en la pestaña **Mesas**).
 2. Elija el idioma de la partida, el número de sitios (2–4), el reloj y la **comprobación de
-   palabras**: [validación automática o impugnación](Reglas#checking). Cada opción se explica sola en la pantalla.
+   palabras**: [validación automática o impugnación](Reglas#checking), y si el siguiente jugador puede
+   aceptar una palabra fuera de la lista. Cada opción se explica sola en la pantalla.
 3. Decida **quién puede unirse** (solo por invitación o cualquiera) y **quién puede mirar**.
 4. Pulse **Crear la mesa** e invite a los jugadores: con el enlace, el código de seis caracteres o,
    si tienen cuenta, por su nombre, con el campo **Invitar a un jugador** de la sala de espera.

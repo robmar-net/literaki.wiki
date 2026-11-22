@@ -54,12 +54,28 @@ palabra. Tiene dos límites:
 
 Al crear una mesa elija uno de los dos modos; rige para todos los que se sienten a ella.
 
-**Validación automática** — *una palabra fuera del diccionario no se puede jugar*. Los avisos de
+**Validación automática** — *una palabra fuera del diccionario no se puede jugar*,
+salvo que la acepte el siguiente jugador (más abajo). Los avisos de
 validez están activos, así que verá si la palabra pasa antes de confirmarla.
 
 **Impugnación** — *el siguiente jugador puede impugnar la palabra*. Una impugnación errónea cuesta
 un turno. Los avisos de validez están desactivados: el riesgo corre en ambos sentidos, como en una
 mesa con fichas de verdad.
+
+### Una palabra fuera de la lista
+
+Con validación automática, si no hay ningún bot en la mesa, una palabra que no está en la lista no
+tiene por qué perderse. El juego pregunta si dejar la decisión al siguiente jugador. Cuando el
+siguiente jugador abre el tablero, ve una ventana: quién jugó, qué palabras se formaron y cuáles no
+están en la lista. Puede aceptar la palabra o no.
+
+- **Acepto:** la palabra se queda con sus puntos y el siguiente jugador juega su turno. Si con esa
+  palabra quien la jugó se queda sin fichas con la bolsa vacía, la partida termina.
+- **No acepto:** la jugada vuelve y quien la jugó juega otra cosa. Todos en la mesa ya han visto
+  sus letras.
+- En un turno se puede hacer como máximo 2 veces. En el turno siguiente la cuenta empieza de nuevo.
+- Quien crea la mesa elige en **Palabras fuera de la lista**: «Decide el siguiente jugador» (por
+  defecto) o «Rechazadas al instante».
 
 ### Qué diccionario decide
 

@@ -16,7 +16,8 @@ kolor płytki **pasuje** do koloru pola. Dwóch do czterech graczy, zegar szacho
 
 1. Wejdź na **[literakilounge.com](https://literakilounge.com)** i kliknij **Nowy stolik** (na telefonie: w zakładce **Stoliki**).
 2. Wybierz język gry, liczbę miejsc (2–4), zegar i sposób **sprawdzania słów** —
-   [autowalidację albo kwestionowanie](Zasady#checking). Każda opcja opisuje się na ekranie sama.
+   [autowalidację albo kwestionowanie](Zasady#checking) i to, czy słowo spoza
+   listy może przyjąć następny gracz. Każda opcja opisuje się na ekranie sama.
 3. Zdecyduj, **kto może dołączyć** (tylko z zaproszeniem albo każdy) i **kto może oglądać**.
 4. **Utwórz stolik** i zaproś graczy: linkiem, sześcioznakowym kodem albo — jeśli ktoś ma konto —
    po imieniu, polem **Zaproś gracza** w poczekalni.

@@ -53,12 +53,27 @@ położenie słowa. Ma dwa ograniczenia:
 
 Zakładając stolik wybierasz jeden z dwóch trybów, i obowiązuje on wszystkich przy stole.
 
-**Autowalidacja** — *nie da się położyć słowa spoza słownika*. Podpowiedź legalności jest włączona,
+**Autowalidacja** — *nie da się położyć słowa spoza słownika*, chyba że przyjmie je
+następny gracz (niżej). Podpowiedź legalności jest włączona,
 więc widzisz, czy słowo przejdzie, zanim je zatwierdzisz.
 
 **Kwestionowanie słów** — *następny gracz może zakwestionować słowo*. Błędne zakwestionowanie
 kosztuje kolejkę. Podpowiedź legalności jest wyłączona: ryzyko jest po obu stronach, jak przy stole
 z prawdziwymi płytkami.
+
+### Słowo spoza listy
+
+Przy autowalidacji, gdy przy stoliku nie ma bota, słowo spoza listy nie musi przepaść. Gra pyta,
+czy zdać się na decyzję następnego gracza. Gdy następny gracz wejdzie na planszę, zobaczy okno: kto
+zagrał, jakie słowa powstały i które są spoza listy. Może przyjąć słowo albo go nie przyjąć.
+
+- **Przyjmuję:** słowo zostaje z punktami, a następny gracz gra swoją turę. Jeśli słowo kończy
+  płytki gracza przy pustym worku, partia się kończy.
+- **Nie przyjmuję:** ruch wraca i gracz zagrywa inaczej. Wszyscy przy stoliku widzieli już jego
+  litery.
+- W jednej turze można tak zrobić najwyżej 2 razy. W następnej turze liczy się od nowa.
+- Zakładający stolik wybiera w opcji **Słowa spoza listy**: „Decyduje następny gracz” (domyślnie)
+  albo „Odrzucane od razu”.
 
 ### Który słownik decyduje
 

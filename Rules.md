@@ -55,11 +55,27 @@ has two limits:
 
 When you create a table you pick one of two modes, and it applies to everybody at that table.
 
-**Auto-validation** — *a word outside the dictionary cannot be played*. Legality hints are on, so
+**Auto-validation** — *a word outside the dictionary cannot be played*, unless the
+next player accepts it (see below). Legality hints are on, so
 you can see whether a word will pass before you commit it.
 
 **Challenge** — *the next player may challenge the word*. A wrong challenge costs a turn. Legality
 hints are off: the risk runs both ways, as at a table with real tiles.
+
+### A word off the list
+
+At auto-validation, with no bot at the table, a word that is not on the list need not be lost. The
+game asks whether to leave the decision to the next player. When the next player opens the board,
+they see a window: who played, which words were formed and which of them are not on the list. They
+may accept the word or not.
+
+- **Accept:** the word stays with its points, and the next player plays their turn. If the word
+  plays away the mover's last tiles with the bag empty, the game ends.
+- **Don't accept:** the move goes back and the mover plays something else. Everyone at the table
+  has already seen their letters.
+- This can be done at most 2 times in one turn. The count starts again on the next turn.
+- Whoever creates the table chooses under **Words off the list**: "The next player decides" (the
+  default) or "Rejected at once".
 
 ### Which dictionary decides
 
