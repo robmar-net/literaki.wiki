@@ -238,6 +238,21 @@ location, and the bots are told that Warsaw is not where any player is.
 - It is forecast data, not an observation. A forecast more than two hours old, or one that could
   not be fetched, is not handed to the bots at all.
 
+<a id="warsaw-events"></a>
+
+## City events context for bot chat
+
+In bot conversation, a bot's background context may also include upcoming cultural and municipal
+events in **Warsaw**: the server fetches the public cultural calendar from the City of Warsaw's
+open-data portal, filters entries for safety and tone, and keeps accepted items in a short-lived
+cache. As with the weather, it never requests, infers or stores a player's location, and the bots
+are told that Warsaw is not where any player is.
+
+- **Source and attribution:** *City events: City of Warsaw (CC BY)* — data from the
+  [City of Warsaw open-data portal (`dane.um.warszawa.pl`)](https://dane.um.warszawa.pl/pl/catalogue/ba202e4b-dfa9-440c-83c0-0b3517520cb8),
+  used under Creative Commons Attribution (`CC BY`). The app shows the same line under the AI
+  conversation details.
+
 ## The name
 
 **"Literaki"** is a word game created in 2002 by **Marek Futręga** for kurnik.pl, where its
