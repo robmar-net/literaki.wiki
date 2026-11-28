@@ -48,9 +48,10 @@ what was deliberately left out and why.
   `ATTRIBUTIONS.md` and `LIMITATIONS.md`.
 - **Two independent builds produced identical files** (`readiness: VERIFIED`), and the build refuses
   to write an artefact unless every word of the source list is found in the result.
-- ⚠️ **The word *meanings* the game shows come from sjp.pl whichever list you play on** — see below.
-  A word these lists accept and sjp.pl has no entry for is shown with no explanation, which is a
-  fact about the explanation source and not about whether the word was legal.
+- ⚠️ **The word *meanings* the game shows come from sjp.pl, Wikisłownik and Słowosieć whichever
+  list you play on** — see below. A word these lists accept and none of the three explains is shown
+  with no explanation, which is a fact about the explanation sources and not about whether the word
+  was legal.
 
 ### polski — the bots' lists: POP, POP0, POP00 and the theme lists
 
@@ -152,14 +153,50 @@ and carry no licence of their own: they belong to sjp.pl's contributors, are sho
 permission of the **SJP.PL team** (2026-09-23), are never copied or redistributed, and are credited
 exactly as the team asked — by the link *sjp.pl/SŁOWO* alone, with no author and no date.
 
+sjp.pl is shown first. Since 2026-11-27 the same explanation can also hold a block from
+[Wikisłownik](#the-word-meanings-from-wiktionary) and one from [Słowosieć](#slowosiec) for each
+base word of the held word, each under its own name, licence and link and never merged into the
+sjp.pl text. A source with no entry for the word is simply not shown.
+
 ## The word meanings from Wiktionary
 
 The English, Spanish and Ukrainian explanations come from **en.wiktionary.org**,
-**es.wiktionary.org** and **uk.wiktionary.org**. They are **not part of any word list** — no wiki
+**es.wiktionary.org** and **uk.wiktionary.org**, and the Polish ones, beside sjp.pl and Słowosieć,
+from **pl.wiktionary.org**, shown as *Wikisłownik*, which is read for every base word of a held
+Polish word. They are **not part of any word list** — no wiki
 decides whether a word may be played — and they are used under **CC BY-SA 4.0**, the one licence
 here with a share-alike term. Each is fetched while you play and never stored, and each is shown
 shortened: its wiki is named beside it, the licence is linked, and so is the entry itself, from
 which the list of everyone who wrote it is one click away. Nobody at Wikimedia endorses this game.
+
+<a id="slowosiec"></a>
+
+## The word meanings from Słowosieć (plWordNet)
+
+For each base word of a held Polish word the game also shows the glosses of **Słowosieć**, the
+Polish wordnet published as plWordNet by Wrocław University of Technology. Like the explanations
+above, they are **not part of any word list** and decide nothing about whether a word may be played.
+
+- **Source:** <https://slowosiec.pl/> (its search, and the sense pages a block links to) and
+  <https://api.slowosiec.pl/> (the senses of a word). Only base words are looked up, never the
+  inflected form a player laid. Fetched while you play, held in the server's memory for a day at
+  most, and never written to the database or to any file.
+- **Licence:** the **plWordNet License**, as the site publishes it at
+  <https://slowosiec.pl/pl/about#license>. It permits use, copying and distribution for any purpose
+  and without fee, provided its copyright notice and disclaimer travel with every copy:
+  *"plWordNet 4.2 © 2020 by Wrocław University of Technology. All rights reserved."* The data is
+  provided *"AS IS"*, with no representations or warranties. The full text, quoted whole as the page
+  gave it on 2026-11-27, is in `NOTICE`.
+- **The versions do not agree**, and that is recorded rather than resolved: the licence names
+  plWordNet 4.2 (2020), while the data the site serves is labelled *Słowosieć [ver.5.0]*. The site's
+  footer names CC BY-SA 4.0; that covers the website's own content, not the wordnet's data, and is
+  not the licence these glosses are used under.
+- **Shortened:** only glosses are shown, at most eight senses of one word, and every block says
+  *skrócone* (shortened). Examples, relations and the rest of the wordnet are not shown.
+- **Attribution:** every block carries the name *Słowosieć*, a *plWordNet* badge linking to the
+  licence, and a link to the sense's own page on slowosiec.pl.
+- Wrocław University of Technology and the authors of Słowosieć do not sponsor, endorse or take part
+  in this game.
 
 <a id="photos"></a>
 
