@@ -16,6 +16,13 @@ Grać można bez konta. Co jest zapisywane tak czy inaczej:
   postacią bota: daty, wyniki, rozstrzygnięcia oraz imiona pozostałych graczy w tych partiach;
   partie, które gracz usunął ze swojej listy, są pomijane. Nie są wysyłane Twój adres e-mail, hasło,
   identyfikator ani adres IP;
+- **wspomnienia Brynhildr, wyszukiwane po znaczeniu:** każdy urywek jej wspomnień (z miejsc
+  publicznych i z rozmów prywatnych) jest wysyłany jeden raz, bez loginu autora, przez naszą bramkę
+  do modelu w AWS Bedrock w Unii Europejskiej (Frankfurt), i tylko wtedy, gdy jego autor — przy
+  rozmowie prywatnej każda osoba z listy tego wspomnienia — ma włączone rozmowy z botami
+  i zaakceptował obecne warunki. Obok urywka przechowywany jest liczbowy zapis jego znaczenia
+  (około 1 KB), usuwany razem z nim. Przed jej myślą trafia tam też najwyżej 2 KB ostatnich
+  wiadomości, które ją wywołały, na tych samych warunkach;
 - **prawo powrotu** do stolika wygasa po **48 godzinach**, porzucone stoliki są sprzątane po
   **siedmiu dniach** (powiadomienie przychodzi 12, 4 i 1 godzinę wcześniej);
 - **logi serwera** — nie są nigdzie wysyłane; hosting (fly.io) trzyma je przeszukiwalnie przez

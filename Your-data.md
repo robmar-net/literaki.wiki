@@ -16,6 +16,13 @@ You can play without an account. What is kept either way:
   games against the same bot character is sent too: dates, scores, results and the names of the
   other players in those games; games a player has removed from their list are left out. Your e-mail
   address, password, identifier and IP address are not sent;
+- **Brynhildr's memories, searched by meaning:** each excerpt of her memories (public places and
+  private conversations) is sent once, without its author's login, through our gateway to an
+  embedding model on AWS Bedrock in the European Union (Frankfurt), and only when its author — for a
+  private conversation, every person on that memory's list — has bot conversations on and has
+  accepted the current terms. A numeric representation of its meaning (about 1 KB) is kept beside the
+  excerpt and is deleted with it. Before her thought, at most 2 KB of the latest messages that
+  prompted it are sent there under the same conditions;
 - your **right to return** to a table expires after **48 hours**; abandoned tables are swept after
   **seven days** (with a notification 12, 4 and 1 hour before);
 - **server logs** — not shipped anywhere; the host (fly.io) keeps them searchable for **7 days** and

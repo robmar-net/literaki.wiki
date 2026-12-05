@@ -19,6 +19,14 @@ Se puede jugar sin cuenta. Lo que se guarda en cualquier caso:
   y los nombres de los demás jugadores de esas partidas; se omiten las partidas que un jugador haya
   quitado de su lista. No se envían su dirección de correo, su contraseña, su identificador ni su
   dirección IP;
+- **los recuerdos de Brynhildr, buscados por su significado:** cada fragmento de sus recuerdos (de
+  lugares públicos y de conversaciones privadas) se envía una sola vez, sin el login de su autor, a
+  través de nuestra pasarela a un modelo en AWS Bedrock en la Unión Europea (Fráncfort), y solo
+  cuando su autor — en una conversación privada, cada persona de la lista de ese recuerdo — tiene
+  activadas las conversaciones con bots y aceptó las condiciones vigentes. Junto al fragmento se
+  guarda una representación numérica de su significado (unos 1 KB), que se borra con él. Antes de un
+  pensamiento suyo, se envían allí como mucho 2 KB de los últimos mensajes que lo provocaron, con las
+  mismas condiciones;
 - su **derecho a volver** a una mesa caduca a las **48 horas**; las mesas abandonadas se limpian a
   los **siete días** (con un aviso 12, 4 y 1 hora antes);
 - **los registros del servidor** — no se envían a ninguna parte; el alojamiento (fly.io) los
