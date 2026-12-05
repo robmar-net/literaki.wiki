@@ -10,8 +10,11 @@ You can play without an account. What is kept either way:
   server** so that the players who played them can review them; the chat is deleted **7 days** after
   the game ends;
 - **with the language-model provider — only at a table where the host turned bot conversation on:**
-  that table's chat messages and the game state the conversation needs are sent to the OpenRouter
-  service and to the model providers it routes requests to, under a zero-data-retention policy only.
+  that table's chat messages and the game state the conversation needs are sent to our gateway, and from it to models in the AWS Bedrock service in European Union
+  regions. Conversations with Brynhildr go through our gateway to Anthropic (the Claude models)
+  instead, when everyone whose messages are sent has given the bot-conversation consent and confirmed
+  being an adult in a supported region; Anthropic may keep what it receives for a limited time and
+  may process it outside the European Economic Area, including in the United States.
   For each player at that table who is signed in to an account, the record of their earlier finished
   games against the same bot character is sent too: dates, scores, results and the names of the
   other players in those games; games a player has removed from their list are left out. Your e-mail

@@ -9,9 +9,13 @@ Grać można bez konta. Co jest zapisywane tak czy inaczej:
 - **stan stolika i czat** — na serwerze; stan znika razem ze stolikiem, ale **zakończone partie zostają na serwerze**,
   żeby gracze, którzy w nich grali, mogli je przejrzeć; czat jest usuwany **7 dni** po zakończeniu partii;
 - **u dostawcy modeli językowych — tylko przy stoliku, przy którym gospodarz włączył rozmowę z
-  botami:** wiadomości czatu tego stolika oraz stan partii potrzebny do rozmowy są wysyłane do
-  usługi OpenRouter i do dostawców modeli, do których ona kieruje zapytania, wyłącznie w trybie bez
-  zatrzymywania danych (zero data retention). Dla każdego gracza przy tym stoliku, który jest
+  botami:** wiadomości czatu tego stolika oraz stan partii potrzebny do rozmowy są wysyłane do naszej
+  bramki, a z niej do modeli w usłudze AWS Bedrock w regionach Unii Europejskiej. Rozmowy
+  z Brynhildr idą zamiast tego przez naszą bramkę do Anthropic (modele Claude), gdy każda osoba,
+  której wiadomości są wysyłane, wyraziła zgodę na rozmowy z botami i potwierdziła, że jest
+  pełnoletnia i przebywa w obsługiwanym regionie; Anthropic może przechowywać otrzymane dane przez
+  ograniczony czas i przetwarzać je poza Europejskim Obszarem Gospodarczym, w tym w Stanach
+  Zjednoczonych. Dla każdego gracza przy tym stoliku, który jest
   zalogowany na konto, wysyłany jest też zapis jego wcześniejszych zakończonych partii z tą samą
   postacią bota: daty, wyniki, rozstrzygnięcia oraz imiona pozostałych graczy w tych partiach;
   partie, które gracz usunął ze swojej listy, są pomijane. Nie są wysyłane Twój adres e-mail, hasło,
