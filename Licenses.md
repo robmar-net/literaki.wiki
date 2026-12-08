@@ -1,9 +1,11 @@
 # Licences and attribution
 
-*One page, in English, for all four languages. Licence terms translated four times are four texts
-that can disagree, and none of the four word-list licences is mine to reword. The full texts are
-`LICENSE` and `NOTICE` in the source repository — which is private — and those govern; this is a
-summary that discharges the attribution the licences require.*
+*One text, in English, for every language of the app. Licence terms translated eleven times are
+eleven texts that can disagree, and none of the word-list licences is ours to reword. This is the
+**binding text** of the attribution: the app shows it on its licences screen, it is kept as
+`ATTRIBUTION.md` in the source repository, and the wiki's Licenses page is a copy of it. The full
+licence texts are `LICENSE` and `NOTICE` in the same repository — which is private — and those
+govern the licences themselves; this discharges the attribution they require.*
 
 ## The word lists
 
@@ -208,9 +210,9 @@ A table outside the Salons can be shown with a photograph. There are **379** of 
 dedicated to the public domain under **CC0 1.0** (<https://creativecommons.org/publicdomain/zero/1.0/>).
 None of them is covered by the licence of the game.
 
-- **Attribution:** every photograph is credited on its own page,
-  [Table photograph credits](Photo-credits) — its name in the game, its author, its page on
-  Commons and its licence. CC0 does not require this; they are credited anyway, the same way.
+- **Attribution:** every photograph is credited under itself, wherever the app shows it — its
+  author, its licence and its page on Commons, beside a link to this section. CC0 does not require
+  this; they are credited anyway, the same way.
 - **Modified — every one of them.** Each was cropped to a square, scaled down to 1024 × 1024 and
   256 × 256 pixels, converted to sRGB and saved as WebP with its metadata removed. Nothing was
   painted over, combined or added.
@@ -231,7 +233,7 @@ which places it outside the OSI definition.
 carries there: it is written so that, if the source is ever opened, it is opened so the game's
 fairness can be inspected and not so the game can be resold. **Checking a deal does not wait on
 that** — the commitment on the table card and the check on the result screen work today and need no
-source at all. [How the tiles are drawn](Randomness) sets out the whole mechanism, and says where
+source at all. [How the tiles are drawn](https://github.com/robmar-net/literaki/wiki/Randomness) sets out the whole mechanism, and says where
 that check stops.
 
 For a player, in practice:
@@ -251,7 +253,7 @@ For a player, in practice:
 ### Terms of Use
 
 Every player accepts the **Terms of Use** before playing; the full text, in six languages, opens
-from the **Terms of use** link at the very bottom of the app's start page, and that text governs.
+from the **Terms of use** link in the app, and that text governs.
 Besides fair play and how data is processed, two points in it are worth knowing in advance:
 
 - **Section 11 — AI players**, as above.
