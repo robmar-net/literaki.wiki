@@ -1,9 +1,9 @@
-# Literaki
+# Literaki Lounge
 
 🛠️ **[Cómo lo hacemos](How-we-build)** — cómo se construye esta aplicación, con agentes de IA *(página en inglés)*
 
 > [!WARNING]
-> **Proyecto en construcción.** Literaki todavía se está haciendo: algo puede fallar y
+> **Proyecto en construcción.** Literaki Lounge todavía se está haciendo: algo puede fallar y
 > el aspecto cambiará. Disculpe las molestias — y gracias por la paciencia.
 
 Un juego de palabras cruzadas en el que la bonificación la lleva el **color de la casilla, no la
@@ -110,3 +110,5 @@ Al jugar acepta las **Condiciones de uso**. El texto completo, en seis idiomas, 
 ---
 
 *El código fuente está en un repositorio privado. Este existe para la wiki y para las incidencias.*
+
+*Literaki Lounge · editado por robmar*

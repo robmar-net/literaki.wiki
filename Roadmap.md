@@ -89,7 +89,7 @@ Kto w danym momencie nie chce dostawać żadnych wyzwań, wyłącza wszystkie mo
 
 **Już działa.**
 
-Po utworzeniu stolika Literaki pamiętają:
+Po utworzeniu stolika Literaki Lounge pamięta:
 
 - język gry,
 - liczbę miejsc,
@@ -138,4 +138,4 @@ Kolejność i zakres się zmieniają; co już działa, widać w aplikacji.
 
 ## 🛠️ Roadmapa jest orientacyjna
 
-Literaki są aktywnie rozwijane. Funkcje oznaczone jako planowane mogą się jeszcze zmienić w trakcie implementacji i testów.
+Literaki Lounge jest aktywnie rozwijane. Funkcje oznaczone jako planowane mogą się jeszcze zmienić w trakcie implementacji i testów.

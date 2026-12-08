@@ -1,8 +1,8 @@
-# How we build Literaki
+# How we build Literaki Lounge
 
 *This page is in English only.*
 
-We build Literaki with AI coding agents. A person decides what to build and approves what ships; the
+We build Literaki Lounge with AI coding agents. A person decides what to build and approves what ships; the
 agents write most of the code. This page says which tool does which part of the work, and how the
 work is organised.
 

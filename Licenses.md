@@ -221,7 +221,7 @@ None of them is covered by the licence of the game.
 
 ## The game
 
-**Literaki Online — Source Licence.** © 2026 Robert Maron.
+**Literaki Lounge — Source Licence.** © 2026 Robert Maron.
 
 **This is not an open-source licence**, and its own text says so first: conditions 1–3 are BSD
 3-Clause verbatim, but two further conditions restrict **commercial use** and **automated access**,

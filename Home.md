@@ -1,9 +1,9 @@
-# Literaki
+# Literaki Lounge
 
 🛠️ **[Jak to robimy](How-we-build)** — jak powstaje ta aplikacja, z pomocą agentów AI *(strona po angielsku)*
 
 > [!WARNING]
-> **Projekt w budowie.** Literaki dopiero powstają: coś może nie działać, a wygląd
+> **Projekt w budowie.** Literaki Lounge dopiero powstaje: coś może nie działać, a wygląd
 > jeszcze się zmieni. Przepraszamy — i dziękujemy za cierpliwość.
 
 Krzyżówkowa gra w słowa, w której premię niesie **kolor pola, a nie litera** — i liczy się to, czy
@@ -109,3 +109,5 @@ Grając, akceptujesz **Warunki korzystania**. Pełny tekst, w sześciu językach
 ---
 
 *Kod źródłowy jest w prywatnym repozytorium. To repo istnieje dla tej wiki i dla zgłoszeń.*
+
+*Literaki Lounge · wydawca: robmar*

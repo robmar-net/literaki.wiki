@@ -1,9 +1,9 @@
-# Literaki
+# Literaki Lounge
 
 🛠️ **[How we build it](How-we-build)** — how this application is written, with AI coding agents
 
 > [!WARNING]
-> **Work in progress.** Literaki is still being built: things may break and the look
+> **Work in progress.** Literaki Lounge is still being built: things may break and the look
 > will still change. Sorry about that — and thank you for your patience.
 
 A crossword word game where the bonus is carried by the **colour of the square, not the letter** —
@@ -110,3 +110,5 @@ of use** link at the very bottom of the app's start page. Two points worth knowi
 ---
 
 *The source code lives in a private repository. This one exists for the wiki and for tickets.*
+
+*Literaki Lounge · published by robmar*
