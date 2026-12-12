@@ -30,5 +30,4 @@ iPhone: osobnej aplikacji nie planujemy — dodaj literakilounge.com do ekranu p
 
 🛠️ [How we build](How-we-build)
 🤖 [How the bots play](Bots)
-📄 [Licences](Licenses)
 🐛 [Issues](https://github.com/robmar-net/literaki/issues/new/choose)

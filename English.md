@@ -101,7 +101,7 @@ of use** link at the very bottom of the app's start page. Two points worth knowi
 
 ## Licences
 
-[The game, the word lists and the name](Licenses).
+The licences of the game, the word lists and the name are in the app, on its Licences screen.
 
 ## Contact
 

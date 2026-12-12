@@ -101,7 +101,7 @@ Al jugar acepta las **Condiciones de uso**. El texto completo, en seis idiomas, 
 
 ## Licencias
 
-[El juego, los diccionarios y el nombre](Licenses) — en inglés.
+Las licencias del juego, los diccionarios y el nombre están en la aplicación, en su pantalla de licencias.
 
 ## Contacto
 

@@ -109,12 +109,12 @@ partida.* Está desactivado por defecto:
 - **Si un bot menciona el tiempo, es el de Varsovia y nunca el suyo.** El servidor pide una
   previsión para coordenadas fijas de Varsovia a MET Norway; nunca pregunta, adivina ni guarda dónde
   está un jugador. Una previsión de más de dos horas no llega a los bots. *Datos meteorológicos: MET
-  Norway* — las fuentes están en la [página de licencias](Licenses#weather).
+  Norway* — las fuentes están en la pantalla de licencias de la aplicación.
 - **Si un bot menciona eventos en la ciudad, también son los de Varsovia y nunca los de donde esté
   usted.** El servidor consulta el calendario público cultural y municipal del portal de datos
   abiertos de la Ciudad de Varsovia; igual que con el tiempo, nunca pregunta, adivina ni guarda
   dónde está un jugador. *Eventos municipales: Ciudad de Varsovia (CC BY)* — la fuente está en la
-  [página de licencias](Licenses#warsaw-events).
+  pantalla de licencias de la aplicación.
 - **Un bot recuerda sus partidas anteriores.** Para cada jugador con sesión iniciada en la mesa, el
   bot recibe sus partidas terminadas contra el mismo personaje de bot, con el nombre que tuviera
   entonces: cuántas y desde cuándo, la última (su fecha, las puntuaciones y con quién más jugaron),

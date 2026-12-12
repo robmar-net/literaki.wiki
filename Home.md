@@ -100,7 +100,7 @@ Grając, akceptujesz **Warunki korzystania**. Pełny tekst, w sześciu językach
 
 ## Licencje
 
-[Gra, słowniki i nazwa](Licenses) — po angielsku.
+Licencje gry, słowników i nazwy są w aplikacji, na ekranie „Licencje”.
 
 ## Kontakt
 

@@ -88,7 +88,7 @@ checks the words; the bots other than Żubr play only common words from it —
 
 How our lists were built, and the criteria every word was judged against, is written up on the
 [dictionary project's wiki](https://github.com/robmar-net/literaki-slownik/wiki). The licence terms
-are on the [Licenses](Licenses) page.
+are on the app's Licences screen.
 
 ## Clock
 

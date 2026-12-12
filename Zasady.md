@@ -86,7 +86,7 @@ Słowa sprawdza lista stolika; boty oprócz Żubra układają z niej tylko popul
 
 Jak powstały nasze listy i według jakich kryteriów oceniane było każde słowo, opisuje
 [wiki projektu słownikowego](https://github.com/robmar-net/literaki-slownik/wiki). Warunki licencji
-są na stronie [Licenses](Licenses).
+są na ekranie „Licencje” w aplikacji.
 
 ## Zegar
 

@@ -88,7 +88,7 @@ lista durante toda la partida. Las palabras las comprueba la lista de la mesa; l
 
 Cómo se construyeron nuestras listas, y los criterios con los que se juzgó cada palabra, está
 documentado en la [wiki del proyecto del diccionario](https://github.com/robmar-net/literaki-slownik/wiki).
-Las condiciones de licencia están en la página [Licenses](Licenses).
+Las condiciones de licencia están en la pantalla de licencias de la aplicación.
 
 ## Reloj
 

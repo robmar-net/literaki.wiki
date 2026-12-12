@@ -108,11 +108,11 @@ off by default:
 - **If a bot mentions the weather, it is Warsaw's and never yours.** The server fetches a forecast
   for fixed Warsaw coordinates from MET Norway; it never asks for, guesses or stores where a player
   is. A forecast more than two hours old is not handed to the bots at all. *Weather data: MET
-  Norway* — the sources are on the [licences page](Licenses#weather).
+  Norway* — the sources are on the app's Licences screen.
 - **If a bot mentions city events, they are Warsaw's too and never from where you are.** The server
   fetches the public cultural and municipal calendar from the City of Warsaw's open-data portal;
   just as with the weather, it never asks for, guesses or stores where a player is. *City events:
-  City of Warsaw (CC BY)* — the source is on the [licences page](Licenses#warsaw-events).
+  City of Warsaw (CC BY)* — the source is on the app's Licences screen.
 - **A bot remembers your earlier games.** For each signed-in player at the table, the bot is given
   your finished games against the same bot character, whatever name it sat under then: how many and
   since when, the last one (its date, the scores and who else played), the one-on-one record, the

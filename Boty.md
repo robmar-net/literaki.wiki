@@ -114,12 +114,12 @@ wyłączony:
 - **Jeśli bot wspomni o pogodzie, to o warszawskiej, nigdy o Twojej.** Serwer pobiera prognozę dla
   stałych współrzędnych Warszawy z MET Norway; nigdy nie pyta, nie zgaduje ani nie zapisuje, gdzie
   jest gracz. Prognoza starsza niż dwie godziny w ogóle nie trafia do botów. *Dane pogodowe: MET
-  Norway* — źródła są na [stronie licencji](Licenses#weather).
+  Norway* — źródła są na ekranie „Licencje” w aplikacji.
 - **Jeśli bot wspomni o wydarzeniach w mieście, to również o warszawskich, nigdy o Twojej okolicy.**
   Serwer pobiera publiczny kalendarz wydarzeń kulturalnych i miejskich z portalu otwartych danych
   m.st. Warszawy; tak samo jak przy pogodzie nigdy nie pyta, nie zgaduje ani nie zapisuje, gdzie
   jest gracz. *Wydarzenia miejskie: m.st. Warszawa (CC BY)* — źródło jest na
-  [stronie licencji](Licenses#warsaw-events).
+  ekranie „Licencje” w aplikacji.
 - **Bot pamięta wasze wcześniejsze partie.** Dla każdego zalogowanego gracza przy stoliku bot
   dostaje zapis waszych zakończonych partii z tą samą postacią bota, pod jakimkolwiek imieniem wtedy
   siedziała: ile ich było i od kiedy, ostatnią wspólną partię (datę, wyniki i z kim jeszcze
