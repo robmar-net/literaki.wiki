@@ -79,30 +79,31 @@ and `development` after.
 
 ## How big it is
 
-*Measured on 2026-10-28 with the project's own line counter. The project grows every day, so these
+*Measured on 2026-12-16 with the project's own line counter. The project grows every day, so these
 figures are a snapshot.*
 
 **Code**, in lines, not counting blank lines and comments:
 
 | Part | Code | Tests |
 |---|---:|---:|
-| Server (Go) | 179,000 | 328,000 |
-| Web client (TypeScript, Svelte) | 86,000 | 151,000 |
-| Android client (Kotlin) | 21,000 | 19,000 |
-| Helper tools (Python): the dictionary builder, the table photos | 20,000 | 14,500 |
-| **Total** | **306,000** | **512,000** |
+| Server (Go) | 242,000 | 439,000 |
+| Web client (TypeScript, Svelte) | 99,000 | 169,000 |
+| Android client (Kotlin) | 22,000 | 19,600 |
+| Helper tools (Python): the dictionary builder, the table photos | 24,400 | 19,700 |
+| LLM gateway the bots talk through (Python) | 6,900 | 17,900 |
+| **Total** | **394,000** | **665,000** |
 
-About 3,000 files. There are more lines of tests than of code.
+About 4,200 files. There are more lines of tests than of code.
 
 **Documentation**, in words of prose:
 
 | Kind | Documents | Words |
 |---|---:|---:|
-| Decision records | 700 | 1.5 million |
-| Standards | 300 | 1.0 million |
-| Specifications, plans and research, one set per task | 4,000 | 9.0 million |
-| Everything else: vision, READMEs, tool docs, this wiki | 160 | 0.3 million |
-| **Total** | **5,160** | **11.8 million** |
+| Decision records | 910 | 1.9 million |
+| Standards | 630 | 1.2 million |
+| Specifications, plans and research, one set per task | 5,380 | 11.6 million |
+| Everything else: vision, READMEs, tool docs, the wikis | 210 | 0.4 million |
+| **Total** | **7,130** | **15.2 million** |
 
 For scale: The Lord of the Rings, all three volumes, is about half a million words, and **all** of
 Agatha Christie's books together come to between 5 and 6 million.
