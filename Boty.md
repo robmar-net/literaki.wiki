@@ -91,26 +91,25 @@ Cztery rzeczy, których tabela nie powie:
 > między tymi wierszami. Każda strona języka podaje liczby ze stolików w swoim języku — te są
 > z polskich.
 
-## Czat z botami (test)
+## Rozmowy z botami (dodatek)
 
-*Eksperymentalny czat z botami AI, bez związku z silnikiem gry ani wynikiem partii.* Domyślnie jest
-wyłączony:
+*Rozmowy z botami przy stole i w Lounge to dodatek dla ciekawych. Możesz je włączyć, ale nie musisz:
+w literaki zagrasz i bez nich.* Są wyłączone, dopóki ich nie włączysz:
 
-- **Najpierw trzeba się zapisać**, w **Ustawieniach**.
-  Dopiero wtedy przy zakładaniu stolika pojawia się *Rozmowa z botami*. *Rozmowa z botami (AI) jest
-  dostępna dla zalogowanego gospodarza.*
-- **Zapis wystarcza za zgodę.** Kto jest zapisany, przy zakładaniu stolika ma rozmowę z botami
-  **od razu włączoną**, bez osobnego pola do zaznaczenia; pełne ostrzeżenie rozwija się pod linkiem
-  w notce. Rozmowę można wyłączyć przed utworzeniem stolika.
-- **Przy stoliku z rozmową usiądą tylko osoby zapisane do testu.** Goście i niezapisani nie widzą go
-  na liście w przeglądarce i nie zajmą miejsca, także wtedy, gdy gospodarz wyciszy boty w trakcie gry.
+- **Włączasz je w Ustawieniach**, w części *Rozmowy z botami*. Potrzebne są konto, akceptacja aktualnych
+  Warunków korzystania i potwierdzenie: *Mam ukończone 18 lat i rozmawiam z botami tylko wtedy, gdy
+  przebywam w jednym z krajów z listy poniżej.* W każdej chwili możesz je tam wyłączyć.
+- **Przy nowym stoliku wybierasz** *Rozmowa z botami*. Kto włączył rozmowy, ma ją tam od razu włączoną;
+  jeśli wolisz milczące boty, wyłącz ją przed utworzeniem stolika.
+- **Przy stoliku z rozmową usiądą tylko osoby, które też się zgodziły.** Goście i pozostali nie widzą go
+  na liście i nie zajmą miejsca, także wtedy, gdy gospodarz wyciszy boty w trakcie gry.
 - **To, czy boty przy stoliku rozmawiają, widać, zanim usiądziesz**, i w poczekalni, a gospodarz może
-  wyłączyć rozmowę w trakcie gry.
+  je wyciszyć w trakcie gry.
 - **Sama gra się nie zmienia.** *Zawsze grają przy użyciu zwykłego silnika gry, bez udziału AI; AI
   służy tylko do rozmowy.*
 - *Boty to modele językowe, nie rozumne osoby. Mogą się mylić, zmyślać i źle rozumieć sytuację.*
-  *Czat jest tylko dla osób pełnoletnich. Wszyscy przy stole muszą wiedzieć, że rozmawiają z
-  botami, i zgodzić się na ten tryb.*
+  *Czat jest tylko dla osób pełnoletnich. Każda osoba przy stoliku, przy
+  którym rozmawiają boty, potwierdziła pełnoletność i zgodziła się na rozmowy z botami.*
 - **Jeśli bot wspomni o pogodzie, to o warszawskiej, nigdy o Twojej.** Serwer pobiera prognozę dla
   stałych współrzędnych Warszawy z MET Norway; nigdy nie pyta, nie zgaduje ani nie zapisuje, gdzie
   jest gracz. Prognoza starsza niż dwie godziny w ogóle nie trafia do botów. *Dane pogodowe: MET

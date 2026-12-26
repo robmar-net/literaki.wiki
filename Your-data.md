@@ -11,10 +11,11 @@ You can play without an account. What is kept either way:
   the game ends;
 - **with the language-model provider — only at a table where the host turned bot conversation on:**
   that table's chat messages and the game state the conversation needs are sent to our gateway, and from it to models in the AWS Bedrock service in European Union
-  regions. Conversations with Brynhildr go through our gateway to Anthropic (the Claude models)
-  instead, when everyone whose messages are sent has given the bot-conversation consent and confirmed
+  regions. Conversations with Brynhildr and with other bot characters that speak with a Claude model go
+  through our gateway to Anthropic instead, when everyone whose messages are sent has given the bot-conversation consent and confirmed
   being an adult in a supported region; Anthropic may keep what it receives for a limited time and
-  may process it outside the European Economic Area, including in the United States.
+  may process it outside the European Economic Area, including in the United States, protected by
+  the standard contractual clauses approved by the European Commission; it may not train its models on it.
   For each player at that table who is signed in to an account, the record of their earlier finished
   games against the same bot character is sent too: dates, scores, results and the names of the
   other players in those games; games a player has removed from their list are left out. Your e-mail
@@ -58,7 +59,8 @@ what this browser was keeping — the session, the id, the name, and your saved 
 deletes a whole account**; if that is what you want, write to me — the addresses are under [Contact](Contact).
 
 **This is a summary.** The full list — the start-page chat, learning and training, reports and the
-bots' memory too — is in the **Terms of use**, sections 8 and 9 (the link at the very bottom of the
+bots' memory too — is in the **Terms of use**, sections 8 and 9, and the legal bases and your rights,
+including a complaint to the data protection authority, are in section 10 (the link at the very bottom of the
 app's start page). Where this page and they disagree, the Terms bind.
 
 ### Your photo

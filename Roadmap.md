@@ -109,7 +109,7 @@ Zapamiętane ustawienia są powiązane z kontem, a nie z jedną przeglądarką �
 
 **Już działa.**
 
-Rozmowa z botami jest testem, do którego trzeba się najpierw zapisać w **Ustawieniach**. Kto jest zapisany, przy zakładaniu stolika ma ją od razu włączoną i może ją wyłączyć, zanim utworzy stolik. Szczegóły: [Boty](Boty#czat-z-botami-test).
+Rozmowy z botami to dodatek dla ciekawych: można je włączyć w **Ustawieniach**, ale nie trzeba, bo w literaki zagrasz i bez nich. Szczegóły: [Boty](Boty#rozmowy-z-botami-dodatek).
 
 ---
 

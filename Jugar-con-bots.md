@@ -85,27 +85,26 @@ Cuatro cosas que la tabla no dice:
 > queda en algún punto entre estas filas. Cada página de idioma da las cifras de mesas en su idioma;
 > estas son en español.
 
-## Chat con bots (prueba)
+## Conversaciones con bots (un extra opcional)
 
-*Un chat experimental con bots de IA, sin relación con el motor del juego ni con el resultado de la
-partida.* Está desactivado por defecto:
+*Las conversaciones con bots en la mesa y en el Lounge son un extra para curiosos. Puedes activarlas,
+pero no hace falta: se puede jugar sin ellas.* Están desactivadas hasta que usted las active:
 
-- **Primero hay que inscribirse**, en **Ajustes**.
-  Solo entonces aparece *Conversación con los bots* al abrir una mesa. *La conversación con los
-  bots (IA) está disponible para un anfitrión con sesión iniciada.*
-- **La inscripción es el consentimiento.** Con la inscripción hecha, una mesa nueva empieza con los
-  bots **conversando**, sin una casilla aparte; el aviso completo se despliega desde un enlace en la
-  nota. Se puede apagar la conversación antes de crear la mesa.
-- **En una mesa con conversación solo se sientan personas inscritas.** Los invitados y quienes no se
-  han inscrito no la ven en la lista del navegador ni pueden ocupar un asiento, tampoco después de
-  que el anfitrión silencie a los bots durante la partida.
+- **Se activan en Ajustes**, en *Conversaciones con bots*. Hacen falta una cuenta, haber aceptado las
+  Condiciones de uso vigentes y confirmar: *Tengo 18 años o más y solo hablo con los bots mientras me
+  encuentro en uno de los países de la lista de abajo.* Allí mismo se pueden desactivar cuando quiera.
+- **En una mesa nueva se elige** *Conversación con los bots*. Para quien activó las conversaciones, ya
+  está encendida; si prefiere bots callados, apáguela antes de crear la mesa.
+- **En una mesa con conversación solo se sientan personas que también lo aceptaron.** Los invitados y los
+  demás no la ven en la lista ni pueden ocupar un asiento, tampoco después de que el anfitrión silencie
+  a los bots durante la partida.
 - **Si los bots de una mesa hablan se muestra antes de sentarse** y en la sala de espera, y el
-  anfitrión puede apagarlo durante la partida.
+  anfitrión puede silenciarlos durante la partida.
 - **El juego en sí no cambia.** *Siempre juegan con el motor de juego normal, sin IA; la IA solo se
   usa para conversar.*
 - *Los bots son modelos de lenguaje, no personas que razonan. Pueden equivocarse, inventar y
-  entender mal la situación.* *El chat es solo para personas mayores de edad. Todos en la mesa deben
-  saber que hablan con bots y aceptar este modo.*
+  entender mal la situación.* *El chat es solo para personas mayores de edad. Todos en una mesa
+  donde hablan los bots han confirmado que son mayores de edad y han aceptado conversar con los bots.*
 - **Si un bot menciona el tiempo, es el de Varsovia y nunca el suyo.** El servidor pide una
   previsión para coordenadas fijas de Varsovia a MET Norway; nunca pregunta, adivina ni guarda dónde
   está un jugador. Una previsión de más de dos horas no llega a los bots. *Datos meteorológicos: MET

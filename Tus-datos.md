@@ -13,11 +13,14 @@ Se puede jugar sin cuenta. Lo que se guarda en cualquier caso:
 - **con el proveedor de modelos de lenguaje — solo en una mesa donde el anfitrión activó la
   conversación con bots:** los mensajes del chat de esa mesa y el estado de la partida necesario
   para la conversación se envían a nuestra pasarela y, desde ella, a modelos del servicio AWS Bedrock en
-  regiones de la Unión Europea. Las conversaciones con Brynhildr van en cambio a través de nuestra
-  pasarela a Anthropic (los modelos Claude), cuando cada persona cuyos mensajes se envían ha dado su
+  regiones de la Unión Europea. Las conversaciones con Brynhildr y con otros
+  personajes de bot que hablan con un modelo Claude van en cambio a través de nuestra pasarela a
+  Anthropic, cuando cada persona cuyos mensajes se envían ha dado su
   consentimiento a las conversaciones con bots y ha confirmado que es mayor de edad y está en una
   región admitida; Anthropic puede conservar lo que recibe durante un tiempo limitado y tratarlo
-  fuera del Espacio Económico Europeo, incluso en los Estados Unidos. Para cada
+  fuera del Espacio Económico Europeo, incluso en los Estados Unidos; en ese caso los protegen
+  las cláusulas contractuales tipo aprobadas por la Comisión Europea, y Anthropic no puede entrenar
+  sus modelos con ellos. Para cada
   jugador de esa mesa que haya iniciado sesión con una cuenta, también se envía el registro de sus
   partidas terminadas anteriores contra el mismo personaje de bot: fechas, puntuaciones, resultados
   y los nombres de los demás jugadores de esas partidas; se omiten las partidas que un jugador haya
@@ -66,7 +69,8 @@ una cuenta entera**; si es eso lo que quiere, escríbame: las direcciones están
 
 **Esto es un resumen.** La lista completa — también el chat de la página de inicio, el aprendizaje y
 el entrenamiento, los informes y la memoria de los bots — está en las **Condiciones de uso**,
-secciones 8 y 9 (el enlace al final de la página de inicio de la aplicación). Si esta página y ellas
+secciones 8 y 9; las bases jurídicas y sus derechos,
+incluida la reclamación ante la autoridad de protección de datos, en la sección 10 (el enlace al final de la página de inicio de la aplicación). Si esta página y ellas
 no coinciden, rigen las Condiciones.
 
 ### Tu foto

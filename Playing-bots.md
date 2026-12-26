@@ -84,27 +84,25 @@ Four things the table cannot say:
 > sits somewhere between these rows. Each language page quotes tables in its own language — these
 > are English.
 
-## Bot chat (test)
+## Talking with the bots (an optional extra)
 
-*An experimental chat with AI bots, unrelated to the game engine or the result of the game.* It is
-off by default:
+*Talking with the bots at the table and in the Lounge is an extra for the curious. You can turn it on,
+but you don’t have to: you can play without it.* It is off until you turn it on:
 
-- **You enrol first**, in **Settings**. After that,
-  *Talking with the bots* appears when you open a table. *Talking with the bots (AI) is available to
-  a signed-in host.*
-- **Enrolling is the consent.** Once you are enrolled, a new table starts with the bots **talking**,
-  with no separate box to tick; the full warning unfolds from a link in the note. You can switch the
-  talk off before you create the table.
-- **Only enrolled players can sit at a table where the bots talk.** Guests and players who have not
-  enrolled do not see it on the list in the browser and cannot take a seat, even after the host
-  quiets the bots mid-game.
+- **You turn it on in Settings**, under *Bot conversations*. You need an account, the current Terms of
+  use, and to confirm: *I am 18 or older, and I talk to the bots only while I am in one of the countries
+  listed below.* You can turn it off there at any time.
+- **At a new table you then choose** *Talking with the bots*. For somebody who has turned the
+  conversations on, it starts on; switch it off before you create the table if you want quiet bots.
+- **Only people who have also agreed can sit at a table where the bots talk.** Guests and others do not
+  see it on the list and cannot take a seat, even after the host quiets the bots mid-game.
 - **Whether the bots at a table talk is shown before you sit** and in the waiting room, and the host
-  can turn it off during the game.
+  can quiet them during the game.
 - **The game itself does not change.** *They always play using the normal, non-AI game engine; AI
   is used only for conversation.*
 - *The bots are language models, not thinking people. They can be wrong, make things up and
-  misread the situation.* *The chat is for adults only. Everyone at the table must know they are
-  talking with bots and agree to this mode.*
+  misread the situation.* *The chat is for adults only. Everyone at a
+  table where the bots talk has confirmed they are an adult and agreed to talk with the bots.*
 - **If a bot mentions the weather, it is Warsaw's and never yours.** The server fetches a forecast
   for fixed Warsaw coordinates from MET Norway; it never asks for, guesses or stores where a player
   is. A forecast more than two hours old is not handed to the bots at all. *Weather data: MET

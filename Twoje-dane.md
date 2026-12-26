@@ -11,11 +11,13 @@ Grać można bez konta. Co jest zapisywane tak czy inaczej:
 - **u dostawcy modeli językowych — tylko przy stoliku, przy którym gospodarz włączył rozmowę z
   botami:** wiadomości czatu tego stolika oraz stan partii potrzebny do rozmowy są wysyłane do naszej
   bramki, a z niej do modeli w usłudze AWS Bedrock w regionach Unii Europejskiej. Rozmowy
-  z Brynhildr idą zamiast tego przez naszą bramkę do Anthropic (modele Claude), gdy każda osoba,
+  z Brynhildr i z innymi postaciami botów, które mówią za pomocą modelu Claude, idą zamiast tego przez
+  naszą bramkę do Anthropic, gdy każda osoba,
   której wiadomości są wysyłane, wyraziła zgodę na rozmowy z botami i potwierdziła, że jest
   pełnoletnia i przebywa w obsługiwanym regionie; Anthropic może przechowywać otrzymane dane przez
   ograniczony czas i przetwarzać je poza Europejskim Obszarem Gospodarczym, w tym w Stanach
-  Zjednoczonych. Dla każdego gracza przy tym stoliku, który jest
+  Zjednoczonych; chronią je wtedy standardowe klauzule umowne zatwierdzone przez Komisję Europejską,
+  a trenować na nich modeli Anthropic nie może. Dla każdego gracza przy tym stoliku, który jest
   zalogowany na konto, wysyłany jest też zapis jego wcześniejszych zakończonych partii z tą samą
   postacią bota: daty, wyniki, rozstrzygnięcia oraz imiona pozostałych graczy w tych partiach;
   partie, które gracz usunął ze swojej listy, są pomijane. Nie są wysyłane Twój adres e-mail, hasło,
@@ -58,7 +60,8 @@ trzymała ta przeglądarka — sesję, identyfikator, imię i zapisane partie.
 konto**; jeśli tego chcesz, napisz — adresy są w [Kontakcie](Kontakt).
 
 **To jest skrót.** Pełna lista — także czat na stronie startowej, nauka i trening, zgłoszenia i
-pamięć botów — jest w **Warunkach korzystania**, punkty 8 i 9 (link na dole strony startowej
+pamięć botów — jest w **Warunkach korzystania**, punkty 8 i 9, a podstawy prawne i Twoje prawa,
+w tym skarga do UODO, w punkcie 10 (link na dole strony startowej
 aplikacji). Jeśli coś tu się z nimi nie zgadza, wiążą Warunki.
 
 ### Twoje zdjęcie
